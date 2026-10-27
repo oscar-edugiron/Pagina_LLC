@@ -38,6 +38,7 @@ Lema: **English for life**.
 - **Nosotros** no inventa trayectoria, misión, visión, valores ni equipo: esos bloques quedan marcados como pendientes.
 - **Cursos** muestra la ruta de 6 módulos y los costos confirmados. Los contenidos de cada módulo, los horarios exactos y el diseño final del diploma quedan marcados como pendientes.
 - **Empresas** se limita a la oferta confirmada de capacitación en inglés para empresas; no inventa modalidades, contenidos, horarios, métricas, sectores ni certificaciones corporativas.
+- **Eventos** presenta la agenda, la ruta hacia el diploma y la galería sin inventar fechas, lugares, promociones ni fotos; todo lo no confirmado queda `[PENDIENTE]`.
 - Se usan solo los datos aprobados en `AGENTS.md`.
 
 ### Formularios
@@ -65,9 +66,11 @@ Lema: **English for life**.
 - `css/pages/nosotros.css`
 - `css/pages/cursos.css`
 - `css/pages/empresas.css`
+- `css/pages/eventos.css`
 - `pages/nosotros.html`
 - `pages/cursos.html`
 - `pages/empresas.html`
+- `pages/eventos.html`
 - `js/config.js`
 - `js/components.js`
 - `js/main.js`
@@ -77,7 +80,6 @@ Lema: **English for life**.
 
 ### Temporales
 
-- `pages/eventos.html`
 - `pages/preguntas-frecuentes.html`
 - `pages/preinscripcion.html`
 - `pages/contacto.html`
@@ -133,7 +135,19 @@ Estas páginas muestran un aviso de “en construcción” con header y footer f
 - No se agregaron modalidades, contenidos, horarios, estadísticas, sectores ni certificaciones no confirmadas.
 - No se usa formulario en esta página; el formulario real se implementará en Contacto y Pre-inscripción.
 
-## 8. Pruebas realizadas
+## 8. Qué incluye Eventos
+
+- Hero con la agenda en preparación, datos confirmados del cierre del programa y tarjeta visual sin fechas inventadas.
+- Sección de calendario con estado `[PENDIENTE]` para fecha, lugar y detalles; no hay eventos ni horarios falsos.
+- Lista de lo que incluirá cada publicación: fecha y hora, lugar, detalles y fotos.
+- Bloque de graduaciones con la ruta de 6 módulos, examen final y diploma que certifica el nivel alcanzado.
+- Galería de placeholders sin fotos falsas; las imágenes reales quedan `[PENDIENTE]`.
+- Tres canales de actualización: WhatsApp, Instagram y página de contacto.
+- Cinco preguntas frecuentes con `<details>` nativo, sin JS adicional.
+- CTA final con WhatsApp y contacto.
+- No se creó `js/eventos.js`: no hay calendario interactivo hasta que existan fechas confirmadas.
+
+## 9. Pruebas realizadas
 
 - Servidor local en `http://localhost:8765/` con `python -m http.server 8765`.
 - Todas las rutas principales y assets responden `200` (HEAD).
@@ -141,9 +155,10 @@ Estas páginas muestran un aviso de “en construcción” con header y footer f
 - **Nosotros** probado en 390, 768, 1024 y 1440 px.
 - **Cursos** probado en 390, 768, 1024 y 1440 px.
 - **Empresas** probado en 390, 768, 1024 y 1440 px.
+- **Eventos** probado en 390, 768, 1024 y 1440 px.
 - Sin scroll horizontal en 390, 768 y 1024 px; en escritorio el ancho útil descuenta la barra de scroll.
 - `document.documentElement.scrollWidth === window.innerWidth` en móvil (390 px).
-- Un solo `<h1>` y jerarquía correcta en Nosotros, Cursos y Empresas.
+- Un solo `<h1>` y jerarquía correcta en Nosotros, Cursos, Empresas y Eventos.
 - Sin imágenes rotas, recursos 404 ni errores de consola. Los logos con `loading="lazy"` se verificaron tras hacer scroll.
 - Menú móvil:
   - Abre y cierra.
@@ -152,14 +167,15 @@ Estas páginas muestran un aviso de “en construcción” con header y footer f
   - Cierra con `Escape` y devuelve el foco al botón de apertura.
   - Mantiene el foco dentro del panel.
 - Header y footer aparecen correctamente en `/` y en `/pages/...`.
-- Enlace activo correcto en Nosotros, Cursos y Empresas.
+- Enlace activo correcto en Nosotros, Cursos, Empresas y Eventos.
 - El botón de WhatsApp se oculta mientras el menú móvil está abierto.
-- Los 7 `[PENDIENTE]` de Nosotros, los 7 de Cursos y los 8 de Empresas son visibles.
+- Los 7 `[PENDIENTE]` de Nosotros, los 7 de Cursos, los 8 de Empresas y los 12 de Eventos son visibles.
 - Cursos: 8 secciones, 6 módulos, 4 públicos y 5 preguntas; el acordeón nativo abre y rota el icono.
 - Empresas: 6 secciones, 4 datos del centro, 3 pasos, 6 preguntas y 3 accesos de contacto; sin formulario ni restos de la página de construcción.
-- Enlaces locales y assets de Nosotros, Cursos y Empresas revisados.
+- Eventos: 7 secciones, 5 preguntas, 3 tarjetas de galería y 3 canales de actualización; sin fechas, fotos ni calendario inventados.
+- Enlaces locales y assets de Nosotros, Cursos, Empresas y Eventos revisados.
 
-## 9. Pendientes de contenido
+## 10. Pendientes de contenido
 
 - Historia, misión, visión y valores.
 - Nombres y perfiles del equipo docente.
@@ -174,21 +190,22 @@ Estas páginas muestran un aviso de “en construcción” con header y footer f
 - Horario de atención administrativa.
 - URLs oficiales de Facebook, TikTok y YouTube.
 
-## 10. Próximos pasos
+## 11. Próximos pasos
 
-1. Implementar **Eventos y graduaciones** con calendario y galería.
-2. Implementar **Preguntas frecuentes** con buscador y acordeón.
-3. Implementar **Pre-inscripción** con formulario real.
-4. Implementar **Contacto** con formulario y mapa.
+1. Implementar **Preguntas frecuentes** con buscador y acordeón (`js/faq.js`).
+2. Implementar **Pre-inscripción** con formulario real.
+3. Implementar **Contacto** con formulario y mapa.
+4. Agregar calendario a **Eventos** solo cuando existan fechas confirmadas.
 5. Revisión final de accesibilidad, responsive, enlaces y `[PENDIENTE]`.
 6. Blog: no iniciar hasta que el cliente lo autorice.
 
-## 11. Notas para futuras sesiones
+## 12. Notas para futuras sesiones
 
 - Leer `AGENTS.md` antes de tocar archivos.
 - No inventar contenido para “completar” una sección; usar `[PENDIENTE]`.
 - No agregar edades, horarios exactos, estadísticas, certificaciones ni nombres.
 - Mantener el orden CSS y de scripts.
+- **Eventos** no usa JS: `<details>` nativo y estados `[PENDIENTE]`; no crear `eventos.js` sin fechas reales.
 - Probar siempre en 390, 768, 1024 y 1440 px.
 - Actualizar este archivo al terminar cada página.
 - No hacer commit ni push sin autorización.

@@ -45,6 +45,7 @@ C:\Pagina_LLC\
 │     ├─ nosotros.css
 │     ├─ cursos.css
 │     ├─ empresas.css
+│     ├─ eventos.css
 │     ├─ construccion.css         → temporal para páginas aún no desarrolladas
 │     └─ (una hoja por página cuando se implemente)
 ├─ js\
@@ -53,7 +54,7 @@ C:\Pagina_LLC\
 │  ├─ main.js                     → año, sombra del header y animaciones
 │  ├─ forms.js                    → validación y envío de formularios
 │  ├─ faq.js                      → pendiente para la página de preguntas
-│  └─ eventos.js                  → pendiente para el calendario
+│  └─ eventos.js                  → no creado; solo si se agrega un calendario con fechas confirmadas
 ├─ assets\
 │  └─ img\logo.png                → logo oficial
 ├─ referencia\                    → pantallas de Stitch (solo guía, no publicar)
@@ -103,7 +104,7 @@ C:\Pagina_LLC\
   - Añadir `data-form-status` dentro del formulario para mensajes de éxito/error.
   - Añadir `<input type="text" name="_honey" ...>` como trampa antispam.
   - Los campos obligatorios usan `required`; el JS agrega clases de error.
-- `faq.js` y `eventos.js` se crearán cuando se implementen esas páginas.
+- `faq.js` se creará cuando se implemente la página de preguntas. `eventos.js` no se creó: Eventos usa `<details>` nativo y no necesita calendario mientras no haya fechas confirmadas.
 - No usar módulos ES (`import/export`) porque el sitio debe funcionar con `file://`.
 
 ### CSS
@@ -240,7 +241,7 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
 2. Nosotros ✅
 3. Cursos ✅
 4. Empresas ✅
-5. Eventos y graduaciones
+5. Eventos y graduaciones ✅
 6. Preguntas frecuentes
 7. Pre-inscripción
 8. Contacto
@@ -272,8 +273,9 @@ Comprobaciones mínimas:
 - **Nosotros:** completo, con historia, misión, visión, valores y equipo marcados `[PENDIENTE]`.
 - **Cursos:** completo, con contenidos de módulos, horarios exactos y diseño final del diploma marcados `[PENDIENTE]`.
 - **Empresas:** completo, con los detalles de la capacitación empresarial marcados `[PENDIENTE]`.
+- **Eventos:** completo, con agenda, fechas, lugar, detalles y fotos marcados `[PENDIENTE]`; sin calendario inventado.
 - **Base compartida:** completa (CSS, JS, header, footer, WhatsApp, menú).
-- **Eventos a Contacto:** stubs temporales.
+- **Preguntas frecuentes a Contacto:** stubs temporales.
 - **Formularios:** el motor está creado en `forms.js`, pero todavía no hay formularios en páginas.
-- **FAQ/Eventos:** JS pendiente.
+- **FAQ:** JS pendiente. **Eventos:** no requiere JS mientras no haya un calendario con fechas confirmadas.
 - **Blog:** no iniciado.
