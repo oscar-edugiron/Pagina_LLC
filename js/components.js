@@ -112,8 +112,8 @@
               class="brand__mark"
               src="${href("assets/img/logo.png")}"
               alt=""
-              width="270"
-              height="252"
+              width="256"
+              height="261"
               fetchpriority="high"
             >
             <span class="brand__text">
@@ -228,8 +228,8 @@
                   class="brand__mark"
                   src="${href("assets/img/logo.png")}"
                   alt=""
-                  width="270"
-                  height="252"
+                  width="256"
+                  height="261"
                   loading="lazy"
                 >
                 <span class="brand__text">

@@ -44,15 +44,10 @@
 }
 
 .brand__mark {
-  width: 2.65rem;
-  height: 2.65rem;
+  width: 3.1rem;
+  height: 3.1rem;
   flex: 0 0 auto;
-  border-radius: 50%;
-  background: #0c1014;
-  box-shadow:
-    var(--shadow-xs),
-    0 0 0 1px rgba(19, 27, 46, 0.08);
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .brand__text {
@@ -553,6 +548,47 @@
   font-size: 2rem;
 }
 
+/* ---------------------------------------------------------
+   4.1 Foto de apoyo en tarjetas de hero
+   --------------------------------------------------------- */
+.hero-photo {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  margin: 0.6rem 0 1.1rem;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-alt);
+  box-shadow: var(--shadow-xs);
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.hero-photo__tag {
+  position: absolute;
+  bottom: 0.6rem;
+  left: 0.6rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.55rem;
+  border-radius: var(--radius-pill);
+  background: rgba(19, 27, 46, 0.8);
+  color: var(--color-white);
+  font-size: 0.62rem;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.hero-photo__tag .material-symbols-outlined {
+  font-size: 0.85rem;
+}
+
 /* =========================================================
    5. Hero interior para páginas secundarias
    ========================================================= */
@@ -1010,8 +1046,8 @@
 }
 
 .footer-brand .brand__mark {
-  width: 2.9rem;
-  height: 2.9rem;
+  width: 3.5rem;
+  height: 3.5rem;
 }
 
 .footer-brand .brand__name {
@@ -1313,8 +1349,8 @@ body.menu-open .whatsapp-float {
   }
 
   .brand__mark {
-    width: 2.35rem;
-    height: 2.35rem;
+    width: 2.65rem;
+    height: 2.65rem;
   }
 
   .brand__name {

@@ -220,15 +220,10 @@
 }
 
 .identity-card__logo {
-  width: 4.35rem;
-  height: 4.35rem;
+  width: 4.7rem;
+  height: 4.7rem;
   flex: 0 0 auto;
-  border-radius: 50%;
-  background: #0c1014;
-  box-shadow:
-    0 0 0 1px rgba(19, 27, 46, 0.08),
-    var(--shadow-sm);
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .identity-card__head .pill {
@@ -1010,8 +1005,8 @@
   }
 
   .identity-card__logo {
-    width: 3.9rem;
-    height: 3.9rem;
+    width: 4.1rem;
+    height: 4.1rem;
   }
 
   .identity-card__head .pill {

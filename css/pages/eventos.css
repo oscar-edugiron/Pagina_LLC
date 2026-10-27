@@ -221,15 +221,10 @@
 }
 
 .event-card__logo {
-  width: 3.6rem;
-  height: 3.6rem;
+  width: 4rem;
+  height: 4rem;
   flex: 0 0 auto;
-  border-radius: 50%;
-  background: #0c1014;
-  box-shadow:
-    0 0 0 1px rgba(19, 27, 46, 0.08),
-    var(--shadow-sm);
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .event-card__brand {
@@ -1201,8 +1196,8 @@
   }
 
   .event-card__logo {
-    width: 3.2rem;
-    height: 3.2rem;
+    width: 3.4rem;
+    height: 3.4rem;
   }
 
   .event-card__brand span {
