@@ -1,0 +1,103 @@
+/* =========================================================
+   LLC — Tokens de diseño
+   Colores basados en el logo: rojo y azul institucionales.
+   Todos los valores reutilizables viven aquí.
+   ========================================================= */
+
+:root {
+  /* --- Marca / colores base --- */
+  --color-red: #e6182f;
+  --color-red-dark: #b31224;
+  --color-red-deep: #8d0a19;
+  --color-red-soft: #fde8eb;
+  --color-red-wash: #fff5f6;
+
+  --color-blue: #273584;
+  --color-blue-dark: #1b2666;
+  --color-blue-mid: #1e5dae;
+  --color-blue-soft: #e8edff;
+  --color-blue-wash: #f3f6ff;
+
+  --color-ink: #131b2e;
+  --color-ink-soft: #414b63;
+  --color-muted: #667085;
+  --color-line: #e2e6f0;
+  --color-white: #ffffff;
+  --color-surface: #fbfaff;
+  --color-surface-alt: #f4f5fb;
+  --color-surface-strong: #eceffa;
+  --color-success: #157347;
+  --color-success-soft: #e7f6ee;
+  --color-warning: #8a5a00;
+  --color-warning-soft: #fff4d6;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #0d7a3e;
+
+  /* --- Tipografía --- */
+  --font-sans: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md: 1.125rem;     /* 18px */
+  --text-lg: 1.25rem;      /* 20px */
+  --text-xl: 1.5rem;       /* 24px */
+  --text-2xl: clamp(1.75rem, 2.8vw, 2.25rem);
+  --text-3xl: clamp(2rem, 3.4vw, 2.75rem);
+  --text-hero: clamp(2.35rem, 5.4vw, 4rem);
+
+  --leading-tight: 1.12;
+  --leading-snug: 1.3;
+  --leading-normal: 1.65;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* --- Espaciado --- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  --section-y: clamp(3.5rem, 7vw, 6rem);
+  --container: 74rem;      /* 1184px */
+  --gutter: clamp(1rem, 4vw, 2rem);
+
+  /* --- Bordes y sombras --- */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-2xl: 2.25rem;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(19, 27, 46, 0.05);
+  --shadow-sm: 0 4px 16px rgba(19, 27, 46, 0.06);
+  --shadow-md: 0 12px 32px rgba(19, 27, 46, 0.09);
+  --shadow-lg: 0 24px 60px rgba(19, 27, 46, 0.14);
+  --shadow-red: 0 14px 34px rgba(230, 24, 47, 0.22);
+  --shadow-blue: 0 14px 34px rgba(39, 53, 132, 0.18);
+
+  /* --- Interfaz --- */
+  --header-height: 5rem;
+  --header-height-mobile: 4.5rem;
+  --focus-ring: 0 0 0 3px rgba(39, 53, 132, 0.28);
+  --transition-fast: 160ms ease;
+  --transition-base: 240ms ease;
+  --transition-slow: 420ms ease;
+
+  --z-header: 60;
+  --z-menu: 70;
+  --z-whatsapp: 80;
+  --z-skip: 100;
+}
