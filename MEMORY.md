@@ -36,6 +36,8 @@ Lema: **English for life**.
 - Los textos no confirmados se marcan con `[PENDIENTE]` visible.
 - No se muestran fotos falsas. Las secciones de imagen quedan como placeholders hasta recibir material real.
 - **Nosotros** no inventa trayectoria, misión, visión, valores ni equipo: esos bloques quedan marcados como pendientes.
+- **Cursos** muestra la ruta de 6 módulos y los costos confirmados. Los contenidos de cada módulo, los horarios exactos y el diseño final del diploma quedan marcados como pendientes.
+- **Empresas** se limita a la oferta confirmada de capacitación en inglés para empresas; no inventa modalidades, contenidos, horarios, métricas, sectores ni certificaciones corporativas.
 - Se usan solo los datos aprobados en `AGENTS.md`.
 
 ### Formularios
@@ -61,7 +63,11 @@ Lema: **English for life**.
 - `css/components.css`
 - `css/pages/inicio.css`
 - `css/pages/nosotros.css`
+- `css/pages/cursos.css`
+- `css/pages/empresas.css`
 - `pages/nosotros.html`
+- `pages/cursos.html`
+- `pages/empresas.html`
 - `js/config.js`
 - `js/components.js`
 - `js/main.js`
@@ -71,8 +77,6 @@ Lema: **English for life**.
 
 ### Temporales
 
-- `pages/cursos.html`
-- `pages/empresas.html`
 - `pages/eventos.html`
 - `pages/preguntas-frecuentes.html`
 - `pages/preinscripcion.html`
@@ -105,16 +109,42 @@ Estas páginas muestran un aviso de “en construcción” con header y footer f
 - CTA final con pre-inscripción y WhatsApp.
 - No se usaron fotos falsas ni textos institucionales inventados.
 
-## 6. Pruebas realizadas
+## 6. Qué incluye Cursos
+
+- Hero con la ruta “De cero a B2, módulo a módulo”, datos del programa y tarjeta visual de 6 módulos.
+- Ruta de aprendizaje con punto de partida, meta B2 y C1 como nivel extra.
+- Seis tarjetas de módulos de 4 meses, con los contenidos marcados `[PENDIENTE]`.
+- Horarios presenciales de sábado en mañana o tarde, con la hora exacta marcada `[PENDIENTE]`.
+- Cuatro públicos: niños, jóvenes, adultos y empresas; los detalles de la capacitación empresarial quedan pendientes.
+- Costos confirmados: matrícula única de L. 1,000 y mensualidad de L. 1,500, pagaderos en el centro.
+- Examen final y diploma, con una vista ilustrativa marcada `[PENDIENTE]` de diseño final.
+- Pasos de pre-inscripción y una FAQ local con `<details>` nativo, sin JS adicional.
+- CTA final con pre-inscripción y WhatsApp.
+
+## 7. Qué incluye Empresas
+
+- Hero con la oferta de capacitación en inglés para empresas de Choluteca y la zona sur.
+- Ficha de contacto con WhatsApp, correo, ubicación y estado de la información empresarial.
+- Checklist para orientar la consulta: empresa, objetivo, participantes, nivel y horario preferido.
+- Datos confirmados del centro: oferta para empresas, aulas con A/C, áreas verdes y plataforma en línea.
+- Tres pasos de contacto: escribir, compartir datos del equipo y recibir orientación.
+- Seis preguntas frecuentes con `<details>` nativo, sin JS adicional.
+- CTA final con WhatsApp y página de contacto.
+- No se agregaron modalidades, contenidos, horarios, estadísticas, sectores ni certificaciones no confirmadas.
+- No se usa formulario en esta página; el formulario real se implementará en Contacto y Pre-inscripción.
+
+## 8. Pruebas realizadas
 
 - Servidor local en `http://localhost:8765/` con `python -m http.server 8765`.
 - Todas las rutas principales y assets responden `200` (HEAD).
 - Inicio probado en viewport real de 390 px y 1440 px.
 - **Nosotros** probado en 390, 768, 1024 y 1440 px.
+- **Cursos** probado en 390, 768, 1024 y 1440 px.
+- **Empresas** probado en 390, 768, 1024 y 1440 px.
 - Sin scroll horizontal en 390, 768 y 1024 px; en escritorio el ancho útil descuenta la barra de scroll.
 - `document.documentElement.scrollWidth === window.innerWidth` en móvil (390 px).
-- Un solo `<h1>` y jerarquía correcta en Nosotros.
-- Sin imágenes rotas, recursos 404 ni errores de consola.
+- Un solo `<h1>` y jerarquía correcta en Nosotros, Cursos y Empresas.
+- Sin imágenes rotas, recursos 404 ni errores de consola. Los logos con `loading="lazy"` se verificaron tras hacer scroll.
 - Menú móvil:
   - Abre y cierra.
   - Actualiza `aria-expanded`.
@@ -122,35 +152,38 @@ Estas páginas muestran un aviso de “en construcción” con header y footer f
   - Cierra con `Escape` y devuelve el foco al botón de apertura.
   - Mantiene el foco dentro del panel.
 - Header y footer aparecen correctamente en `/` y en `/pages/...`.
-- Enlace activo correcto en Nosotros.
+- Enlace activo correcto en Nosotros, Cursos y Empresas.
 - El botón de WhatsApp se oculta mientras el menú móvil está abierto.
-- Los 7 `[PENDIENTE]` de Nosotros son visibles.
-- Enlaces locales y assets de la página revisados.
+- Los 7 `[PENDIENTE]` de Nosotros, los 7 de Cursos y los 8 de Empresas son visibles.
+- Cursos: 8 secciones, 6 módulos, 4 públicos y 5 preguntas; el acordeón nativo abre y rota el icono.
+- Empresas: 6 secciones, 4 datos del centro, 3 pasos, 6 preguntas y 3 accesos de contacto; sin formulario ni restos de la página de construcción.
+- Enlaces locales y assets de Nosotros, Cursos y Empresas revisados.
 
-## 7. Pendientes de contenido
+## 9. Pendientes de contenido
 
 - Historia, misión, visión y valores.
 - Nombres y perfiles del equipo docente.
 - Testimonios reales y autorización de uso.
 - Descripciones de los 6 módulos.
+- Horarios exactos de las jornadas de mañana y tarde.
+- Detalles de la capacitación para empresas: contenidos, modalidad, horarios y condiciones.
+- Diseño final del diploma; por ahora es una vista ilustrativa.
 - Fechas, horarios y detalles de eventos y graduaciones.
 - Normas de asistencia, reposiciones y pagos.
 - Fotos reales del centro, clases y graduaciones.
 - Horario de atención administrativa.
 - URLs oficiales de Facebook, TikTok y YouTube.
 
-## 8. Próximos pasos
+## 10. Próximos pasos
 
-1. Implementar **Cursos**.
-2. Implementar **Empresas**.
-3. Implementar **Eventos y graduaciones** con calendario y galería.
-4. Implementar **Preguntas frecuentes** con buscador y acordeón.
-5. Implementar **Pre-inscripción** con formulario real.
-6. Implementar **Contacto** con formulario y mapa.
-7. Revisión final de accesibilidad, responsive, enlaces y `[PENDIENTE]`.
-8. Blog: no iniciar hasta que el cliente lo autorice.
+1. Implementar **Eventos y graduaciones** con calendario y galería.
+2. Implementar **Preguntas frecuentes** con buscador y acordeón.
+3. Implementar **Pre-inscripción** con formulario real.
+4. Implementar **Contacto** con formulario y mapa.
+5. Revisión final de accesibilidad, responsive, enlaces y `[PENDIENTE]`.
+6. Blog: no iniciar hasta que el cliente lo autorice.
 
-## 9. Notas para futuras sesiones
+## 11. Notas para futuras sesiones
 
 - Leer `AGENTS.md` antes de tocar archivos.
 - No inventar contenido para “completar” una sección; usar `[PENDIENTE]`.

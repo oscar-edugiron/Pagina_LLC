@@ -43,6 +43,8 @@ C:\Pagina_LLC\
 │  └─ pages\
 │     ├─ inicio.css
 │     ├─ nosotros.css
+│     ├─ cursos.css
+│     ├─ empresas.css
 │     ├─ construccion.css         → temporal para páginas aún no desarrolladas
 │     └─ (una hoja por página cuando se implemente)
 ├─ js\
@@ -236,8 +238,8 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
 
 1. Inicio ✅
 2. Nosotros ✅
-3. Cursos
-4. Empresas
+3. Cursos ✅
+4. Empresas ✅
 5. Eventos y graduaciones
 6. Preguntas frecuentes
 7. Pre-inscripción
@@ -268,8 +270,10 @@ Comprobaciones mínimas:
 
 - **Inicio:** completo.
 - **Nosotros:** completo, con historia, misión, visión, valores y equipo marcados `[PENDIENTE]`.
+- **Cursos:** completo, con contenidos de módulos, horarios exactos y diseño final del diploma marcados `[PENDIENTE]`.
+- **Empresas:** completo, con los detalles de la capacitación empresarial marcados `[PENDIENTE]`.
 - **Base compartida:** completa (CSS, JS, header, footer, WhatsApp, menú).
-- **Cursos a Contacto:** stubs temporales.
+- **Eventos a Contacto:** stubs temporales.
 - **Formularios:** el motor está creado en `forms.js`, pero todavía no hay formularios en páginas.
 - **FAQ/Eventos:** JS pendiente.
 - **Blog:** no iniciado.

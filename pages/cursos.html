@@ -4,8 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cursos | Language Learning Center (LLC)</title>
-  <meta name="description" content="Programa de inglés de LLC: 6 módulos de 4 meses, clases presenciales los sábados.">
+  <meta name="description" content="Programa de inglés de LLC: 6 módulos de 4 meses, de cero a B2, clases presenciales los sábados y capacitación para empresas.">
   <meta name="theme-color" content="#e6182f">
+  <meta name="robots" content="index, follow">
   <link rel="icon" href="../assets/img/logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,33 +15,670 @@
   <link rel="stylesheet" href="../css/variables.css">
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/components.css">
-  <link rel="stylesheet" href="../css/pages/construccion.css">
+  <link rel="stylesheet" href="../css/pages/cursos.css">
 </head>
 <body data-page="cursos" data-root="../">
   <a class="skip-link" href="#main-content">Saltar al contenido</a>
+  <noscript>
+    <div class="noscript">
+      Para ver el menú y el pie de página, activa JavaScript. El contenido principal sigue disponible.
+    </div>
+  </noscript>
+
+  <!-- Header y menú móvil generados por js/components.js -->
   <div id="site-header"></div>
 
   <main id="main-content">
-    <section class="construction">
-      <div class="container">
-        <div class="construction__card">
-          <span class="construction__icon material-symbols-outlined" aria-hidden="true">school</span>
-          <span class="pending">[PENDIENTE]</span>
-          <h1>Cursos</h1>
-          <p>
-            Esta sección se está construyendo. Aquí se detallarán los 6 módulos,
-            los niveles, los costos y el diploma.
+    <!-- =====================================================
+         Hero de Cursos
+         ===================================================== -->
+    <section class="page-hero page-hero--cursos">
+      <span class="course-hero__orb course-hero__orb--red" aria-hidden="true"></span>
+      <span class="course-hero__orb course-hero__orb--blue" aria-hidden="true"></span>
+
+      <div class="container course-hero">
+        <div class="course-hero__copy">
+          <nav class="breadcrumb" aria-label="Migas de pan">
+            <a href="../index.html">Inicio</a>
+            <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+            <span aria-current="page">Cursos</span>
+          </nav>
+
+          <p class="course-hero__badge">
+            <span class="course-hero__badge-dot" aria-hidden="true"></span>
+            Cursos · Programa de inglés
           </p>
-          <div class="construction__actions">
-            <a class="btn btn--primary" href="../index.html">Volver al inicio</a>
-            <a class="btn btn--soft" href="preinscripcion.html">Pre-inscripción</a>
+
+          <h1>
+            De cero a B2,
+            <span class="course-hero__highlight">módulo a módulo</span>
+          </h1>
+
+          <p class="course-hero__lead">
+            El programa de inglés de LLC se organiza en 6 módulos de 4 meses y
+            va de cero a B2, con C1 para quienes más se esfuerzan. Las clases son
+            presenciales los sábados, en la mañana o en la tarde.
+          </p>
+
+          <div class="course-hero__actions">
+            <a class="btn btn--primary btn--lg" href="preinscripcion.html">
+              Pre-inscríbete
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a
+              class="btn btn--soft btn--lg"
+              href="https://wa.me/50487339114?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20cursos%20de%20ingl%C3%A9s%20de%20LLC."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+              WhatsApp 8733-9114
+            </a>
+          </div>
+
+          <ul class="course-hero__facts" aria-label="Datos del programa">
+            <li class="course-hero__fact">
+              <span class="material-symbols-outlined" aria-hidden="true">layers</span>
+              <span>
+                <strong>6 módulos</strong>
+                <small>4 meses cada uno</small>
+              </span>
+            </li>
+            <li class="course-hero__fact">
+              <span class="material-symbols-outlined" aria-hidden="true">hourglass_top</span>
+              <span>
+                <strong>≈ 2 años</strong>
+                <small>Duración total</small>
+              </span>
+            </li>
+            <li class="course-hero__fact">
+              <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+              <span>
+                <strong>Sábados</strong>
+                <small>Mañana o tarde</small>
+              </span>
+            </li>
+            <li class="course-hero__fact">
+              <span class="material-symbols-outlined" aria-hidden="true">school</span>
+              <span>
+                <strong>B2 / C1</strong>
+                <small>Meta de nivel</small>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="course-hero__visual">
+          <article class="course-summary">
+            <div class="course-summary__top">
+              <span class="pill pill--blue">Programa de inglés</span>
+              <span class="course-summary__years">≈ 2 años</span>
+            </div>
+
+            <p class="course-summary__eyebrow">Ruta de aprendizaje</p>
+            <p class="course-summary__big">
+              <strong>6</strong>
+              <span>módulos</span>
+            </p>
+            <p class="course-summary__sub">4 meses cada uno</p>
+
+            <div class="course-summary__bars" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <div class="course-summary__levels" aria-label="Desde cero hasta B2, con C1 como meta extra">
+              <div class="course-summary__level">
+                <small>Inicio</small>
+                <strong>Cero</strong>
+              </div>
+              <span class="material-symbols-outlined course-summary__arrow" aria-hidden="true">arrow_forward</span>
+              <div class="course-summary__level">
+                <small>Meta</small>
+                <strong>B2</strong>
+              </div>
+              <span class="material-symbols-outlined course-summary__arrow" aria-hidden="true">arrow_forward</span>
+              <div class="course-summary__level course-summary__level--accent">
+                <small>Extra</small>
+                <strong>C1</strong>
+              </div>
+            </div>
+
+            <p class="course-summary__caption">
+              C1 para quienes más se esfuerzan.
+            </p>
+
+            <div class="course-summary__footer">
+              <span class="material-symbols-outlined" aria-hidden="true">calendar_month</span>
+              <strong>Sábados</strong>
+              <span class="course-summary__separator" aria-hidden="true">·</span>
+              <span>Mañana o tarde</span>
+            </div>
+          </article>
+
+          <div class="course-note">
+            <span class="icon-tile icon-tile--red material-symbols-outlined" aria-hidden="true">verified</span>
+            <span>
+              <strong>Examen final + diploma</strong>
+              <span>Certifica el nivel alcanzado.</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         La ruta y el horario
+         ===================================================== -->
+    <section class="section" id="ruta">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow">La ruta</span>
+          <h2 class="section-head__title">Seis módulos de 4 meses</h2>
+          <p class="section-head__text">
+            La formación avanza por módulos. Al completar los 6, el programa
+            cubre aproximadamente 2 años y lleva la ruta de cero a B2, con C1
+            para quienes más se esfuerzan.
+          </p>
+        </div>
+
+        <div class="course-route" data-reveal>
+          <div class="course-route__targets">
+            <div class="course-target">
+              <span>Punto de partida</span>
+              <strong>Cero</strong>
+            </div>
+            <span class="course-route__arrow material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            <div class="course-target course-target--red">
+              <span>Meta del programa</span>
+              <strong>B2</strong>
+            </div>
+            <div class="course-target course-target--blue">
+              <span>Para quienes más se esfuerzan</span>
+              <strong>C1</strong>
+            </div>
+          </div>
+
+          <div class="course-modules" aria-label="Seis módulos del programa">
+            <article class="course-module">
+              <span class="course-module__num">01</span>
+              <h3>Módulo 1</h3>
+              <p>4 meses</p>
+            </article>
+            <article class="course-module">
+              <span class="course-module__num">02</span>
+              <h3>Módulo 2</h3>
+              <p>4 meses</p>
+            </article>
+            <article class="course-module">
+              <span class="course-module__num">03</span>
+              <h3>Módulo 3</h3>
+              <p>4 meses</p>
+            </article>
+            <article class="course-module">
+              <span class="course-module__num">04</span>
+              <h3>Módulo 4</h3>
+              <p>4 meses</p>
+            </article>
+            <article class="course-module">
+              <span class="course-module__num">05</span>
+              <h3>Módulo 5</h3>
+              <p>4 meses</p>
+            </article>
+            <article class="course-module">
+              <span class="course-module__num">06</span>
+              <h3>Módulo 6</h3>
+              <p>4 meses</p>
+            </article>
+          </div>
+
+          <p class="course-route__note">
+            <span class="pending">[PENDIENTE]</span>
+            Descripción de los contenidos de cada módulo.
+          </p>
+        </div>
+
+        <div class="course-schedule" data-reveal>
+          <div class="course-schedule__intro">
+            <span class="icon-tile icon-tile--blue material-symbols-outlined" aria-hidden="true">calendar_month</span>
+            <div>
+              <span class="eyebrow eyebrow--blue">Horario</span>
+              <h3>Sábados, mañana o tarde</h3>
+              <p>
+                Las clases del programa son presenciales los sábados. La jornada
+                se elige entre mañana o tarde.
+              </p>
+            </div>
+          </div>
+
+          <div class="course-shifts">
+            <article class="course-shift">
+              <span class="course-shift__top">
+                <span class="material-symbols-outlined" aria-hidden="true">wb_sunny</span>
+                Jornada
+              </span>
+              <h4>Mañana</h4>
+              <p><span class="pending">[PENDIENTE]</span> Horario exacto.</p>
+            </article>
+            <article class="course-shift">
+              <span class="course-shift__top">
+                <span class="material-symbols-outlined" aria-hidden="true">wb_twilight</span>
+                Jornada
+              </span>
+              <h4>Tarde</h4>
+              <p><span class="pending">[PENDIENTE]</span> Horario exacto.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         Públicos
+         ===================================================== -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow eyebrow--blue">Públicos</span>
+          <h2 class="section-head__title">¿Para quién es el programa?</h2>
+          <p class="section-head__text">
+            El programa de inglés está dirigido a niños, jóvenes y adultos, y
+            también incluye capacitación para empresas.
+          </p>
+        </div>
+
+        <div class="course-audiences">
+          <article class="course-audience" data-reveal>
+            <div class="course-audience__top">
+              <span class="icon-tile icon-tile--red material-symbols-outlined" aria-hidden="true">child_care</span>
+              <span class="course-audience__num">01</span>
+            </div>
+            <h3>Niños</h3>
+            <p>
+              Programa de inglés para niños, con clases presenciales los sábados
+              en la mañana o en la tarde.
+            </p>
+            <a class="course-audience__link" href="preinscripcion.html">
+              Pre-inscripción
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="course-audience" data-reveal>
+            <div class="course-audience__top">
+              <span class="icon-tile icon-tile--blue material-symbols-outlined" aria-hidden="true">groups</span>
+              <span class="course-audience__num">02</span>
+            </div>
+            <h3>Jóvenes</h3>
+            <p>
+              Los jóvenes forman parte de la misma ruta de 6 módulos, con clases
+              presenciales los sábados.
+            </p>
+            <a class="course-audience__link" href="preinscripcion.html">
+              Pre-inscripción
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="course-audience" data-reveal>
+            <div class="course-audience__top">
+              <span class="icon-tile material-symbols-outlined" aria-hidden="true">work</span>
+              <span class="course-audience__num">03</span>
+            </div>
+            <h3>Adultos</h3>
+            <p>
+              Los adultos también pueden cursar la ruta de 6 módulos, con clases
+              presenciales los sábados.
+            </p>
+            <a class="course-audience__link" href="preinscripcion.html">
+              Pre-inscripción
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="course-audience" data-reveal>
+            <div class="course-audience__top">
+              <span class="icon-tile icon-tile--blue material-symbols-outlined" aria-hidden="true">business_center</span>
+              <span class="course-audience__num">04</span>
+            </div>
+            <h3>Empresas</h3>
+            <p>
+              Capacitación en inglés para empresas. Escríbenos para conocer la
+              información disponible.
+            </p>
+            <p class="course-audience__pending">
+              <span class="pending">[PENDIENTE]</span> Detalles de la capacitación.
+            </p>
+            <a class="course-audience__link" href="empresas.html">
+              Ver empresas
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         Inversión
+         ===================================================== -->
+    <section class="section" id="inversion">
+      <div class="container course-pricing">
+        <div class="course-pricing__copy" data-reveal>
+          <span class="eyebrow">Inversión</span>
+          <h2>Costos del programa</h2>
+          <p>
+            La matrícula y la mensualidad se pagan directamente en el centro.
+            No se cobra nada en línea.
+          </p>
+
+          <ul class="course-checks">
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              6 módulos de 4 meses cada uno.
+            </li>
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              Clases presenciales los sábados.
+            </li>
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              Plataforma en línea para practicar en casa.
+            </li>
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              Examen final y diploma que certifica el nivel.
+            </li>
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              Aulas con aire acondicionado y áreas verdes.
+            </li>
+          </ul>
+
+          <p class="course-pricing__note">
+            <span class="material-symbols-outlined" aria-hidden="true">info</span>
+            La pre-inscripción solo registra tus datos; la administración
+            confirma por WhatsApp.
+          </p>
+        </div>
+
+        <aside class="course-price-card" data-reveal>
+          <span class="pill pill--white">Pago en el centro</span>
+          <p class="course-price-card__eyebrow">Programa de inglés</p>
+          <h3>Matrícula y mensualidad</h3>
+
+          <div class="course-price-card__rows">
+            <div class="course-price-card__row">
+              <span>Matrícula</span>
+              <strong>L. 1,000</strong>
+              <small>Pago único</small>
+            </div>
+            <div class="course-price-card__row">
+              <span>Mensualidad</span>
+              <strong>L. 1,500</strong>
+              <small>Por mes</small>
+            </div>
+          </div>
+
+          <p class="course-price-card__note">
+            Los pagos se realizan directamente en el centro, en Choluteca.
+          </p>
+
+          <a class="btn btn--white btn--block" href="preinscripcion.html">
+            Pre-inscribirme
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a class="course-price-card__link" href="preguntas-frecuentes.html">
+            Ver preguntas sobre pagos
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         Diploma
+         ===================================================== -->
+    <section class="section section--alt" id="diploma">
+      <div class="container course-diploma">
+        <div class="course-diploma__copy" data-reveal>
+          <span class="eyebrow">Al finalizar</span>
+          <h2>Examen final y diploma</h2>
+          <p>
+            Al completar los 6 módulos, presentas un examen final y recibes un
+            diploma que certifica el nivel alcanzado.
+          </p>
+
+          <ul class="course-diploma__list">
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              Examen final al completar el programa.
+            </li>
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              Diploma que certifica el nivel alcanzado.
+            </li>
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              Formación de aproximadamente 2 años.
+            </li>
+          </ul>
+
+          <a class="btn btn--soft" href="preguntas-frecuentes.html">
+            Ver preguntas frecuentes
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="course-diploma__visual" data-reveal>
+          <article class="diploma-card">
+            <div class="diploma-card__head">
+              <img
+                src="../assets/img/logo.png"
+                alt=""
+                width="270"
+                height="252"
+                loading="lazy"
+              >
+              <span>Language Learning Center</span>
+            </div>
+
+            <p class="diploma-card__eyebrow">English for life</p>
+            <p class="diploma-card__title">Diploma</p>
+            <p class="diploma-card__sub">Certifica el nivel alcanzado</p>
+
+            <span class="diploma-card__seal material-symbols-outlined" aria-hidden="true">workspace_premium</span>
+
+            <div class="diploma-card__footer">
+              <span>Choluteca, Honduras</span>
+              <span>LLC</span>
+            </div>
+            <p class="diploma-card__note">
+              Vista ilustrativa ·
+              <span class="pending">[PENDIENTE]</span> diseño final.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         Cómo empezar
+         ===================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow eyebrow--blue">Cómo empezar</span>
+          <h2 class="section-head__title">Pasos para iniciar</h2>
+          <p class="section-head__text">
+            La pre-inscripción registra tus datos. La administración confirma por
+            WhatsApp y los pagos se realizan en el centro.
+          </p>
+        </div>
+
+        <ol class="course-steps">
+          <li class="course-step" data-reveal>
+            <span class="course-step__num">01</span>
+            <h3>Pre-inscríbete</h3>
+            <p>Completa tus datos en la página de pre-inscripción.</p>
+          </li>
+          <li class="course-step" data-reveal>
+            <span class="course-step__num">02</span>
+            <h3>Confirma por WhatsApp</h3>
+            <p>La administración revisa tu registro y te confirma por WhatsApp.</p>
+          </li>
+          <li class="course-step" data-reveal>
+            <span class="course-step__num">03</span>
+            <h3>Paga en el centro</h3>
+            <p>La matrícula y la mensualidad se pagan directamente en el centro.</p>
+          </li>
+          <li class="course-step" data-reveal>
+            <span class="course-step__num">04</span>
+            <h3>Comienza tus clases</h3>
+            <p>Las clases son presenciales los sábados, en la mañana o en la tarde.</p>
+          </li>
+        </ol>
+
+        <div class="course-steps__actions">
+          <a class="btn btn--primary" href="preinscripcion.html">
+            Ir a pre-inscripción
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a
+            class="btn btn--soft"
+            href="https://wa.me/50487339114?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20cursos%20de%20ingl%C3%A9s%20de%20LLC."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            Preguntar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         Preguntas frecuentes
+         ===================================================== -->
+    <section class="section section--alt">
+      <div class="container course-faq">
+        <div class="course-faq__copy" data-reveal>
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Dudas sobre los cursos</h2>
+          <p>
+            Respuestas confirmadas sobre duración, niveles, horarios, costos y
+            diploma.
+          </p>
+          <a class="btn btn--soft" href="preguntas-frecuentes.html">
+            Ver todas las preguntas
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="course-faq__list" data-reveal>
+          <details class="course-faq__item">
+            <summary>
+              ¿Cuánto dura el programa?
+              <span class="material-symbols-outlined" aria-hidden="true">add</span>
+            </summary>
+            <p>
+              Son 6 módulos de 4 meses cada uno, aproximadamente 2 años en total.
+            </p>
+          </details>
+
+          <details class="course-faq__item">
+            <summary>
+              ¿Qué nivel puedo alcanzar?
+              <span class="material-symbols-outlined" aria-hidden="true">add</span>
+            </summary>
+            <p>
+              La ruta va de cero a B2. Quienes más se esfuerzan pueden alcanzar
+              el nivel C1.
+            </p>
+          </details>
+
+          <details class="course-faq__item">
+            <summary>
+              ¿Cuándo son las clases?
+              <span class="material-symbols-outlined" aria-hidden="true">add</span>
+            </summary>
+            <p>
+              Las clases son presenciales los sábados, en la mañana o en la
+              tarde. El horario exacto está
+              <span class="pending">[PENDIENTE]</span>.
+            </p>
+          </details>
+
+          <details class="course-faq__item">
+            <summary>
+              ¿Cuánto cuesta estudiar en LLC?
+              <span class="material-symbols-outlined" aria-hidden="true">add</span>
+            </summary>
+            <p>
+              La matrícula es un pago único de L. 1,000 y la mensualidad es de
+              L. 1,500. Los pagos se realizan en el centro.
+            </p>
+          </details>
+
+          <details class="course-faq__item">
+            <summary>
+              ¿Qué recibo al finalizar?
+              <span class="material-symbols-outlined" aria-hidden="true">add</span>
+            </summary>
+            <p>
+              Al completar el programa presentas un examen final y recibes un
+              diploma que certifica el nivel alcanzado.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CTA final
+         ===================================================== -->
+    <section class="section course-cta">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <span class="cta-band__orb cta-band__orb--one" aria-hidden="true"></span>
+          <span class="cta-band__orb cta-band__orb--two" aria-hidden="true"></span>
+
+          <div class="cta-band__grid">
+            <div>
+              <span class="pill pill--white">English for life</span>
+              <h2>Empieza tu ruta hacia el inglés</h2>
+              <p>
+                Revisa el programa, resuelve tus dudas o deja tus datos para la
+                pre-inscripción. La administración te confirmará por WhatsApp.
+              </p>
+            </div>
+
+            <div class="cta-band__actions">
+              <a class="btn btn--white btn--lg" href="preinscripcion.html">
+                Pre-inscripción
+                <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              </a>
+              <a
+                class="btn btn--ghost-light btn--lg"
+                href="https://wa.me/50487339114?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20cursos%20de%20ingl%C3%A9s%20de%20LLC."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                WhatsApp
+              </a>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Footer y WhatsApp generados por js/components.js -->
   <div id="site-footer"></div>
+
   <script src="../js/config.js" defer></script>
   <script src="../js/components.js" defer></script>
   <script src="../js/main.js" defer></script>
