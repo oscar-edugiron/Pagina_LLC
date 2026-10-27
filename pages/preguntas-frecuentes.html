@@ -4,8 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Preguntas frecuentes | Language Learning Center (LLC)</title>
-  <meta name="description" content="Preguntas frecuentes sobre costos, horarios, asistencia y certificación en LLC.">
+  <meta name="description" content="Respuestas sobre costos, horarios, preinscripción, diploma, empresas y eventos de Language Learning Center en Choluteca.">
   <meta name="theme-color" content="#e6182f">
+  <meta name="robots" content="index, follow">
   <link rel="icon" href="../assets/img/logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,35 +15,860 @@
   <link rel="stylesheet" href="../css/variables.css">
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/components.css">
-  <link rel="stylesheet" href="../css/pages/construccion.css">
+  <link rel="stylesheet" href="../css/pages/preguntas-frecuentes.css">
 </head>
 <body data-page="preguntas-frecuentes" data-root="../">
   <a class="skip-link" href="#main-content">Saltar al contenido</a>
+  <noscript>
+    <div class="noscript">
+      La búsqueda necesita JavaScript. Todas las preguntas están disponibles más abajo.
+    </div>
+  </noscript>
+
+  <!-- Header y menú móvil generados por js/components.js -->
   <div id="site-header"></div>
 
-  <main id="main-content">
-    <section class="construction">
+  <main id="main-content" data-faq>
+    <!-- =====================================================
+         Hero
+         ===================================================== -->
+    <section class="page-hero page-hero--faq">
+      <span class="faq-hero__orb faq-hero__orb--red" aria-hidden="true"></span>
+      <span class="faq-hero__orb faq-hero__orb--blue" aria-hidden="true"></span>
+
       <div class="container">
-        <div class="construction__card">
-          <span class="construction__icon material-symbols-outlined" aria-hidden="true">help</span>
-          <span class="pending">[PENDIENTE]</span>
-          <h1>Preguntas frecuentes</h1>
-          <p>
-            Esta sección se está construyendo. Aquí se publicarán las respuestas
-            sobre pagos, asistencia, reposiciones y certificación.
+        <div class="faq-hero">
+          <nav class="breadcrumb" aria-label="Migas de pan">
+            <a href="../index.html">Inicio</a>
+            <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+            <span aria-current="page">Preguntas frecuentes</span>
+          </nav>
+
+          <p class="faq-hero__badge">
+            <span class="faq-hero__badge-dot" aria-hidden="true"></span>
+            Centro de respuestas · LLC
           </p>
-          <div class="construction__actions">
-            <a class="btn btn--primary" href="../index.html">Volver al inicio</a>
-            <a class="btn btn--soft" href="contacto.html">Hacer una consulta</a>
+
+          <h1>
+            Preguntas
+            <span class="faq-hero__highlight">frecuentes</span>
+          </h1>
+
+          <p class="faq-hero__lead">
+            Encuentra información sobre el programa, horarios, costos,
+            preinscripción, diploma y empresas. Busca una palabra o explora por
+            tema.
+          </p>
+
+          <form
+            class="faq-search"
+            role="search"
+            aria-label="Buscar preguntas frecuentes"
+            data-faq-search-form
+          >
+            <span class="faq-search__icon material-symbols-outlined" aria-hidden="true">search</span>
+            <label class="visually-hidden" for="faq-search">Buscar en las preguntas frecuentes</label>
+            <input
+              id="faq-search"
+              name="q"
+              type="search"
+              placeholder="Busca por tema: costos, horarios, diploma..."
+              autocomplete="off"
+              spellcheck="false"
+              enterkeyhint="search"
+              data-faq-input
+            >
+            <button
+              class="faq-search__clear"
+              type="button"
+              aria-label="Borrar búsqueda"
+              data-faq-clear
+              hidden
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">close</span>
+            </button>
+            <button class="faq-search__submit" type="submit" aria-label="Buscar preguntas">
+              <span class="material-symbols-outlined" aria-hidden="true">search</span>
+              <span>Buscar</span>
+            </button>
+          </form>
+
+          <ul class="faq-hero__stats" aria-label="Datos rápidos de LLC">
+            <li class="faq-stat">
+              <span class="faq-stat__icon material-symbols-outlined" aria-hidden="true">help</span>
+              <span>
+                <strong>25 preguntas</strong>
+                <small>por tema</small>
+              </span>
+            </li>
+            <li class="faq-stat">
+              <span class="faq-stat__icon material-symbols-outlined" aria-hidden="true">layers</span>
+              <span>
+                <strong>6 módulos</strong>
+                <small>4 meses cada uno</small>
+              </span>
+            </li>
+            <li class="faq-stat">
+              <span class="faq-stat__icon material-symbols-outlined" aria-hidden="true">trending_up</span>
+              <span>
+                <strong>B2 / C1</strong>
+                <small>nivel meta</small>
+              </span>
+            </li>
+            <li class="faq-stat">
+              <span class="faq-stat__icon material-symbols-outlined" aria-hidden="true">payments</span>
+              <span>
+                <strong>L. 1,500</strong>
+                <small>mensualidad</small>
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         Buscador y preguntas
+         ===================================================== -->
+    <section class="section" id="explorar">
+      <div class="container">
+        <div class="faq-toolbar">
+          <div>
+            <span class="eyebrow">Explora por tema</span>
+            <h2>Encuentra tu respuesta</h2>
+          </div>
+          <p class="faq-status" data-faq-status aria-live="polite" tabindex="-1">
+            25 preguntas disponibles.
+          </p>
+        </div>
+
+        <div class="faq-filters" role="group" aria-label="Filtrar preguntas por tema">
+          <button
+            class="faq-filter"
+            type="button"
+            data-faq-filter="all"
+            data-faq-label="Todas"
+            aria-pressed="true"
+            aria-controls="faq-resultados"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">apps</span>
+            Todas
+          </button>
+          <button
+            class="faq-filter"
+            type="button"
+            data-faq-filter="programa"
+            data-faq-label="Programa"
+            aria-pressed="false"
+            aria-controls="faq-resultados"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">school</span>
+            Programa
+          </button>
+          <button
+            class="faq-filter"
+            type="button"
+            data-faq-filter="horarios"
+            data-faq-label="Horarios"
+            aria-pressed="false"
+            aria-controls="faq-resultados"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+            Horarios
+          </button>
+          <button
+            class="faq-filter"
+            type="button"
+            data-faq-filter="costos"
+            data-faq-label="Costos"
+            aria-pressed="false"
+            aria-controls="faq-resultados"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">payments</span>
+            Costos
+          </button>
+          <button
+            class="faq-filter"
+            type="button"
+            data-faq-filter="inscripcion"
+            data-faq-label="Inscripción"
+            aria-pressed="false"
+            aria-controls="faq-resultados"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">assignment</span>
+            Inscripción
+          </button>
+          <button
+            class="faq-filter"
+            type="button"
+            data-faq-filter="diploma"
+            data-faq-label="Diploma"
+            aria-pressed="false"
+            aria-controls="faq-resultados"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span>
+            Diploma
+          </button>
+          <button
+            class="faq-filter"
+            type="button"
+            data-faq-filter="empresas"
+            data-faq-label="Empresas"
+            aria-pressed="false"
+            aria-controls="faq-resultados"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">business_center</span>
+            Empresas
+          </button>
+        </div>
+
+        <div class="faq-layout">
+          <div class="faq-results" id="faq-resultados">
+
+            <!-- Programa y niveles -->
+            <section class="faq-group" data-faq-group="programa" aria-labelledby="faq-title-programa">
+              <div class="faq-group__head">
+                <span class="faq-group__icon material-symbols-outlined" aria-hidden="true">school</span>
+                <h3 id="faq-title-programa">Programa y niveles</h3>
+              </div>
+
+              <div class="faq-list">
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="programa"
+                  data-keywords="programa curso cursos ingles ninos jovenes adultos empresas capacitacion"
+                  open
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Qué programa ofrece LLC?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Un programa de inglés para niños, jóvenes y adultos, además
+                      de capacitación para empresas en Choluteca y la zona sur.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="programa"
+                  data-keywords="duracion tiempo anos meses modulo modulos programa"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Cuánto dura el programa?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Son 6 módulos de 4 meses cada uno, aproximadamente 2 años en
+                      total.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="programa"
+                  data-keywords="nivel niveles b2 c1 alcanzar meta resultado"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Qué nivel puedo alcanzar?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      La ruta va de cero a B2. Quienes más se esfuerzan pueden
+                      alcanzar el nivel C1.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="programa"
+                  data-keywords="saber ingles principiante cero iniciar requisito"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Necesito saber inglés para empezar?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      No. La ruta del programa comienza desde cero y avanza hasta
+                      B2.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="programa"
+                  data-keywords="edad edades ninos jovenes adultos requisito"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Desde qué edad pueden estudiar?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      El programa atiende a niños, jóvenes y adultos. Los rangos de
+                      edad están <span class="pending">[PENDIENTE]</span>.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+
+            <!-- Horarios y modalidad -->
+            <section class="faq-group" data-faq-group="horarios" aria-labelledby="faq-title-horarios">
+              <div class="faq-group__head">
+                <span class="faq-group__icon material-symbols-outlined" aria-hidden="true">schedule</span>
+                <h3 id="faq-title-horarios">Horarios y modalidad</h3>
+              </div>
+
+              <div class="faq-list">
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="horarios"
+                  data-keywords="horario horarios clases sabado sabados manana tarde"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Cuándo son las clases?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Las clases son presenciales los sábados, en la mañana o en la
+                      tarde. El horario exacto está
+                      <span class="pending">[PENDIENTE]</span>.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="horarios"
+                  data-keywords="donde ubicacion direccion barrio brisas del sur choluteca"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Dónde se imparten las clases?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      En Barrio Brisas del Sur, Choluteca, Honduras.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="horarios"
+                  data-keywords="plataforma online en linea practicar casa acceso"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Hay plataforma en línea?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Sí. LLC cuenta con una plataforma en línea para practicar en
+                      casa.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="horarios"
+                  data-keywords="empresa empresas capacitacion sabado sabados horario"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿La capacitación para empresas es sabatina?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Las clases del programa general son los sábados, en la mañana
+                      o en la tarde. Los horarios de la capacitación empresarial
+                      están <span class="pending">[PENDIENTE]</span>.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+
+            <!-- Costos y pagos -->
+            <section class="faq-group" data-faq-group="costos" aria-labelledby="faq-title-costos">
+              <div class="faq-group__head">
+                <span class="faq-group__icon material-symbols-outlined" aria-hidden="true">payments</span>
+                <h3 id="faq-title-costos">Costos y pagos</h3>
+              </div>
+
+              <div class="faq-list">
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="costos"
+                  data-keywords="matricula precio costo pago unico 1000"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Cuánto cuesta la matrícula?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      La matrícula es un pago único de L. 1,000.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="costos"
+                  data-keywords="mensualidad cuota pago mensual 1500"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Cuánto es la mensualidad?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      La mensualidad es de L. 1,500.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="costos"
+                  data-keywords="pago pagar efectivo tarjeta transferencia banco en linea centro"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Cómo y dónde se paga?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      No se cobra nada en línea. La matrícula y la mensualidad se
+                      pagan en el centro.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="costos"
+                  data-keywords="incluye materiales libros plataforma servicios mensualidad"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Qué incluye la mensualidad?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      El detalle de los materiales y servicios incluidos en la
+                      mensualidad está <span class="pending">[PENDIENTE]</span>.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="costos"
+                  data-keywords="descuento beca devolucion reembolso politica pagos"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Hay descuentos, becas o devoluciones?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Las políticas de descuentos, becas y devoluciones están
+                      <span class="pending">[PENDIENTE]</span>.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+
+            <!-- Inscripción y asistencia -->
+            <section class="faq-group" data-faq-group="inscripcion" aria-labelledby="faq-title-inscripcion">
+              <div class="faq-group__head">
+                <span class="faq-group__icon material-symbols-outlined" aria-hidden="true">assignment</span>
+                <h3 id="faq-title-inscripcion">Inscripción y asistencia</h3>
+              </div>
+
+              <div class="faq-list">
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="inscripcion"
+                  data-keywords="preinscripcion inscribirme registro formulario whatsapp"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Cómo puedo preinscribirme?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Completa la
+                      <a href="preinscripcion.html">página de pre-inscripción</a>
+                      con tus datos. La administración confirma el proceso por
+                      WhatsApp.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="inscripcion"
+                  data-keywords="cupo reservar confirmar whatsapp preinscripcion"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿La preinscripción reserva un cupo?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      La preinscripción registra tus datos; la administración
+                      confirma por WhatsApp. No se cobra nada en línea.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="inscripcion"
+                  data-keywords="requisitos documentos necesito inscribirme"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Qué requisitos necesito?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Los requisitos de inscripción están
+                      <span class="pending">[PENDIENTE]</span>. Consulta con la
+                      administración.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="inscripcion"
+                  data-keywords="falta faltar ausencia reposicion asistencia clase"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Qué pasa si falto a una clase?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Las normas de asistencia y reposición están
+                      <span class="pending">[PENDIENTE]</span>.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="inscripcion"
+                  data-keywords="cambiar turno horario manana tarde"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Puedo cambiar de horario?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Las condiciones para cambiar de turno están
+                      <span class="pending">[PENDIENTE]</span>. Las clases se
+                      ofrecen en la mañana o en la tarde.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="inscripcion"
+                  data-keywords="examen nivelacion prueba nivel iniciar"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Hay examen de nivelación?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      El proceso de nivelación está
+                      <span class="pending">[PENDIENTE]</span>. La ruta regular
+                      del programa comienza desde cero.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+
+            <!-- Diploma y eventos -->
+            <section class="faq-group" data-faq-group="diploma" aria-labelledby="faq-title-diploma">
+              <div class="faq-group__head">
+                <span class="faq-group__icon material-symbols-outlined" aria-hidden="true">workspace_premium</span>
+                <h3 id="faq-title-diploma">Diploma y eventos</h3>
+              </div>
+
+              <div class="faq-list">
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="diploma"
+                  data-keywords="final finalizar diploma examen certificado recibo"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Qué recibo al finalizar?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Al completar el programa presentas un examen final y recibes
+                      un diploma que certifica el nivel alcanzado.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="diploma"
+                  data-keywords="diploma oficial acreditacion acreditado certificacion validez"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿El diploma es oficial o acreditado?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      El diploma certifica el nivel alcanzado al completar el
+                      programa. La información sobre acreditaciones externas está
+                      <span class="pending">[PENDIENTE]</span>.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="diploma"
+                  data-keywords="graduacion ceremonia fecha evento graduaciones"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Cuándo es la próxima graduación?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      La fecha y los detalles de las graduaciones están
+                      <span class="pending">[PENDIENTE]</span>. Consulta la
+                      <a href="eventos.html">página de Eventos</a>.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+
+            <!-- Empresas -->
+            <section class="faq-group" data-faq-group="empresas" aria-labelledby="faq-title-empresas">
+              <div class="faq-group__head">
+                <span class="faq-group__icon material-symbols-outlined" aria-hidden="true">business_center</span>
+                <h3 id="faq-title-empresas">Empresas</h3>
+              </div>
+
+              <div class="faq-list">
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="empresas"
+                  data-keywords="empresas capacitacion corporativa companias choluteca zona sur"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Atienden empresas?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Sí. LLC ofrece capacitación en inglés para empresas de
+                      Choluteca y la zona sur de Honduras.
+                    </p>
+                  </div>
+                </details>
+
+                <details
+                  class="faq-item"
+                  data-faq-item
+                  data-category="empresas"
+                  data-keywords="incluye contenido modalidad horario capacitacion empresas"
+                >
+                  <summary>
+                    <span class="faq-item__question">¿Qué incluye la capacitación para empresas?</span>
+                    <span class="faq-item__toggle material-symbols-outlined" aria-hidden="true">add</span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>
+                      Los contenidos, la modalidad y los horarios de la
+                      capacitación empresarial están
+                      <span class="pending">[PENDIENTE]</span>. Escríbenos para
+                      recibir la información disponible.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+
+            <div class="faq-empty" data-faq-empty hidden>
+              <span class="faq-empty__icon material-symbols-outlined" aria-hidden="true">search_off</span>
+              <h3>No encontramos esa pregunta</h3>
+              <p>
+                Prueba con otra palabra o consulta directamente por WhatsApp.
+              </p>
+              <div class="faq-empty__actions">
+                <button class="btn btn--primary" type="button" data-faq-reset>
+                  Ver todas las preguntas
+                </button>
+                <a
+                  class="btn btn--soft"
+                  href="https://wa.me/50487339114?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20LLC."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Preguntar por WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="faq-aside" aria-label="Ayuda adicional">
+            <div class="faq-contact-card">
+              <span class="faq-contact-card__orb faq-contact-card__orb--one" aria-hidden="true"></span>
+              <span class="faq-contact-card__orb faq-contact-card__orb--two" aria-hidden="true"></span>
+
+              <span class="icon-tile icon-tile--white material-symbols-outlined" aria-hidden="true">support_agent</span>
+              <p class="faq-contact-card__eyebrow">Contacto directo</p>
+              <h2>¿No encuentras tu respuesta?</h2>
+              <p>
+                Escríbenos por WhatsApp y consulta la información disponible sobre
+                el programa y el centro.
+              </p>
+
+              <a
+                class="btn btn--whatsapp btn--block"
+                href="https://wa.me/50487339114?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20LLC."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                Preguntar por WhatsApp
+              </a>
+
+              <a class="faq-contact-card__phone" href="tel:+50487337939">
+                <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                8733-7939
+              </a>
+
+              <div class="faq-contact-card__footer">
+                <a href="contacto.html">
+                  Ver todos los datos de contacto
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="faq-aside__info">
+              <h3>Datos del centro</h3>
+              <ul>
+                <li>
+                  <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+                  <span>Barrio Brisas del Sur, Choluteca, Honduras.</span>
+                </li>
+                <li>
+                  <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+                  <span>Clases presenciales los sábados, en la mañana o en la tarde.</span>
+                </li>
+                <li>
+                  <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+                  <a href="mailto:teachermarcio12@gmail.com">teachermarcio12@gmail.com</a>
+                </li>
+              </ul>
+              <a class="faq-aside__link" href="cursos.html">
+                Conocer los cursos
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CTA final
+         ===================================================== -->
+    <section class="section faq-cta">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <span class="cta-band__orb cta-band__orb--one" aria-hidden="true"></span>
+          <span class="cta-band__orb cta-band__orb--two" aria-hidden="true"></span>
+
+          <div class="cta-band__grid">
+            <div>
+              <span class="pill pill--white">LLC · English for life</span>
+              <h2>¿Listo para dar el siguiente paso?</h2>
+              <p>
+                Conoce la ruta de 6 módulos o inicia tu pre-inscripción. La
+                administración confirma el proceso por WhatsApp.
+              </p>
+            </div>
+
+            <div class="cta-band__actions">
+              <a class="btn btn--white btn--lg" href="preinscripcion.html">
+                <span class="material-symbols-outlined" aria-hidden="true">app_registration</span>
+                Pre-inscripción
+              </a>
+              <a class="btn btn--ghost-light btn--lg" href="cursos.html">
+                Ver cursos
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Footer y WhatsApp generados por js/components.js -->
   <div id="site-footer"></div>
+
   <script src="../js/config.js" defer></script>
   <script src="../js/components.js" defer></script>
   <script src="../js/main.js" defer></script>
+  <script src="../js/faq.js" defer></script>
 </body>
 </html>

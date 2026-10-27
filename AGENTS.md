@@ -46,6 +46,7 @@ C:\Pagina_LLC\
 │     ├─ cursos.css
 │     ├─ empresas.css
 │     ├─ eventos.css
+│     ├─ preguntas-frecuentes.css
 │     ├─ construccion.css         → temporal para páginas aún no desarrolladas
 │     └─ (una hoja por página cuando se implemente)
 ├─ js\
@@ -53,7 +54,7 @@ C:\Pagina_LLC\
 │  ├─ components.js               → header, footer, WhatsApp y menú móvil
 │  ├─ main.js                     → año, sombra del header y animaciones
 │  ├─ forms.js                    → validación y envío de formularios
-│  ├─ faq.js                      → pendiente para la página de preguntas
+│  ├─ faq.js                      → búsqueda, filtros y accesibilidad de Preguntas frecuentes
 │  └─ eventos.js                  → no creado; solo si se agrega un calendario con fechas confirmadas
 ├─ assets\
 │  └─ img\logo.png                → logo oficial
@@ -104,7 +105,8 @@ C:\Pagina_LLC\
   - Añadir `data-form-status` dentro del formulario para mensajes de éxito/error.
   - Añadir `<input type="text" name="_honey" ...>` como trampa antispam.
   - Los campos obligatorios usan `required`; el JS agrega clases de error.
-- `faq.js` se creará cuando se implemente la página de preguntas. `eventos.js` no se creó: Eventos usa `<details>` nativo y no necesita calendario mientras no haya fechas confirmadas.
+- `faq.js`: búsqueda por texto y filtros por categoría en Preguntas frecuentes. Usa debounce, estados con `aria-live`, limpieza/reset y foco en el resultado; no usa módulos ES.
+- `eventos.js` no se creó: Eventos usa `<details>` nativo y no necesita calendario mientras no haya fechas confirmadas.
 - No usar módulos ES (`import/export`) porque el sitio debe funcionar con `file://`.
 
 ### CSS
@@ -242,11 +244,11 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
 3. Cursos ✅
 4. Empresas ✅
 5. Eventos y graduaciones ✅
-6. Preguntas frecuentes
+6. Preguntas frecuentes ✅
 7. Pre-inscripción
 8. Contacto
 
-Las páginas aún no desarrolladas son stubs temporales con `css/pages/construccion.css`. Reemplazarlas una por una, no todas de golpe.
+Pre-inscripción y Contacto siguen como stubs temporales con `css/pages/construccion.css`. Reemplazarlas una por una, no todas de golpe.
 
 ## 10. Verificación local
 
@@ -274,8 +276,9 @@ Comprobaciones mínimas:
 - **Cursos:** completo, con contenidos de módulos, horarios exactos y diseño final del diploma marcados `[PENDIENTE]`.
 - **Empresas:** completo, con los detalles de la capacitación empresarial marcados `[PENDIENTE]`.
 - **Eventos:** completo, con agenda, fechas, lugar, detalles y fotos marcados `[PENDIENTE]`; sin calendario inventado.
+- **Preguntas frecuentes:** completo, con buscador, filtros por categoría y 25 preguntas; 12 datos no confirmados siguen `[PENDIENTE]`.
 - **Base compartida:** completa (CSS, JS, header, footer, WhatsApp, menú).
-- **Preguntas frecuentes a Contacto:** stubs temporales.
+- **Pre-inscripción y Contacto:** stubs temporales.
 - **Formularios:** el motor está creado en `forms.js`, pero todavía no hay formularios en páginas.
-- **FAQ:** JS pendiente. **Eventos:** no requiere JS mientras no haya un calendario con fechas confirmadas.
+- **Eventos:** no requiere JS mientras no haya un calendario con fechas confirmadas.
 - **Blog:** no iniciado.

@@ -67,25 +67,27 @@ Lema: **English for life**.
 - `css/pages/cursos.css`
 - `css/pages/empresas.css`
 - `css/pages/eventos.css`
+- `css/pages/preguntas-frecuentes.css`
 - `pages/nosotros.html`
 - `pages/cursos.html`
 - `pages/empresas.html`
 - `pages/eventos.html`
+- `pages/preguntas-frecuentes.html`
 - `js/config.js`
 - `js/components.js`
 - `js/main.js`
+- `js/faq.js`
 - `js/forms.js` (motor listo, sin formularios conectados)
 - `AGENTS.md`
 - `MEMORY.md`
 
 ### Temporales
 
-- `pages/preguntas-frecuentes.html`
 - `pages/preinscripcion.html`
 - `pages/contacto.html`
 - `css/pages/construccion.css`
 
-Estas páginas muestran un aviso de “en construcción” con header y footer funcionales. Se reemplazarán una por una.
+Pre-inscripción y Contacto muestran un aviso de “en construcción” con header y footer funcionales. Se reemplazarán una por una.
 
 ## 4. Qué incluye Inicio
 
@@ -147,7 +149,17 @@ Estas páginas muestran un aviso de “en construcción” con header y footer f
 - CTA final con WhatsApp y contacto.
 - No se creó `js/eventos.js`: no hay calendario interactivo hasta que existan fechas confirmadas.
 
-## 9. Pruebas realizadas
+## 9. Qué incluye Preguntas frecuentes
+
+- Hero con buscador, cuatro datos rápidos y acceso a las categorías.
+- 25 preguntas con `<details>` nativo: Programa (5), Horarios (4), Costos (5), Inscripción (6), Diploma (3) y Empresas (2).
+- `js/faq.js`: búsqueda en pregunta y respuesta, normalización de acentos, debounce de 120 ms, filtros por categoría, limpieza/reset y autoapertura cuando queda un solo resultado.
+- El envío del buscador lleva el foco a la primera pregunta visible o al estado de resultados; el estado usa `aria-live`.
+- Estado vacío con botón para limpiar la búsqueda y acceso directo a WhatsApp.
+- Aside con contacto, datos aprobados y enlace a Cursos; CTA final.
+- 12 datos no confirmados marcados `[PENDIENTE]`; no se inventaron edades, horarios exactos, políticas ni acreditaciones.
+
+## 10. Pruebas realizadas
 
 - Servidor local en `http://localhost:8765/` con `python -m http.server 8765`.
 - Todas las rutas principales y assets responden `200` (HEAD).
@@ -156,9 +168,10 @@ Estas páginas muestran un aviso de “en construcción” con header y footer f
 - **Cursos** probado en 390, 768, 1024 y 1440 px.
 - **Empresas** probado en 390, 768, 1024 y 1440 px.
 - **Eventos** probado en 390, 768, 1024 y 1440 px.
+- **Preguntas frecuentes** probado en 390, 768, 1024 y 1440 px.
 - Sin scroll horizontal en 390, 768 y 1024 px; en escritorio el ancho útil descuenta la barra de scroll.
 - `document.documentElement.scrollWidth === window.innerWidth` en móvil (390 px).
-- Un solo `<h1>` y jerarquía correcta en Nosotros, Cursos, Empresas y Eventos.
+- Un solo `<h1>` y jerarquía correcta en Nosotros, Cursos, Empresas, Eventos y Preguntas frecuentes.
 - Sin imágenes rotas, recursos 404 ni errores de consola. Los logos con `loading="lazy"` se verificaron tras hacer scroll.
 - Menú móvil:
   - Abre y cierra.
@@ -167,15 +180,17 @@ Estas páginas muestran un aviso de “en construcción” con header y footer f
   - Cierra con `Escape` y devuelve el foco al botón de apertura.
   - Mantiene el foco dentro del panel.
 - Header y footer aparecen correctamente en `/` y en `/pages/...`.
-- Enlace activo correcto en Nosotros, Cursos, Empresas y Eventos.
+- Enlace activo correcto en Nosotros, Cursos, Empresas, Eventos y Preguntas frecuentes.
 - El botón de WhatsApp se oculta mientras el menú móvil está abierto.
-- Los 7 `[PENDIENTE]` de Nosotros, los 7 de Cursos, los 8 de Empresas y los 12 de Eventos son visibles.
+- Los 7 `[PENDIENTE]` de Nosotros, los 7 de Cursos, los 8 de Empresas, los 12 de Eventos y los 12 de Preguntas frecuentes son visibles.
 - Cursos: 8 secciones, 6 módulos, 4 públicos y 5 preguntas; el acordeón nativo abre y rota el icono.
 - Empresas: 6 secciones, 4 datos del centro, 3 pasos, 6 preguntas y 3 accesos de contacto; sin formulario ni restos de la página de construcción.
 - Eventos: 7 secciones, 5 preguntas, 3 tarjetas de galería y 3 canales de actualización; sin fechas, fotos ni calendario inventados.
-- Enlaces locales y assets de Nosotros, Cursos, Empresas y Eventos revisados.
+- Preguntas frecuentes: 3 secciones, 6 grupos, 25 preguntas y 7 filtros; búsqueda, filtros, reset, estado vacío y autoapertura verificados.
+- Preguntas frecuentes: envío del buscador con foco en la pregunta resultante; el menú móvil abre, cierra con `Escape` y devuelve el foco.
+- Enlaces locales y assets de Nosotros, Cursos, Empresas, Eventos y Preguntas frecuentes revisados.
 
-## 10. Pendientes de contenido
+## 11. Pendientes de contenido
 
 - Historia, misión, visión y valores.
 - Nombres y perfiles del equipo docente.
@@ -186,26 +201,30 @@ Estas páginas muestran un aviso de “en construcción” con header y footer f
 - Diseño final del diploma; por ahora es una vista ilustrativa.
 - Fechas, horarios y detalles de eventos y graduaciones.
 - Normas de asistencia, reposiciones y pagos.
+- Rangos de edad por público y contenido exacto de la mensualidad.
+- Política de descuentos, becas y devoluciones.
+- Requisitos de inscripción, cambios de horario y reglas de nivelación.
+- Acreditación externa del diploma y fecha de la próxima graduación.
 - Fotos reales del centro, clases y graduaciones.
 - Horario de atención administrativa.
 - URLs oficiales de Facebook, TikTok y YouTube.
 
-## 11. Próximos pasos
+## 12. Próximos pasos
 
-1. Implementar **Preguntas frecuentes** con buscador y acordeón (`js/faq.js`).
-2. Implementar **Pre-inscripción** con formulario real.
-3. Implementar **Contacto** con formulario y mapa.
-4. Agregar calendario a **Eventos** solo cuando existan fechas confirmadas.
-5. Revisión final de accesibilidad, responsive, enlaces y `[PENDIENTE]`.
-6. Blog: no iniciar hasta que el cliente lo autorice.
+1. Implementar **Pre-inscripción** con formulario real.
+2. Implementar **Contacto** con formulario y mapa.
+3. Agregar calendario a **Eventos** solo cuando existan fechas confirmadas.
+4. Revisión final de accesibilidad, responsive, enlaces y `[PENDIENTE]`.
+5. Blog: no iniciar hasta que el cliente lo autorice.
 
-## 12. Notas para futuras sesiones
+## 13. Notas para futuras sesiones
 
 - Leer `AGENTS.md` antes de tocar archivos.
 - No inventar contenido para “completar” una sección; usar `[PENDIENTE]`.
 - No agregar edades, horarios exactos, estadísticas, certificaciones ni nombres.
 - Mantener el orden CSS y de scripts.
 - **Eventos** no usa JS: `<details>` nativo y estados `[PENDIENTE]`; no crear `eventos.js` sin fechas reales.
+- **Preguntas frecuentes** usa `js/faq.js` con atributos `data-faq-*`; no duplicar esa lógica en otras páginas.
 - Probar siempre en 390, 768, 1024 y 1440 px.
 - Actualizar este archivo al terminar cada página.
 - No hacer commit ni push sin autorización.
