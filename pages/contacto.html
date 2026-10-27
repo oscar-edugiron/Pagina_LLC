@@ -4,7 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contacto | Language Learning Center (LLC)</title>
-  <meta name="description" content="Contacta a Language Learning Center en Barrio Brisas del Sur, Choluteca, Honduras.">
+  <meta
+    name="description"
+    content="Contacta a Language Learning Center en Barrio Brisas del Sur, Choluteca. Escríbenos por WhatsApp, teléfono o formulario."
+  >
   <meta name="theme-color" content="#e6182f">
   <link rel="icon" href="../assets/img/logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,31 +17,480 @@
   <link rel="stylesheet" href="../css/variables.css">
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/components.css">
-  <link rel="stylesheet" href="../css/pages/construccion.css">
+  <link rel="stylesheet" href="../css/pages/contacto.css">
 </head>
 <body data-page="contacto" data-root="../">
   <a class="skip-link" href="#main-content">Saltar al contenido</a>
   <div id="site-header"></div>
 
   <main id="main-content">
-    <section class="construction">
+    <!-- =====================================================
+         Hero y canales directos
+         ===================================================== -->
+    <section class="page-hero contact-hero">
       <div class="container">
-        <div class="construction__card">
-          <span class="construction__icon material-symbols-outlined" aria-hidden="true">call</span>
-          <span class="pending">[PENDIENTE]</span>
-          <h1>Contacto</h1>
-          <p>
-            Esta sección se está construyendo. Aquí estarán el formulario, el
-            mapa y los datos de contacto del centro.
+        <nav class="breadcrumb" aria-label="Migas de pan">
+          <a href="../index.html">Inicio</a>
+          <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+          <span aria-current="page">Contacto</span>
+        </nav>
+
+        <div class="contact-hero__grid">
+          <div class="contact-hero__copy">
+            <span class="eyebrow">
+              <span class="eyebrow__dot" aria-hidden="true"></span>
+              Contacto LLC
+            </span>
+            <h1>
+              Hablemos de tu
+              <span>aprendizaje de inglés</span>
+            </h1>
+            <p class="contact-hero__lead">
+              Escríbenos por WhatsApp, llámanos o envía el formulario. Estamos
+              en Barrio Brisas del Sur, Choluteca, y la administración dará
+              seguimiento a tu consulta.
+            </p>
+
+            <div class="contact-hero__actions">
+              <a
+                class="btn btn--primary btn--lg"
+                href="https://wa.me/50487339114?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20cursos%20de%20ingl%C3%A9s%20de%20LLC."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                Escribir por WhatsApp
+              </a>
+              <a class="btn btn--outline btn--lg" href="#formulario">
+                <span class="material-symbols-outlined" aria-hidden="true">edit_note</span>
+                Enviar un mensaje
+              </a>
+            </div>
+
+            <ul class="contact-hero__facts" aria-label="Datos de contacto y clases">
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+                <span>
+                  <strong>Choluteca</strong>
+                  <small>Barrio Brisas del Sur</small>
+                </span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true">phone_in_talk</span>
+                <span>
+                  <strong>WhatsApp</strong>
+                  <small>8733-9114 / 8733-7939</small>
+                </span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true">calendar_month</span>
+                <span>
+                  <strong>Clases sabatinas</strong>
+                  <small>Mañana o tarde</small>
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="contact-direct" aria-labelledby="contact-direct-title">
+            <span class="contact-direct__orb" aria-hidden="true"></span>
+            <span class="contact-direct__tag">Canales directos</span>
+            <h2 id="contact-direct-title">Contacto directo</h2>
+            <p class="contact-direct__lead">
+              Elige el medio que prefieras. La administración dará seguimiento
+              a tu mensaje.
+            </p>
+
+            <div class="contact-direct__list">
+              <a class="contact-direct__item" href="tel:+50487339114">
+                <span class="contact-direct__icon contact-direct__icon--whatsapp">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                </span>
+                <span class="contact-direct__text">
+                  <span class="contact-direct__label">Teléfono / WhatsApp</span>
+                  <strong>8733-9114</strong>
+                </span>
+                <span class="material-symbols-outlined contact-direct__arrow" aria-hidden="true">north_east</span>
+              </a>
+
+              <a class="contact-direct__item" href="tel:+50487337939">
+                <span class="contact-direct__icon">
+                  <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                </span>
+                <span class="contact-direct__text">
+                  <span class="contact-direct__label">Teléfono alterno</span>
+                  <strong>8733-7939</strong>
+                </span>
+                <span class="material-symbols-outlined contact-direct__arrow" aria-hidden="true">north_east</span>
+              </a>
+
+              <a class="contact-direct__item contact-direct__item--email" href="mailto:teachermarcio12@gmail.com">
+                <span class="contact-direct__icon">
+                  <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+                </span>
+                <span class="contact-direct__text">
+                  <span class="contact-direct__label">Correo electrónico</span>
+                  <strong>teachermarcio12@gmail.com</strong>
+                </span>
+                <span class="material-symbols-outlined contact-direct__arrow" aria-hidden="true">north_east</span>
+              </a>
+
+              <a
+                class="contact-direct__item"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Barrio+Brisas+del+Sur%2C+Choluteca%2C+Honduras"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-direct__icon">
+                  <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+                </span>
+                <span class="contact-direct__text">
+                  <span class="contact-direct__label">Ubicación</span>
+                  <strong>Barrio Brisas del Sur</strong>
+                </span>
+                <span class="material-symbols-outlined contact-direct__arrow" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+
+            <div class="contact-direct__footer">
+              <span>English for life</span>
+              <span>LLC · Choluteca</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         Formulario, ubicación e información útil
+         ===================================================== -->
+    <section class="section section--alt contact-section" id="formulario">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow eyebrow--blue">Escríbenos</span>
+          <h2 class="section-head__title">Envíanos un mensaje</h2>
+          <p class="section-head__text">
+            Completa tus datos y cuéntanos qué necesitas. La administración dará
+            seguimiento a tu consulta por el medio que indiques.
           </p>
-          <div class="construction__actions">
-            <a class="btn btn--primary" href="../index.html">Volver al inicio</a>
-            <a
-              class="btn btn--whatsapp"
-              href="https://wa.me/50487339114?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20cursos%20de%20ingl%C3%A9s%20de%20LLC."
-              target="_blank"
-              rel="noopener noreferrer"
-            >WhatsApp</a>
+        </div>
+
+        <div class="contact-layout">
+          <form
+            class="form-card contact-form"
+            method="post"
+            data-llc-form="contacto"
+            data-wa-intro="Hola LLC, quiero enviar este mensaje de contacto:"
+            data-success-message="Recibimos tu mensaje. La administración dará seguimiento a tu consulta."
+            data-reveal
+          >
+            <div class="contact-form__head">
+              <span class="contact-form__tag">Formulario de contacto</span>
+              <h3>Cuéntanos qué necesitas</h3>
+              <p>
+                Los campos con <span class="required">*</span> son obligatorios.
+                Usa un número con WhatsApp activo.
+              </p>
+            </div>
+
+            <div class="contact-honeypot" aria-hidden="true">
+              <label for="contacto-honey">No completar este campo</label>
+              <input
+                id="contacto-honey"
+                name="_honey"
+                type="text"
+                tabindex="-1"
+                autocomplete="off"
+              >
+            </div>
+
+            <div class="form-grid">
+              <div class="form-row">
+                <div class="field">
+                  <label class="field__label" for="contacto-nombre">
+                    Nombre completo <span class="required">*</span>
+                  </label>
+                  <div class="field-control">
+                    <span class="field-control__icon material-symbols-outlined" aria-hidden="true">person</span>
+                    <input
+                      class="input"
+                      id="contacto-nombre"
+                      name="nombre"
+                      type="text"
+                      autocomplete="name"
+                      placeholder="Escribe tu nombre completo"
+                      minlength="3"
+                      maxlength="120"
+                      required
+                      data-label="Nombre"
+                      data-error-required="Escribe el nombre completo."
+                      data-error-pattern="Escribe al menos 3 caracteres."
+                      aria-describedby="contacto-nombre-error"
+                    >
+                  </div>
+                  <p class="field__error" id="contacto-nombre-error"></p>
+                </div>
+
+                <div class="field">
+                  <label class="field__label" for="contacto-telefono">
+                    Teléfono / WhatsApp <span class="required">*</span>
+                  </label>
+                  <div class="field-control">
+                    <span class="field-control__icon material-symbols-outlined" aria-hidden="true">call</span>
+                    <input
+                      class="input"
+                      id="contacto-telefono"
+                      name="telefono"
+                      type="tel"
+                      inputmode="tel"
+                      autocomplete="tel"
+                      placeholder="Ej. 8733-9114"
+                      pattern="[0-9+\(\) .\-]{8,20}"
+                      minlength="8"
+                      maxlength="20"
+                      required
+                      data-label="Teléfono / WhatsApp"
+                      data-error-required="Escribe un número de contacto."
+                      data-error-pattern="Escribe un número válido, por ejemplo 8733-9114."
+                      aria-describedby="contacto-telefono-hint contacto-telefono-error"
+                    >
+                  </div>
+                  <p class="field__hint" id="contacto-telefono-hint">
+                    Incluye el código de país si escribes desde fuera de Honduras.
+                  </p>
+                  <p class="field__error" id="contacto-telefono-error"></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label class="field__label" for="contacto-correo">
+                    Correo electrónico <span class="field__optional">(opcional)</span>
+                  </label>
+                  <div class="field-control">
+                    <span class="field-control__icon material-symbols-outlined" aria-hidden="true">mail</span>
+                    <input
+                      class="input"
+                      id="contacto-correo"
+                      name="correo"
+                      type="email"
+                      autocomplete="email"
+                      placeholder="nombre@correo.com"
+                      maxlength="120"
+                      data-label="Correo electrónico"
+                      data-error-email="Escribe un correo válido."
+                      aria-describedby="contacto-correo-hint contacto-correo-error"
+                    >
+                  </div>
+                  <p class="field__hint" id="contacto-correo-hint">
+                    Puedes dejarlo vacío si prefieres que te contactemos por WhatsApp o teléfono.
+                  </p>
+                  <p class="field__error" id="contacto-correo-error"></p>
+                </div>
+
+                <div class="field">
+                  <label class="field__label" for="contacto-asunto">
+                    Asunto <span class="required">*</span>
+                  </label>
+                  <div class="field-control field-control--select">
+                    <span class="field-control__icon material-symbols-outlined" aria-hidden="true">tune</span>
+                    <select
+                      class="select"
+                      id="contacto-asunto"
+                      name="asunto"
+                      required
+                      data-label="Asunto"
+                      data-error-required="Selecciona un asunto."
+                      aria-describedby="contacto-asunto-error"
+                    >
+                      <option value="" selected disabled>Selecciona una opción</option>
+                      <option value="Información general">Información general</option>
+                      <option value="Cursos y niveles">Cursos y niveles</option>
+                      <option value="Capacitación para empresas">Capacitación para empresas</option>
+                      <option value="Pre-inscripción">Pre-inscripción</option>
+                      <option value="Eventos y graduaciones">Eventos y graduaciones</option>
+                      <option value="Otro asunto">Otro asunto</option>
+                    </select>
+                  </div>
+                  <p class="field__error" id="contacto-asunto-error"></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="contacto-mensaje">
+                  Mensaje <span class="required">*</span>
+                </label>
+                <textarea
+                  class="textarea"
+                  id="contacto-mensaje"
+                  name="mensaje"
+                  rows="5"
+                  placeholder="Cuéntanos qué necesitas saber."
+                  minlength="10"
+                  maxlength="600"
+                  required
+                  data-label="Mensaje"
+                  data-error-required="Escribe tu mensaje."
+                  data-error-pattern="Cuéntanos un poco más."
+                  aria-describedby="contacto-mensaje-hint contacto-mensaje-error"
+                ></textarea>
+                <p class="field__hint" id="contacto-mensaje-hint">
+                  No incluyas datos sensibles en este espacio.
+                </p>
+                <p class="field__error" id="contacto-mensaje-error"></p>
+              </div>
+
+              <div class="field field--consent contact-consent">
+                <label class="checkbox">
+                  <input
+                    id="contacto-autorizacion"
+                    name="autorizacion"
+                    type="checkbox"
+                    value="Sí, autorizo el contacto"
+                    required
+                    data-label="Autorización de contacto"
+                    data-error-required="Marca esta casilla para continuar."
+                    aria-describedby="contacto-autorizacion-error"
+                  >
+                  <span>
+                    Autorizo que LLC use estos datos para responder esta consulta
+                    por WhatsApp, teléfono o correo. <span class="required">*</span>
+                  </span>
+                </label>
+                <p class="field__error" id="contacto-autorizacion-error"></p>
+              </div>
+
+              <div class="contact-submit">
+                <div
+                  class="form-status"
+                  data-form-status
+                  role="status"
+                  aria-live="polite"
+                  tabindex="-1"
+                ></div>
+
+                <button class="btn btn--primary btn--lg btn--block" type="submit">
+                  <span class="material-symbols-outlined" aria-hidden="true">send</span>
+                  Enviar mensaje
+                </button>
+                <p class="contact-submit__note">
+                  <span class="material-symbols-outlined" aria-hidden="true">lock</span>
+                  No incluyas datos sensibles en el formulario.
+                </p>
+              </div>
+            </div>
+          </form>
+
+          <aside class="contact-aside" aria-label="Ubicación e información del centro">
+            <article class="contact-location" data-reveal>
+              <div class="contact-location__visual" aria-hidden="true">
+                <span class="contact-location__grid"></span>
+                <span class="contact-location__road contact-location__road--one"></span>
+                <span class="contact-location__road contact-location__road--two"></span>
+                <span class="contact-location__badge">Choluteca, Honduras</span>
+                <span class="contact-location__pin">
+                  <span class="material-symbols-outlined">location_on</span>
+                </span>
+                <span class="contact-location__map-label">Barrio Brisas del Sur</span>
+              </div>
+              <div class="contact-location__body">
+                <span class="eyebrow">Dónde estamos</span>
+                <h3>Ubicación</h3>
+                <address>
+                  Barrio Brisas del Sur<br>
+                  Choluteca, Honduras
+                </address>
+                <p class="contact-location__pending">
+                  <span class="pending">[PENDIENTE]</span>
+                  Punto exacto y referencias para llegar.
+                </p>
+                <a
+                  class="btn btn--outline btn--block"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Barrio+Brisas+del+Sur%2C+Choluteca%2C+Honduras"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="material-symbols-outlined" aria-hidden="true">map</span>
+                  Abrir en Google Maps
+                </a>
+              </div>
+            </article>
+
+            <article class="contact-info" data-reveal>
+              <span class="eyebrow eyebrow--blue">Información útil</span>
+              <h3>Clases y atención</h3>
+
+              <ul class="contact-info__list">
+                <li>
+                  <span class="contact-info__icon material-symbols-outlined" aria-hidden="true">calendar_month</span>
+                  <span>
+                    <strong>Clases presenciales</strong>
+                    <small>Sábados, en la mañana o en la tarde.</small>
+                  </span>
+                </li>
+                <li>
+                  <span class="contact-info__icon material-symbols-outlined" aria-hidden="true">ac_unit</span>
+                  <span>
+                    <strong>Aulas climatizadas</strong>
+                    <small>Aulas con aire acondicionado.</small>
+                  </span>
+                </li>
+                <li>
+                  <span class="contact-info__icon material-symbols-outlined" aria-hidden="true">park</span>
+                  <span>
+                    <strong>Áreas verdes</strong>
+                    <small>Espacios abiertos dentro del centro.</small>
+                  </span>
+                </li>
+                <li>
+                  <span class="contact-info__icon material-symbols-outlined" aria-hidden="true">laptop_mac</span>
+                  <span>
+                    <strong>Plataforma en línea</strong>
+                    <small>Para practicar en casa.</small>
+                  </span>
+                </li>
+              </ul>
+
+              <p class="contact-info__pending">
+                <span class="pending">[PENDIENTE]</span>
+                Horario de atención administrativa.
+              </p>
+            </article>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CTA final
+         ===================================================== -->
+    <section class="section contact-cta">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <span class="cta-band__orb cta-band__orb--one" aria-hidden="true"></span>
+          <span class="cta-band__orb cta-band__orb--two" aria-hidden="true"></span>
+
+          <div class="cta-band__grid">
+            <div>
+              <span class="pill pill--white">
+                <span class="material-symbols-outlined" aria-hidden="true">how_to_reg</span>
+                Siguiente paso
+              </span>
+              <h2>¿Listo para pre-inscribirte?</h2>
+              <p>
+                Completa la pre-inscripción en línea y conoce el programa. La
+                matrícula y la mensualidad se pagan en el centro.
+              </p>
+            </div>
+            <div class="cta-band__actions">
+              <a class="btn btn--primary btn--lg" href="preinscripcion.html">
+                Ir a Pre-inscripción
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a class="btn btn--ghost-light btn--lg" href="preguntas-frecuentes.html">
+                Ver preguntas frecuentes
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -49,5 +501,6 @@
   <script src="../js/config.js" defer></script>
   <script src="../js/components.js" defer></script>
   <script src="../js/main.js" defer></script>
+  <script src="../js/forms.js" defer></script>
 </body>
 </html>

@@ -47,7 +47,8 @@ C:\Pagina_LLC\
 │     ├─ empresas.css
 │     ├─ eventos.css
 │     ├─ preguntas-frecuentes.css
-│     ├─ construccion.css         → temporal para páginas aún no desarrolladas
+│     ├─ preinscripcion.css
+│     ├─ contacto.css
 │     └─ (una hoja por página cuando se implemente)
 ├─ js\
 │  ├─ config.js                   → datos de contacto, redes y endpoint de formularios
@@ -105,6 +106,8 @@ C:\Pagina_LLC\
   - Añadir `data-form-status` dentro del formulario para mensajes de éxito/error.
   - Añadir `<input type="text" name="_honey" ...>` como trampa antispam.
   - Los campos obligatorios usan `required`; el JS agrega clases de error.
+  - Valida grupos de radios, campos opcionales vacíos, correo, `pattern` y `minlength`; enfoca el primer error y conserva un resumen por WhatsApp si falla el envío.
+  - `data-wa-intro` personaliza la introducción del resumen por WhatsApp; si falta, se usa un texto genérico.
 - `faq.js`: búsqueda por texto y filtros por categoría en Preguntas frecuentes. Usa debounce, estados con `aria-live`, limpieza/reset y foco en el resultado; no usa módulos ES.
 - `eventos.js` no se creó: Eventos usa `<details>` nativo y no necesita calendario mientras no haya fechas confirmadas.
 - No usar módulos ES (`import/export`) porque el sitio debe funcionar con `file://`.
@@ -178,6 +181,7 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
   - Normas de asistencia, reposiciones y pagos.
   - Fotos reales del centro, clases y graduaciones.
   - Enlaces oficiales de Facebook, TikTok y YouTube.
+  - Punto exacto y referencias para llegar al centro.
   - Horario de atención administrativa.
 - La página de blog **no se implementa todavía**.
 
@@ -245,10 +249,10 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
 4. Empresas ✅
 5. Eventos y graduaciones ✅
 6. Preguntas frecuentes ✅
-7. Pre-inscripción
-8. Contacto
+7. Pre-inscripción ✅
+8. Contacto ✅
 
-Pre-inscripción y Contacto siguen como stubs temporales con `css/pages/construccion.css`. Reemplazarlas una por una, no todas de golpe.
+Todas las páginas acordadas están completas. El stub `css/pages/construccion.css` se retiró.
 
 ## 10. Verificación local
 
@@ -277,8 +281,9 @@ Comprobaciones mínimas:
 - **Empresas:** completo, con los detalles de la capacitación empresarial marcados `[PENDIENTE]`.
 - **Eventos:** completo, con agenda, fechas, lugar, detalles y fotos marcados `[PENDIENTE]`; sin calendario inventado.
 - **Preguntas frecuentes:** completo, con buscador, filtros por categoría y 25 preguntas; 12 datos no confirmados siguen `[PENDIENTE]`.
+- **Pre-inscripción:** completa, con formulario real, validación y respaldo por WhatsApp; sin pagos en línea.
+- **Contacto:** completo, con canales directos, formulario, ubicación y datos útiles; punto exacto y horario administrativo siguen `[PENDIENTE]`.
 - **Base compartida:** completa (CSS, JS, header, footer, WhatsApp, menú).
-- **Pre-inscripción y Contacto:** stubs temporales.
-- **Formularios:** el motor está creado en `forms.js`, pero todavía no hay formularios en páginas.
+- **Formularios:** `forms.js` activo en Pre-inscripción y Contacto; ambos usan validación y respaldo por WhatsApp.
 - **Eventos:** no requiere JS mientras no haya un calendario con fechas confirmadas.
 - **Blog:** no iniciado.

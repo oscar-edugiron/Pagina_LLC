@@ -4,8 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pre-inscripción | Language Learning Center (LLC)</title>
-  <meta name="description" content="Formulario de pre-inscripción para el programa de inglés de LLC en Choluteca.">
+  <meta name="description" content="Completa tu pre-inscripción al programa de inglés de LLC en Choluteca. Registro de datos con confirmación por WhatsApp y pagos presenciales.">
   <meta name="theme-color" content="#e6182f">
+  <meta name="robots" content="index, follow">
   <link rel="icon" href="../assets/img/logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,26 +15,712 @@
   <link rel="stylesheet" href="../css/variables.css">
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/components.css">
-  <link rel="stylesheet" href="../css/pages/construccion.css">
+  <link rel="stylesheet" href="../css/pages/preinscripcion.css">
 </head>
 <body data-page="preinscripcion" data-root="../">
   <a class="skip-link" href="#main-content">Saltar al contenido</a>
+  <noscript>
+    <div class="noscript">
+      El formulario necesita JavaScript. Puedes escribirnos por WhatsApp al
+      8733-9114 para iniciar tu pre-inscripción.
+    </div>
+  </noscript>
+
+  <!-- Header y menú móvil generados por js/components.js -->
   <div id="site-header"></div>
 
   <main id="main-content">
-    <section class="construction">
-      <div class="container">
-        <div class="construction__card">
-          <span class="construction__icon material-symbols-outlined" aria-hidden="true">app_registration</span>
-          <span class="pending">[PENDIENTE]</span>
-          <h1>Pre-inscripción</h1>
-          <p>
-            Esta sección se está construyendo. Aquí estará el formulario para
-            enviar tus datos y esperar la confirmación por WhatsApp.
+    <!-- =====================================================
+         Hero de Pre-inscripción
+         ===================================================== -->
+    <section class="page-hero page-hero--preinscripcion">
+      <span class="enroll-hero__orb enroll-hero__orb--red" aria-hidden="true"></span>
+      <span class="enroll-hero__orb enroll-hero__orb--blue" aria-hidden="true"></span>
+
+      <div class="container enroll-hero">
+        <div class="enroll-hero__copy">
+          <nav class="breadcrumb" aria-label="Migas de pan">
+            <a href="../index.html">Inicio</a>
+            <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+            <span aria-current="page">Pre-inscripción</span>
+          </nav>
+
+          <p class="enroll-hero__badge">
+            <span class="enroll-hero__badge-dot" aria-hidden="true"></span>
+            Pre-inscripción · LLC
           </p>
-          <div class="construction__actions">
-            <a class="btn btn--primary" href="../index.html">Volver al inicio</a>
-            <a class="btn btn--soft" href="contacto.html">Contactar</a>
+
+          <h1>
+            Pre-inscripción
+            <span class="enroll-hero__highlight">sin pagos en línea</span>
+          </h1>
+
+          <p class="enroll-hero__lead">
+            Completa el formulario y la administración dará seguimiento por
+            WhatsApp. La matrícula y la mensualidad se pagan en el centro.
+          </p>
+
+          <div class="enroll-hero__actions">
+            <a class="btn btn--primary btn--lg" href="#formulario">
+              <span class="material-symbols-outlined" aria-hidden="true">app_registration</span>
+              Completar formulario
+            </a>
+            <a
+              class="btn btn--soft btn--lg"
+              href="https://wa.me/50487339114?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20pre-inscripci%C3%B3n%20de%20LLC."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+              Consultar por WhatsApp
+            </a>
+          </div>
+
+          <ul class="enroll-hero__facts" aria-label="Datos de la pre-inscripción">
+            <li class="enroll-hero__fact">
+              <span class="material-symbols-outlined" aria-hidden="true">payments</span>
+              <span>
+                <strong>Sin pago en línea</strong>
+                <small>Solo registro de datos</small>
+              </span>
+            </li>
+            <li class="enroll-hero__fact">
+              <span class="material-symbols-outlined" aria-hidden="true">forum</span>
+              <span>
+                <strong>Confirmación</strong>
+                <small>Por WhatsApp</small>
+              </span>
+            </li>
+            <li class="enroll-hero__fact">
+              <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+              <span>
+                <strong>Sábados</strong>
+                <small>Mañana o tarde</small>
+              </span>
+            </li>
+            <li class="enroll-hero__fact">
+              <span class="material-symbols-outlined" aria-hidden="true">layers</span>
+              <span>
+                <strong>6 módulos</strong>
+                <small>4 meses cada uno</small>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="enroll-hero__visual">
+          <article class="enroll-card" aria-labelledby="enroll-card-title">
+            <div class="enroll-card__head">
+              <img
+                class="enroll-card__logo"
+                src="../assets/img/logo.png"
+                alt="Logo de Language Learning Center"
+                width="270"
+                height="252"
+              >
+              <div class="enroll-card__brand">
+                <span>Language Learning Center</span>
+                <strong>LLC · Pre-inscripción</strong>
+              </div>
+            </div>
+
+            <div class="enroll-card__body">
+              <span class="icon-tile icon-tile--red material-symbols-outlined" aria-hidden="true">edit_note</span>
+              <p class="enroll-card__eyebrow">Tu registro</p>
+              <h2 id="enroll-card-title">Así de simple</h2>
+
+              <ol class="enroll-card__steps">
+                <li class="enroll-step">
+                  <span class="enroll-step__number" aria-hidden="true">1</span>
+                  <span>
+                    <strong>Completa tus datos</strong>
+                    <small>Cuéntanos tu interés y horario preferido.</small>
+                  </span>
+                </li>
+                <li class="enroll-step">
+                  <span class="enroll-step__number" aria-hidden="true">2</span>
+                  <span>
+                    <strong>Espera la confirmación</strong>
+                    <small>La administración dará seguimiento por WhatsApp.</small>
+                  </span>
+                </li>
+                <li class="enroll-step">
+                  <span class="enroll-step__number" aria-hidden="true">3</span>
+                  <span>
+                    <strong>Paga en el centro</strong>
+                    <small>Matrícula y mensualidad se pagan presencialmente.</small>
+                  </span>
+                </li>
+              </ol>
+
+              <div class="enroll-card__costs">
+                <div>
+                  <span>Matrícula</span>
+                  <strong>L. 1,000</strong>
+                  <small>Pago único</small>
+                </div>
+                <div>
+                  <span>Mensualidad</span>
+                  <strong>L. 1,500</strong>
+                  <small>Pago mensual</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="enroll-card__footer">
+              <span>English for life</span>
+              <span>LLC</span>
+            </div>
+          </article>
+
+          <div class="enroll-note">
+            <span class="icon-tile icon-tile--blue material-symbols-outlined" aria-hidden="true">verified_user</span>
+            <span>
+              <strong>Sin cobros en línea</strong>
+              <span>La pre-inscripción no procesa pagos.</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         Formulario y resumen
+         ===================================================== -->
+    <section class="section enroll-section" id="formulario">
+      <div class="container enroll-layout">
+        <div class="enroll-main">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Formulario de pre-inscripción</span>
+            <h2 class="section-head__title">Completa tus datos</h2>
+            <p class="section-head__text">
+              No se cobra nada en línea. La administración usará tu información
+              para dar seguimiento a la solicitud y confirmar el proceso por
+              WhatsApp.
+            </p>
+          </div>
+
+          <form
+            class="form-card enroll-form"
+            method="post"
+            data-llc-form="pre-inscripción"
+            data-success-message="Recibimos tus datos. La administración dará seguimiento por WhatsApp. No se cobra nada en línea."
+            data-reveal
+          >
+            <div class="enroll-form__head">
+              <span class="enroll-form__tag">Solicitud de pre-inscripción</span>
+              <h3>Cuéntanos sobre ti</h3>
+              <p>
+                Los campos con <span class="required">*</span> son obligatorios.
+                Usa un número con WhatsApp activo.
+              </p>
+            </div>
+
+            <div class="enroll-honeypot" aria-hidden="true">
+              <label for="pre-honey">No completar este campo</label>
+              <input
+                id="pre-honey"
+                name="_honey"
+                type="text"
+                tabindex="-1"
+                autocomplete="off"
+              >
+            </div>
+
+            <fieldset class="enroll-fieldset">
+              <legend class="enroll-legend">
+                <span class="enroll-legend__number" aria-hidden="true">01</span>
+                <span>Datos del estudiante</span>
+              </legend>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label class="field__label" for="pre-nombre">
+                    Nombre completo <span class="required">*</span>
+                  </label>
+                  <div class="field-control">
+                    <span class="field-control__icon material-symbols-outlined" aria-hidden="true">badge</span>
+                    <input
+                      class="input"
+                      id="pre-nombre"
+                      name="nombre"
+                      type="text"
+                      autocomplete="name"
+                        placeholder="Escribe tu nombre completo"
+                      minlength="3"
+                      maxlength="120"
+                      required
+                      data-label="Nombre"
+                      data-error-required="Escribe el nombre completo."
+                      data-error-pattern="Escribe al menos 3 caracteres."
+                      aria-describedby="pre-nombre-error"
+                    >
+                  </div>
+                  <p class="field__error" id="pre-nombre-error"></p>
+                </div>
+
+                <fieldset class="field enroll-group">
+                  <legend class="field__label">
+                    Público de interés <span class="required">*</span>
+                  </legend>
+
+                  <div class="radio-grid">
+                    <label class="radio-card enroll-choice">
+                      <input
+                        type="radio"
+                        name="publico"
+                        value="Niños"
+                        required
+                        data-label="Público"
+                        data-error-required="Selecciona el público de interés."
+                        aria-describedby="pre-publico-error"
+                      >
+                      <span class="enroll-choice__icon material-symbols-outlined" aria-hidden="true">child_care</span>
+                      <span>
+                        <span class="radio-card__title">Niños</span>
+                        <span class="radio-card__meta">Programa de inglés</span>
+                      </span>
+                      <span class="enroll-choice__check material-symbols-outlined" aria-hidden="true">check_circle</span>
+                    </label>
+
+                    <label class="radio-card enroll-choice">
+                      <input
+                        type="radio"
+                        name="publico"
+                        value="Jóvenes"
+                        data-label="Público"
+                        data-error-required="Selecciona el público de interés."
+                        aria-describedby="pre-publico-error"
+                      >
+                      <span class="enroll-choice__icon material-symbols-outlined" aria-hidden="true">school</span>
+                      <span>
+                        <span class="radio-card__title">Jóvenes</span>
+                        <span class="radio-card__meta">Programa de inglés</span>
+                      </span>
+                      <span class="enroll-choice__check material-symbols-outlined" aria-hidden="true">check_circle</span>
+                    </label>
+
+                    <label class="radio-card enroll-choice">
+                      <input
+                        type="radio"
+                        name="publico"
+                        value="Adultos"
+                        data-label="Público"
+                        data-error-required="Selecciona el público de interés."
+                        aria-describedby="pre-publico-error"
+                      >
+                      <span class="enroll-choice__icon material-symbols-outlined" aria-hidden="true">person</span>
+                      <span>
+                        <span class="radio-card__title">Adultos</span>
+                        <span class="radio-card__meta">Programa de inglés</span>
+                      </span>
+                      <span class="enroll-choice__check material-symbols-outlined" aria-hidden="true">check_circle</span>
+                    </label>
+
+                    <label class="radio-card enroll-choice">
+                      <input
+                        type="radio"
+                        name="publico"
+                        value="Empresas"
+                        data-label="Público"
+                        data-error-required="Selecciona el público de interés."
+                        aria-describedby="pre-publico-error"
+                      >
+                      <span class="enroll-choice__icon material-symbols-outlined" aria-hidden="true">business_center</span>
+                      <span>
+                        <span class="radio-card__title">Empresas</span>
+                        <span class="radio-card__meta">Capacitación para empresas</span>
+                      </span>
+                      <span class="enroll-choice__check material-symbols-outlined" aria-hidden="true">check_circle</span>
+                    </label>
+                  </div>
+
+                  <p class="field__error" id="pre-publico-error"></p>
+                </fieldset>
+
+                <fieldset class="field enroll-group">
+                  <legend class="field__label">
+                    Horario preferido <span class="required">*</span>
+                  </legend>
+
+                  <div class="radio-grid">
+                    <label class="radio-card enroll-choice">
+                      <input
+                        type="radio"
+                        name="horario"
+                        value="Sábado por la mañana"
+                        required
+                        data-label="Horario preferido"
+                        data-error-required="Selecciona un horario o indica que aún no lo sabes."
+                        aria-describedby="pre-horario-error"
+                      >
+                      <span class="enroll-choice__icon material-symbols-outlined" aria-hidden="true">wb_twilight</span>
+                      <span>
+                        <span class="radio-card__title">Sábado por la mañana</span>
+                        <span class="radio-card__meta">Jornada de mañana</span>
+                      </span>
+                      <span class="enroll-choice__check material-symbols-outlined" aria-hidden="true">check_circle</span>
+                    </label>
+
+                    <label class="radio-card enroll-choice">
+                      <input
+                        type="radio"
+                        name="horario"
+                        value="Sábado por la tarde"
+                        data-label="Horario preferido"
+                        data-error-required="Selecciona un horario o indica que aún no lo sabes."
+                        aria-describedby="pre-horario-error"
+                      >
+                      <span class="enroll-choice__icon material-symbols-outlined" aria-hidden="true">light_mode</span>
+                      <span>
+                        <span class="radio-card__title">Sábado por la tarde</span>
+                        <span class="radio-card__meta">Jornada de tarde</span>
+                      </span>
+                      <span class="enroll-choice__check material-symbols-outlined" aria-hidden="true">check_circle</span>
+                    </label>
+
+                    <label class="radio-card enroll-choice">
+                      <input
+                        type="radio"
+                        name="horario"
+                        value="Aún no lo sé"
+                        data-label="Horario preferido"
+                        data-error-required="Selecciona un horario o indica que aún no lo sabes."
+                        aria-describedby="pre-horario-error"
+                      >
+                      <span class="enroll-choice__icon material-symbols-outlined" aria-hidden="true">help</span>
+                      <span>
+                        <span class="radio-card__title">Aún no lo sé</span>
+                        <span class="radio-card__meta">La administración te orientará</span>
+                      </span>
+                      <span class="enroll-choice__check material-symbols-outlined" aria-hidden="true">check_circle</span>
+                    </label>
+                  </div>
+
+                  <p class="field__error" id="pre-horario-error"></p>
+                </fieldset>
+
+                <div class="field">
+                  <label class="field__label" for="pre-nivel">
+                    Nivel actual de inglés <span class="required">*</span>
+                  </label>
+                  <div class="field-control">
+                    <span class="field-control__icon material-symbols-outlined" aria-hidden="true">translate</span>
+                    <select
+                      class="select"
+                      id="pre-nivel"
+                      name="nivel"
+                      required
+                      data-label="Nivel actual"
+                      data-error-required="Selecciona una opción."
+                      aria-describedby="pre-nivel-hint pre-nivel-error"
+                    >
+                      <option value="" selected disabled>Selecciona una opción</option>
+                      <option value="Desde cero">Desde cero</option>
+                      <option value="Algunos conocimientos">Algunos conocimientos</option>
+                      <option value="No estoy seguro/a">No estoy seguro/a</option>
+                    </select>
+                  </div>
+                  <p class="field__hint" id="pre-nivel-hint">
+                    La administración te orientará sobre el punto de partida.
+                  </p>
+                  <p class="field__error" id="pre-nivel-error"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="enroll-fieldset">
+              <legend class="enroll-legend">
+                <span class="enroll-legend__number" aria-hidden="true">02</span>
+                <span>Contacto</span>
+              </legend>
+
+              <div class="form-grid">
+                <div class="form-row">
+                  <div class="field">
+                    <label class="field__label" for="pre-telefono">
+                      Teléfono / WhatsApp <span class="required">*</span>
+                    </label>
+                    <div class="field-control">
+                      <span class="field-control__icon material-symbols-outlined" aria-hidden="true">call</span>
+                      <input
+                        class="input"
+                        id="pre-telefono"
+                        name="telefono"
+                        type="tel"
+                        inputmode="tel"
+                        autocomplete="tel"
+                        placeholder="Ej. 8733-9114"
+                        pattern="[0-9+\(\) .\-]{8,20}"
+                        minlength="8"
+                        maxlength="20"
+                        required
+                        data-label="Teléfono / WhatsApp"
+                        data-error-required="Escribe un número de contacto."
+                        data-error-pattern="Escribe un número válido, por ejemplo 8733-9114."
+                        aria-describedby="pre-telefono-hint pre-telefono-error"
+                      >
+                    </div>
+                    <p class="field__hint" id="pre-telefono-hint">
+                      Incluye el código de país si escribes desde fuera de Honduras.
+                    </p>
+                    <p class="field__error" id="pre-telefono-error"></p>
+                  </div>
+
+                  <div class="field">
+                    <label class="field__label" for="pre-correo">
+                      Correo electrónico <span class="field__optional">(opcional)</span>
+                    </label>
+                    <div class="field-control">
+                      <span class="field-control__icon material-symbols-outlined" aria-hidden="true">mail</span>
+                      <input
+                        class="input"
+                        id="pre-correo"
+                        name="correo"
+                        type="email"
+                        autocomplete="email"
+                        placeholder="nombre@correo.com"
+                        maxlength="120"
+                        data-label="Correo electrónico"
+                        data-error-pattern="Escribe un correo válido."
+                        data-error-email="Escribe un correo válido."
+                        aria-describedby="pre-correo-hint pre-correo-error"
+                      >
+                    </div>
+                    <p class="field__hint" id="pre-correo-hint">
+                      Si lo dejas vacío, la confirmación será por WhatsApp.
+                    </p>
+                    <p class="field__error" id="pre-correo-error"></p>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label class="field__label" for="pre-empresa">
+                    Empresa o institución <span class="field__optional">(opcional)</span>
+                  </label>
+                  <div class="field-control">
+                    <span class="field-control__icon material-symbols-outlined" aria-hidden="true">domain</span>
+                    <input
+                      class="input"
+                      id="pre-empresa"
+                      name="empresa"
+                      type="text"
+                      autocomplete="organization"
+                      placeholder="Ej. Nombre de la empresa"
+                      maxlength="120"
+                      data-label="Empresa"
+                      aria-describedby="pre-empresa-hint"
+                    >
+                  </div>
+                  <p class="field__hint" id="pre-empresa-hint">
+                    Úsalo si la solicitud es para un equipo o una institución.
+                  </p>
+                </div>
+
+                <div class="field">
+                  <label class="field__label" for="pre-mensaje">
+                    Comentario <span class="field__optional">(opcional)</span>
+                  </label>
+                  <div class="field-control field-control--textarea">
+                    <span class="field-control__icon material-symbols-outlined" aria-hidden="true">chat</span>
+                    <textarea
+                      class="textarea"
+                      id="pre-mensaje"
+                      name="comentario"
+                      rows="4"
+                      maxlength="600"
+                      placeholder="Cuéntanos si tienes alguna pregunta antes de iniciar."
+                      data-label="Comentario"
+                      aria-describedby="pre-mensaje-hint"
+                    ></textarea>
+                  </div>
+                  <p class="field__hint" id="pre-mensaje-hint">
+                    No incluyas datos sensibles en este espacio.
+                  </p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="enroll-fieldset">
+              <legend class="enroll-legend">
+                <span class="enroll-legend__number" aria-hidden="true">03</span>
+                <span>Autorización y envío</span>
+              </legend>
+
+              <div class="field field--consent enroll-consent">
+                <label class="checkbox">
+                  <input
+                    type="checkbox"
+                    name="autorizacion"
+                    value="Sí, autorizo el contacto"
+                    required
+                    data-label="Autorización de contacto"
+                    data-error-required="Marca esta casilla para continuar."
+                    aria-describedby="pre-autorizacion-error"
+                  >
+                  <span>
+                    Autorizo que LLC use estos datos para contactarme por
+                    WhatsApp o teléfono y dar seguimiento a mi pre-inscripción.
+                    <span class="required">*</span>
+                  </span>
+                </label>
+                <p class="field__error" id="pre-autorizacion-error"></p>
+              </div>
+
+              <div class="enroll-disclaimer">
+                <span class="material-symbols-outlined" aria-hidden="true">info</span>
+                <p>
+                  <strong>Importante:</strong> la pre-inscripción registra tus
+                  datos y no confirma un cupo automáticamente. La administración
+                  te contactará por WhatsApp.
+                </p>
+              </div>
+
+              <div class="enroll-submit">
+                <div
+                  class="form-status"
+                  data-form-status
+                  role="status"
+                  aria-live="polite"
+                  tabindex="-1"
+                ></div>
+
+                <button class="btn btn--primary btn--lg btn--block" type="submit">
+                  <span class="material-symbols-outlined" aria-hidden="true">send</span>
+                  Enviar pre-inscripción
+                </button>
+                <p class="enroll-submit__note">
+                  <span class="material-symbols-outlined" aria-hidden="true">lock</span>
+                  No se cobra nada en línea. Matrícula y mensualidad se pagan en el centro.
+                </p>
+              </div>
+            </fieldset>
+          </form>
+        </div>
+
+        <aside class="enroll-aside" aria-label="Resumen del programa y ayuda">
+          <article class="enroll-summary" data-reveal>
+            <span class="enroll-aside__eyebrow">Resumen del programa</span>
+            <h2>Antes de enviar</h2>
+            <p class="enroll-summary__intro">
+              Revisa los datos principales mientras completas tu solicitud.
+            </p>
+
+            <div class="enroll-summary__rows">
+              <div class="enroll-summary__row">
+                <span class="enroll-summary__icon material-symbols-outlined" aria-hidden="true">groups</span>
+                <span>
+                  <strong>Público</strong>
+                  <small>Niños, jóvenes, adultos y empresas</small>
+                </span>
+              </div>
+              <div class="enroll-summary__row">
+                <span class="enroll-summary__icon material-symbols-outlined" aria-hidden="true">layers</span>
+                <span>
+                  <strong>Duración</strong>
+                  <small>6 módulos de 4 meses cada uno</small>
+                </span>
+              </div>
+              <div class="enroll-summary__row">
+                <span class="enroll-summary__icon material-symbols-outlined" aria-hidden="true">trending_up</span>
+                <span>
+                  <strong>Meta</strong>
+                  <small>De cero a B2; C1 para quienes más se esfuerzan</small>
+                </span>
+              </div>
+              <div class="enroll-summary__row">
+                <span class="enroll-summary__icon material-symbols-outlined" aria-hidden="true">schedule</span>
+                <span>
+                  <strong>Clases</strong>
+                  <small>Sábados, en la mañana o en la tarde</small>
+                </span>
+              </div>
+            </div>
+
+            <div class="enroll-summary__prices">
+              <div>
+                <span>Matrícula</span>
+                <strong>L. 1,000</strong>
+                <small>Pago único</small>
+              </div>
+              <div>
+                <span>Mensualidad</span>
+                <strong>L. 1,500</strong>
+                <small>Pago mensual</small>
+              </div>
+            </div>
+
+            <p class="enroll-summary__note">
+              <span class="material-symbols-outlined" aria-hidden="true">account_balance_wallet</span>
+              Los pagos se realizan en el centro. No se cobra nada en línea.
+            </p>
+          </article>
+
+          <article class="enroll-help" data-reveal>
+            <span class="icon-tile icon-tile--white material-symbols-outlined" aria-hidden="true">support_agent</span>
+            <h3>¿Necesitas ayuda?</h3>
+            <p>
+              Escríbenos si tienes dudas sobre el formulario o el programa antes
+              de enviar tus datos.
+            </p>
+            <a
+              class="btn btn--whatsapp btn--sm btn--block"
+              href="https://wa.me/50487339114?text=Hola%2C%20tengo%20una%20duda%20sobre%20la%20pre-inscripci%C3%B3n%20de%20LLC."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+              Preguntar por WhatsApp
+            </a>
+            <a class="enroll-help__phone" href="tel:+50487339114">
+              <span class="material-symbols-outlined" aria-hidden="true">call</span>
+              8733-9114
+            </a>
+            <a class="enroll-help__link" href="preguntas-frecuentes.html">
+              Ver preguntas frecuentes
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CTA final
+         ===================================================== -->
+    <section class="section enroll-cta">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <span class="cta-band__orb cta-band__orb--one" aria-hidden="true"></span>
+          <span class="cta-band__orb cta-band__orb--two" aria-hidden="true"></span>
+
+          <div class="cta-band__grid">
+            <div>
+              <span class="pill pill--white">
+                <span class="material-symbols-outlined" aria-hidden="true">help</span>
+                Antes de empezar
+              </span>
+              <h2>¿Tienes dudas? Podemos orientarte.</h2>
+              <p>
+                Escríbenos por WhatsApp o revisa las preguntas frecuentes. No se
+                cobra nada en línea y los pagos se realizan en el centro.
+              </p>
+            </div>
+            <div class="cta-band__actions">
+              <a
+                class="btn btn--whatsapp btn--lg"
+                href="https://wa.me/50487339114?text=Hola%2C%20quiero%20consultar%20sobre%20la%20pre-inscripci%C3%B3n%20de%20LLC."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                Escribir por WhatsApp
+              </a>
+              <a class="btn btn--ghost-light btn--lg" href="preguntas-frecuentes.html">
+                Ver preguntas frecuentes
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -44,5 +731,6 @@
   <script src="../js/config.js" defer></script>
   <script src="../js/components.js" defer></script>
   <script src="../js/main.js" defer></script>
+  <script src="../js/forms.js" defer></script>
 </body>
 </html>

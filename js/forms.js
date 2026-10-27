@@ -53,23 +53,70 @@
 
   const validateForm = (form) => {
     let firstInvalid = null;
+    const radioGroups = new Map();
+    const checkedGroups = new Set();
+
+    form.querySelectorAll('input[type="radio"][name]').forEach((input) => {
+      const group = radioGroups.get(input.name) || [];
+      group.push(input);
+      radioGroups.set(input.name, group);
+    });
 
     form.querySelectorAll("input, select, textarea").forEach((input) => {
-      if (!input.required || input.type === "hidden") return;
+      if (input.type === "radio") {
+        if (!input.name || checkedGroups.has(input.name)) return;
 
-      const isEmpty =
-        input.type === "checkbox" || input.type === "radio"
-          ? !input.checked
-          : !input.value.trim();
+        checkedGroups.add(input.name);
+        const group = radioGroups.get(input.name) || [input];
+        if (!group.some((radio) => radio.required)) return;
 
-      if (isEmpty) {
-        setError(input, "Este campo es obligatorio.");
+        if (group.some((radio) => radio.checked)) {
+          group.forEach(clearError);
+          return;
+        }
+
+        const target = group.find((radio) => radio.required) || group[0];
+        const message = target.dataset.errorRequired || "Selecciona una opción.";
+        group.forEach((radio) => setError(radio, message));
+        if (!firstInvalid) firstInvalid = target;
+        return;
+      }
+
+      if (input.type === "hidden" || input.disabled) return;
+
+      const value =
+        input.type === "checkbox"
+          ? input.checked
+            ? input.value
+            : ""
+          : input.value.trim();
+
+      if (!input.required && !value) {
+        clearError(input);
+        return;
+      }
+
+      if (input.required && !value) {
+        setError(input, input.dataset.errorRequired || "Este campo es obligatorio.");
         if (!firstInvalid) firstInvalid = input;
         return;
       }
 
       if (input.type === "email" && input.validity.typeMismatch) {
-        setError(input, "Escribe un correo válido.");
+        setError(input, input.dataset.errorEmail || "Escribe un correo válido.");
+        if (!firstInvalid) firstInvalid = input;
+        return;
+      }
+
+      if (
+        input.validity.patternMismatch ||
+        input.validity.tooShort ||
+        (input.minLength > 0 && value.length < input.minLength)
+      ) {
+        setError(
+          input,
+          input.dataset.errorPattern || "Revisa el formato de este campo."
+        );
         if (!firstInvalid) firstInvalid = input;
         return;
       }
@@ -95,6 +142,9 @@
     if (type === "success") status.classList.add("is-success");
     if (type === "error") status.classList.add("is-error");
     status.textContent = message;
+
+    if (!status.hasAttribute("tabindex")) status.setAttribute("tabindex", "-1");
+    status.focus({ preventScroll: true });
   };
 
   const hideStatus = (form) => {
@@ -106,12 +156,10 @@
 
   const buildWhatsAppMessage = (form, entries) => {
     const formName = form.dataset.llcForm || "consulta";
+    const intro =
+      form.dataset.waIntro || `Hola LLC, quiero enviar esta ${formName}:`;
     const lines = entries.map(([label, value]) => `${label}: ${value}`);
-    return [
-      `Hola LLC, quiero enviar esta ${formName}:`,
-      "",
-      ...lines
-    ].join("\n");
+    return [intro, "", ...lines].join("\n");
   };
 
   const showWhatsAppFallback = (form, entries, reason) => {
@@ -132,22 +180,32 @@
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.textContent = "Enviar por WhatsApp";
-    link.style.marginTop = "0.75rem";
     status.appendChild(link);
+
+    if (!status.hasAttribute("tabindex")) status.setAttribute("tabindex", "-1");
+    status.focus({ preventScroll: true });
   };
 
   forms.forEach((form) => {
     form.noValidate = true;
 
-    form.addEventListener("input", (event) => {
-      const target = event.target;
-      if (target.matches("input, select, textarea")) clearError(target);
-    });
+    const clearTargetError = (target) => {
+      if (!target.matches("input, select, textarea")) return;
 
-    form.addEventListener("change", (event) => {
-      const target = event.target;
-      if (target.matches("input, select, textarea")) clearError(target);
-    });
+      if (target.type === "radio" && target.name) {
+        form
+          .querySelectorAll(
+            `input[type="radio"][name="${CSS.escape(target.name)}"]`
+          )
+          .forEach(clearError);
+        return;
+      }
+
+      clearError(target);
+    };
+
+    form.addEventListener("input", (event) => clearTargetError(event.target));
+    form.addEventListener("change", (event) => clearTargetError(event.target));
 
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
@@ -195,9 +253,19 @@
         return;
       }
 
+      const nameInput = form.querySelector(
+        '[name="nombre"], [name="Nombre"], [name="name"]'
+      );
+      const companyInput = form.querySelector('[name="empresa"]');
+      const senderName = nameInput
+        ? nameInput.value.trim()
+        : companyInput
+          ? companyInput.value.trim()
+          : "";
+
       const payload = Object.fromEntries(entries);
       payload._subject = `LLC — ${form.dataset.llcForm || "consulta"} — ${
-        payload.Nombre || payload.Empresa || "Nuevo mensaje"
+        senderName || "Nuevo mensaje"
       }`;
       payload._template = "table";
       payload._captcha = "false";

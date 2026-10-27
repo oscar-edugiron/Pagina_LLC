@@ -1,0 +1,1256 @@
+/* =========================================================
+   LLC - Página Pre-inscripción
+   Estilos exclusivos de pages/preinscripcion.html.
+   ========================================================= */
+
+/* =========================================================
+   Hero
+   ========================================================= */
+.page-hero--preinscripcion {
+  padding-block: clamp(2.5rem, 5.5vw, 4.75rem);
+  background:
+    radial-gradient(circle at 92% 7%, rgba(39, 53, 132, 0.16), transparent 30rem),
+    radial-gradient(circle at 2% 95%, rgba(230, 24, 47, 0.11), transparent 27rem),
+    var(--color-surface);
+}
+
+.page-hero--preinscripcion .container {
+  position: relative;
+  z-index: 1;
+}
+
+.enroll-hero__orb {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(3px);
+}
+
+.enroll-hero__orb--red {
+  top: -9rem;
+  right: -5rem;
+  width: 23rem;
+  height: 23rem;
+  background: radial-gradient(circle, rgba(230, 24, 47, 0.1), transparent 68%);
+}
+
+.enroll-hero__orb--blue {
+  bottom: -10rem;
+  left: -7rem;
+  width: 27rem;
+  height: 27rem;
+  background: radial-gradient(circle, rgba(39, 53, 132, 0.12), transparent 68%);
+}
+
+.enroll-hero {
+  display: grid;
+  align-items: center;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.enroll-hero__copy {
+  min-width: 0;
+  max-width: 46rem;
+}
+
+.enroll-hero__badge {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.2rem;
+  padding: 0.48rem 0.8rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: var(--shadow-xs);
+  color: var(--color-ink-soft);
+  font-size: 0.68rem;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.065em;
+  line-height: 1.35;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+}
+
+.enroll-hero__badge-dot {
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 50%;
+  background: var(--color-red);
+  box-shadow: 0 0 0 4px var(--color-red-soft);
+}
+
+.enroll-hero h1 {
+  max-width: 14ch;
+  margin-top: 1.15rem;
+  font-size: clamp(2.2rem, 5.3vw, 3.8rem);
+  letter-spacing: -0.045em;
+  line-height: 1.03;
+}
+
+.enroll-hero__highlight {
+  color: var(--color-blue);
+  text-decoration: underline wavy var(--color-red);
+  text-decoration-thickness: 0.055em;
+  text-underline-offset: 0.14em;
+}
+
+.enroll-hero__lead {
+  max-width: 44rem;
+  margin-top: 1.15rem;
+  color: var(--color-ink-soft);
+  font-size: clamp(1rem, 1.3vw, 1.1rem);
+  line-height: 1.75;
+}
+
+.enroll-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.7rem;
+}
+
+.enroll-hero__facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  max-width: 39rem;
+  margin-top: 1.8rem;
+}
+
+.enroll-hero__fact {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: var(--shadow-xs);
+  backdrop-filter: blur(8px);
+}
+
+.enroll-hero__fact > .material-symbols-outlined {
+  display: grid;
+  width: 2.1rem;
+  height: 2.1rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-blue-soft);
+  color: var(--color-blue);
+  font-size: 1.1rem;
+}
+
+.enroll-hero__fact:nth-child(1) > .material-symbols-outlined {
+  background: var(--color-red-soft);
+  color: var(--color-red-dark);
+}
+
+.enroll-hero__fact:nth-child(3) > .material-symbols-outlined {
+  background: var(--color-warning-soft);
+  color: var(--color-warning);
+}
+
+.enroll-hero__fact:nth-child(4) > .material-symbols-outlined {
+  background: var(--color-surface-strong);
+  color: var(--color-ink-soft);
+}
+
+.enroll-hero__fact strong,
+.enroll-hero__fact small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.enroll-hero__fact strong {
+  color: var(--color-ink);
+  font-size: 0.79rem;
+  font-weight: var(--weight-bold);
+  line-height: 1.25;
+}
+
+.enroll-hero__fact small {
+  color: var(--color-muted);
+  font-size: 0.69rem;
+  line-height: 1.35;
+}
+
+/* --- Ficha del proceso --- */
+.enroll-hero__visual {
+  position: relative;
+  width: 100%;
+  max-width: 27rem;
+  margin-inline: auto;
+}
+
+.enroll-card {
+  position: relative;
+  overflow: hidden;
+  padding: 1.35rem;
+  border: 1px solid rgba(226, 230, 240, 0.9);
+  border-radius: var(--radius-2xl);
+  background: var(--color-white);
+  box-shadow: var(--shadow-lg);
+}
+
+.enroll-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 0.38rem;
+  background: linear-gradient(
+    90deg,
+    var(--color-red) 0%,
+    var(--color-red) 46%,
+    var(--color-blue) 46%,
+    var(--color-blue) 100%
+  );
+}
+
+.enroll-card__head {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.65rem;
+  padding-top: 0.35rem;
+}
+
+.enroll-card__logo {
+  width: 3.6rem;
+  height: 3.6rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #0c1014;
+  box-shadow:
+    0 0 0 1px rgba(19, 27, 46, 0.08),
+    var(--shadow-sm);
+  object-fit: cover;
+}
+
+.enroll-card__brand {
+  min-width: 0;
+  flex: 1;
+}
+
+.enroll-card__brand span,
+.enroll-card__brand strong {
+  display: block;
+}
+
+.enroll-card__brand span {
+  color: var(--color-muted);
+  font-size: 0.58rem;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.045em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.enroll-card__brand strong {
+  margin-top: 0.12rem;
+  color: var(--color-ink);
+  font-size: 0.83rem;
+  font-weight: var(--weight-bold);
+  line-height: 1.3;
+}
+
+.enroll-card__body {
+  margin-top: 1.2rem;
+}
+
+.enroll-card__body .icon-tile {
+  width: 2.7rem;
+  height: 2.7rem;
+}
+
+.enroll-card__body .icon-tile .material-symbols-outlined,
+.enroll-card__body .icon-tile.material-symbols-outlined {
+  font-size: 1.35rem;
+}
+
+.enroll-card__eyebrow {
+  margin-top: 0.85rem;
+  color: var(--color-red-dark);
+  font-size: 0.64rem;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.enroll-card h2 {
+  margin-top: 0.15rem;
+  color: var(--color-ink);
+  font-size: clamp(1.6rem, 4vw, 1.95rem);
+  font-weight: var(--weight-bold);
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+
+.enroll-card__steps {
+  margin-top: 1rem;
+}
+
+.enroll-step {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 0.65rem;
+}
+
+.enroll-step + .enroll-step {
+  margin-top: 0.7rem;
+  padding-top: 0.7rem;
+  border-top: 1px dashed var(--color-line);
+}
+
+.enroll-step__number {
+  display: grid;
+  width: 1.85rem;
+  height: 1.85rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-blue-soft);
+  color: var(--color-blue);
+  font-size: 0.72rem;
+  font-weight: var(--weight-bold);
+  line-height: 1;
+}
+
+.enroll-step:nth-child(1) .enroll-step__number {
+  background: var(--color-red-soft);
+  color: var(--color-red-dark);
+}
+
+.enroll-step:nth-child(3) .enroll-step__number {
+  background: var(--color-warning-soft);
+  color: var(--color-warning);
+}
+
+.enroll-step strong,
+.enroll-step small {
+  display: block;
+}
+
+.enroll-step strong {
+  color: var(--color-ink);
+  font-size: 0.79rem;
+  font-weight: var(--weight-semibold);
+  line-height: 1.35;
+}
+
+.enroll-step small {
+  margin-top: 0.1rem;
+  color: var(--color-muted);
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+.enroll-card__costs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: 1.1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-blue-wash);
+}
+
+.enroll-card__costs > div {
+  min-width: 0;
+  padding-inline: 0.35rem;
+}
+
+.enroll-card__costs > div + div {
+  border-left: 1px solid var(--color-line);
+}
+
+.enroll-card__costs span,
+.enroll-card__costs strong,
+.enroll-card__costs small {
+  display: block;
+}
+
+.enroll-card__costs span {
+  color: var(--color-muted);
+  font-size: 0.61rem;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}
+
+.enroll-card__costs strong {
+  margin-top: 0.1rem;
+  color: var(--color-blue);
+  font-size: 1.08rem;
+  font-weight: var(--weight-bold);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.enroll-card__costs small {
+  color: var(--color-muted);
+  font-size: 0.65rem;
+  line-height: 1.4;
+}
+
+.enroll-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px dashed var(--color-line);
+  color: var(--color-red-dark);
+  font-size: 0.68rem;
+  font-style: italic;
+  font-weight: var(--weight-semibold);
+}
+
+.enroll-card__footer span:last-child {
+  color: var(--color-blue);
+  font-style: normal;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.08em;
+}
+
+.enroll-note {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1rem;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  background: var(--color-white);
+  box-shadow: var(--shadow-md);
+}
+
+.enroll-note .icon-tile {
+  width: 2.6rem;
+  height: 2.6rem;
+}
+
+.enroll-note .icon-tile .material-symbols-outlined,
+.enroll-note .icon-tile.material-symbols-outlined {
+  font-size: 1.3rem;
+}
+
+.enroll-note strong,
+.enroll-note > span:last-child > span {
+  display: block;
+}
+
+.enroll-note strong {
+  color: var(--color-ink);
+  font-size: 0.79rem;
+  line-height: 1.3;
+}
+
+.enroll-note > span:last-child > span {
+  color: var(--color-muted);
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+/* =========================================================
+   Formulario
+   ========================================================= */
+#formulario {
+  scroll-margin-top: calc(var(--header-height) + 1rem);
+}
+
+.enroll-layout {
+  display: grid;
+  align-items: start;
+  gap: clamp(2rem, 5vw, 3rem);
+}
+
+.enroll-main {
+  min-width: 0;
+}
+
+.enroll-main .section-head {
+  margin-bottom: 1.8rem;
+}
+
+.enroll-main .section-head__text {
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.enroll-form {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+}
+
+.enroll-form::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 0.3rem;
+  background: linear-gradient(
+    90deg,
+    var(--color-red) 0%,
+    var(--color-red) 50%,
+    var(--color-blue) 50%,
+    var(--color-blue) 100%
+  );
+}
+
+.enroll-form__head {
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.enroll-form__tag {
+  display: inline-flex;
+  padding: 0.34rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-blue-soft);
+  color: var(--color-blue);
+  font-size: 0.61rem;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.075em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.enroll-form__head h3 {
+  margin-top: 0.6rem;
+  color: var(--color-ink);
+  font-size: clamp(1.35rem, 3vw, 1.65rem);
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.enroll-form__head p {
+  margin-top: 0.35rem;
+  color: var(--color-muted);
+  font-size: 0.79rem;
+  line-height: 1.6;
+}
+
+.enroll-form .required {
+  color: var(--color-red-dark);
+}
+
+.enroll-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.enroll-fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.enroll-fieldset + .enroll-fieldset {
+  margin-top: 1.65rem;
+  padding-top: 1.65rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.enroll-legend {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+  padding: 0;
+  color: var(--color-ink);
+  font-size: 1rem;
+  font-weight: var(--weight-bold);
+  line-height: 1.3;
+}
+
+.enroll-legend__number {
+  display: grid;
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-red-soft);
+  color: var(--color-red-dark);
+  font-size: 0.65rem;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.02em;
+}
+
+.enroll-form .form-grid {
+  gap: 1.1rem;
+}
+
+.enroll-form .form-row {
+  gap: 1.1rem;
+}
+
+.enroll-form .form-row .field {
+  align-content: start;
+}
+
+.enroll-form .field__label {
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.enroll-fieldset .field .field__hint,
+.enroll-fieldset .field .field__error {
+  font-size: var(--text-xs);
+}
+
+.field__optional {
+  margin-left: 0.2rem;
+  color: var(--color-muted);
+  font-size: 0.7rem;
+  font-weight: var(--weight-regular);
+}
+
+/* --- Controles con icono --- */
+.field-control {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.field-control__icon {
+  position: absolute;
+  left: 0.9rem;
+  z-index: 1;
+  color: var(--color-muted);
+  font-size: 1.15rem;
+  pointer-events: none;
+  transition: color var(--transition-fast);
+}
+
+.field-control .input,
+.field-control .select {
+  padding-left: 2.75rem;
+}
+
+.field-control .textarea {
+  min-height: 7.5rem;
+  padding-left: 2.75rem;
+}
+
+.field-control:focus-within .field-control__icon {
+  color: var(--color-blue);
+}
+
+.field.has-error .field-control__icon {
+  color: var(--color-red-dark);
+}
+
+.field-control--textarea {
+  align-items: flex-start;
+}
+
+.field-control--textarea .field-control__icon {
+  top: 0.95rem;
+}
+
+.enroll-form .input,
+.enroll-form .select,
+.enroll-form .textarea {
+  font-size: 0.9rem;
+}
+
+/* --- Grupos de opciones --- */
+.enroll-form .enroll-group {
+  display: block;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.enroll-group legend {
+  width: 100%;
+  margin-bottom: 0.55rem;
+  padding: 0;
+}
+
+.enroll-form .radio-grid {
+  gap: 0.55rem;
+}
+
+.enroll-choice {
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.72rem 0.75rem;
+}
+
+.enroll-choice input {
+  width: 1.05rem;
+  height: 1.05rem;
+  margin: 0;
+  flex: 0 0 auto;
+  accent-color: var(--color-red);
+}
+
+.enroll-choice__icon {
+  display: grid;
+  width: 1.9rem;
+  height: 1.9rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-surface-alt);
+  color: var(--color-blue);
+  font-size: 1rem;
+  transition:
+    background var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.enroll-choice .radio-card__title {
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+
+.enroll-choice .radio-card__meta {
+  font-size: 0.66rem;
+  line-height: 1.4;
+}
+
+.enroll-choice__check {
+  color: var(--color-red);
+  font-size: 1.1rem;
+  opacity: 0;
+  transform: scale(0.8);
+  transition:
+    opacity var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.enroll-choice:has(input:checked) .enroll-choice__check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.enroll-choice:has(input:checked) .enroll-choice__icon {
+  background: var(--color-white);
+  color: var(--color-red-dark);
+}
+
+.enroll-choice:has(input:focus-visible) {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 2px;
+}
+
+.enroll-group.has-error .radio-card {
+  border-color: var(--color-red);
+  background: var(--color-red-wash);
+}
+
+.enroll-group .field__error {
+  margin-top: 0.4rem;
+}
+
+/* --- Consentimiento --- */
+.enroll-consent {
+  padding: 0.95rem;
+  border: 1.5px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  transition:
+    border-color var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.enroll-consent .checkbox {
+  gap: 0.6rem;
+  color: var(--color-ink-soft);
+  font-size: 0.76rem;
+  line-height: 1.6;
+}
+
+.enroll-consent .checkbox input {
+  margin-top: 0.2rem;
+}
+
+.enroll-consent.has-error {
+  border-color: var(--color-red);
+  background: var(--color-red-wash);
+}
+
+.enroll-consent .field__error {
+  margin-top: 0.5rem;
+  margin-left: 1.65rem;
+}
+
+/* --- Aviso y envío --- */
+.enroll-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin-top: 1rem;
+  padding: 0.8rem 0.9rem;
+  border: 1px dashed var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-blue-wash);
+  color: var(--color-ink-soft);
+}
+
+.enroll-disclaimer > .material-symbols-outlined {
+  flex: 0 0 auto;
+  margin-top: 0.05rem;
+  color: var(--color-blue);
+  font-size: 1.05rem;
+}
+
+.enroll-disclaimer p {
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+.enroll-disclaimer strong {
+  color: var(--color-ink);
+}
+
+.enroll-submit {
+  margin-top: 1.35rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.enroll-submit .form-status {
+  margin-bottom: 1rem;
+}
+
+.enroll-submit__note {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.75rem;
+  color: var(--color-muted);
+  font-size: 0.68rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.enroll-submit__note .material-symbols-outlined {
+  flex: 0 0 auto;
+  margin-top: 0.05rem;
+  font-size: 0.9rem;
+}
+
+.enroll-submit button:disabled {
+  cursor: wait;
+  opacity: 0.78;
+  transform: none;
+}
+
+/* =========================================================
+   Ayuda lateral
+   ========================================================= */
+.enroll-aside {
+  display: grid;
+  min-width: 0;
+  gap: 1rem;
+}
+
+.enroll-summary {
+  position: relative;
+  overflow: hidden;
+  padding: 1.25rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-xl);
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.enroll-summary::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 0.28rem;
+  background: linear-gradient(
+    90deg,
+    var(--color-red) 0%,
+    var(--color-red) 52%,
+    var(--color-blue) 52%,
+    var(--color-blue) 100%
+  );
+}
+
+.enroll-aside__eyebrow {
+  display: inline-block;
+  margin-top: 0.15rem;
+  color: var(--color-red-dark);
+  font-size: 0.6rem;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.enroll-summary h2 {
+  margin-top: 0.25rem;
+  color: var(--color-ink);
+  font-size: 1.35rem;
+  letter-spacing: -0.025em;
+  line-height: 1.16;
+}
+
+.enroll-summary__intro {
+  margin-top: 0.35rem;
+  color: var(--color-muted);
+  font-size: 0.74rem;
+  line-height: 1.55;
+}
+
+.enroll-summary__rows {
+  margin-top: 0.9rem;
+}
+
+.enroll-summary__row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 0.55rem;
+  padding-block: 0.6rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.enroll-summary__icon {
+  display: grid;
+  width: 1.85rem;
+  height: 1.85rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-blue-soft);
+  color: var(--color-blue);
+  font-size: 0.95rem;
+}
+
+.enroll-summary__row:nth-child(2) .enroll-summary__icon {
+  background: var(--color-red-soft);
+  color: var(--color-red-dark);
+}
+
+.enroll-summary__row:nth-child(3) .enroll-summary__icon {
+  background: var(--color-warning-soft);
+  color: var(--color-warning);
+}
+
+.enroll-summary__row strong,
+.enroll-summary__row small {
+  display: block;
+}
+
+.enroll-summary__row strong {
+  color: var(--color-ink);
+  font-size: 0.73rem;
+  font-weight: var(--weight-semibold);
+  line-height: 1.35;
+}
+
+.enroll-summary__row small {
+  margin-top: 0.08rem;
+  color: var(--color-muted);
+  font-size: 0.67rem;
+  line-height: 1.45;
+}
+
+.enroll-summary__prices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  padding: 0.7rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-blue-wash);
+}
+
+.enroll-summary__prices > div {
+  min-width: 0;
+  padding-inline: 0.25rem;
+}
+
+.enroll-summary__prices > div + div {
+  border-left: 1px solid var(--color-line);
+}
+
+.enroll-summary__prices span,
+.enroll-summary__prices strong,
+.enroll-summary__prices small {
+  display: block;
+}
+
+.enroll-summary__prices span {
+  color: var(--color-muted);
+  font-size: 0.58rem;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.enroll-summary__prices strong {
+  margin-top: 0.1rem;
+  color: var(--color-blue);
+  font-size: 1rem;
+  font-weight: var(--weight-bold);
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.enroll-summary__prices small {
+  color: var(--color-muted);
+  font-size: 0.62rem;
+  line-height: 1.4;
+}
+
+.enroll-summary__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
+  margin-top: 0.7rem;
+  color: var(--color-ink-soft);
+  font-size: 0.66rem;
+  line-height: 1.55;
+}
+
+.enroll-summary__note .material-symbols-outlined {
+  flex: 0 0 auto;
+  margin-top: 0.02rem;
+  color: var(--color-blue);
+  font-size: 0.9rem;
+}
+
+/* --- Tarjeta de contacto --- */
+.enroll-help {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 1.2rem;
+  border-radius: var(--radius-xl);
+  background:
+    radial-gradient(circle at 90% 8%, rgba(230, 24, 47, 0.36), transparent 11rem),
+    linear-gradient(145deg, var(--color-blue) 0%, var(--color-blue-dark) 62%, var(--color-red-deep) 100%);
+  box-shadow: var(--shadow-lg);
+  color: var(--color-white);
+}
+
+.enroll-help::before,
+.enroll-help::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.enroll-help::before {
+  top: -5rem;
+  right: -3.5rem;
+  width: 11rem;
+  height: 11rem;
+}
+
+.enroll-help::after {
+  bottom: -7rem;
+  left: -4rem;
+  width: 13rem;
+  height: 13rem;
+}
+
+.enroll-help .icon-tile {
+  width: 2.7rem;
+  height: 2.7rem;
+}
+
+.enroll-help .icon-tile .material-symbols-outlined,
+.enroll-help .icon-tile.material-symbols-outlined {
+  font-size: 1.3rem;
+}
+
+.enroll-help h3 {
+  margin-top: 0.8rem;
+  color: var(--color-white);
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.enroll-help > p {
+  margin-top: 0.4rem;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.74rem;
+  line-height: 1.6;
+}
+
+.enroll-help .btn {
+  width: 100%;
+  margin-top: 0.9rem;
+  justify-content: center;
+}
+
+.enroll-help__phone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.07);
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 0.75rem;
+  font-weight: var(--weight-semibold);
+  transition:
+    border-color var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.enroll-help__phone:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.enroll-help__phone .material-symbols-outlined {
+  font-size: 1rem;
+}
+
+.enroll-help__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.69rem;
+  font-weight: var(--weight-medium);
+  line-height: 1.4;
+}
+
+.enroll-help__link:hover {
+  color: var(--color-white);
+}
+
+.enroll-help__link .material-symbols-outlined {
+  flex: 0 0 auto;
+  font-size: 0.95rem;
+}
+
+/* =========================================================
+   CTA final
+   ========================================================= */
+.enroll-cta {
+  padding-top: 0;
+}
+
+.enroll-cta .cta-band > .pill {
+  margin-bottom: 1rem;
+}
+
+.enroll-cta .cta-band p {
+  max-width: 37rem;
+}
+
+.enroll-cta .cta-band__actions .btn {
+  justify-content: center;
+}
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (min-width: 600px) {
+  .enroll-form .radio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .enroll-form .radio-grid > .radio-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 960px) {
+  .enroll-hero {
+    grid-template-columns: minmax(0, 1.08fr) minmax(20rem, 0.82fr);
+  }
+
+  .enroll-hero__visual {
+    justify-self: end;
+  }
+}
+
+@media (min-width: 1024px) {
+  .enroll-layout {
+    grid-template-columns: minmax(0, 1fr) 19rem;
+  }
+
+  .enroll-aside {
+    position: sticky;
+    top: calc(var(--header-height) + 1.15rem);
+  }
+}
+
+@media (min-width: 1200px) {
+  .enroll-hero__facts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .enroll-layout {
+    grid-template-columns: minmax(0, 1fr) 20rem;
+  }
+}
+
+@media (max-width: 599px) {
+  .enroll-hero__actions,
+  .enroll-cta .cta-band__actions {
+    flex-direction: column;
+  }
+
+  .enroll-hero__actions .btn,
+  .enroll-cta .cta-band__actions .btn {
+    width: 100%;
+  }
+
+  .enroll-form .form-status {
+    font-size: 0.8rem;
+  }
+
+  .enroll-submit .btn {
+    width: 100%;
+  }
+
+  .enroll-card {
+    padding: 1.15rem;
+  }
+
+  .enroll-card__logo {
+    width: 3.2rem;
+    height: 3.2rem;
+  }
+
+  .enroll-summary {
+    padding: 1.1rem;
+  }
+
+  .enroll-help {
+    padding: 1.1rem;
+  }
+}

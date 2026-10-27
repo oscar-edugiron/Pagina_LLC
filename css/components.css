@@ -885,6 +885,12 @@
   color: var(--color-red-dark);
 }
 
+.form-status .btn {
+  display: flex;
+  width: fit-content;
+  margin-top: 0.75rem;
+}
+
 .form-actions {
   display: flex;
   flex-wrap: wrap;
