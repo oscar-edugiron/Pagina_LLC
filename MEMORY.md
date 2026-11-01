@@ -35,7 +35,7 @@ Lema: **English for life**.
 - Se eliminaron de la referencia todas las cifras, edades, horarios exactos, nombres, certificaciones, testimonios y fechas inventadas.
 - Los textos no confirmados se marcan con `[PENDIENTE]` visible.
 - No se muestran fotos falsas. Se incorporaron 5 fotos reales optimizadas en `assets/fotos/hero/` para Inicio, Nosotros, Cursos, Empresas y Eventos.
-- Los recortes de hero son 4:3 y evitan rostros identificables de estudiantes. Las fotos restantes con personas no se publican hasta recibir autorización; `originales/` no se publica.
+- Los recortes de hero son 4:3 y evitan rostros identificables de estudiantes. En desktop se limitan a `14rem` de alto y usan `object-position` por página; la etiqueta va arriba a la izquierda. Las fotos restantes con personas no se publican hasta recibir autorización; `originales/` no se publica.
 - **Nosotros** no inventa trayectoria, misión, visión, valores ni equipo: esos bloques quedan marcados como pendientes.
 - **Cursos** muestra la ruta de 6 módulos y los costos confirmados. Los contenidos de cada módulo, los horarios exactos y el diseño final del diploma quedan marcados como pendientes.
 - **Empresas** se limita a la oferta confirmada de capacitación en inglés para empresas; no inventa modalidades, contenidos, horarios, métricas, sectores ni certificaciones corporativas.
@@ -192,7 +192,8 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 - Todas las rutas principales y assets responden `200` (GET).
 - Inicio probado en viewport real de 390 px y 1440 px.
 - Logo transparente verificado en header, footer y tarjetas a 390 y 1440 px; se muestra completo, sin recorte circular, fondo ni sombra.
-- Fotos de hero integradas en Inicio, Nosotros, Cursos, Empresas y Eventos; probadas en 390, 768, 1024 y 1440 px con relación 4:3, sin deformación ni scroll horizontal.
+- Fotos de hero integradas en Inicio, Nosotros, Cursos, Empresas y Eventos; probadas en 390, 768, 1024 y 1440 px; 4:3 en móvil y recorte compacto de hasta `14rem` en desktop, sin deformación ni scroll horizontal.
+- Etiqueta de foto movida arriba a la izquierda, con borde interior sutil; `object-position` por página: Inicio `50% 50%`, Nosotros `50% 58%`, Cursos `50% 50%`, Empresas `50% 52%`, Eventos `50% 65%`.
 - Las 5 páginas con foto cargan todas sus imágenes; sin errores de consola, recursos 404 ni peticiones fallidas.
 - Logos de tarjetas: Inicio `4.8rem`; Nosotros `4.7rem` (`4.1rem` móvil); Empresas/Eventos/Pre-inscripción `4rem` (`3.4rem` móvil); diploma `3.1rem`.
 - **Nosotros** probado en 390, 768, 1024 y 1440 px.

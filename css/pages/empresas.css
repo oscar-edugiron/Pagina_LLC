@@ -226,6 +226,10 @@
   object-fit: contain;
 }
 
+.enterprise-card .hero-photo img {
+  object-position: 50% 52%;
+}
+
 .enterprise-card__brand {
   min-width: 0;
   flex: 1;

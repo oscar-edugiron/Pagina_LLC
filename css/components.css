@@ -561,6 +561,15 @@
   box-shadow: var(--shadow-xs);
 }
 
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(19, 27, 46, 0.08);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
 .hero-photo img {
   display: block;
   width: 100%;
@@ -570,7 +579,7 @@
 
 .hero-photo__tag {
   position: absolute;
-  bottom: 0.6rem;
+  top: 0.6rem;
   left: 0.6rem;
   display: inline-flex;
   align-items: center;
@@ -587,6 +596,12 @@
 
 .hero-photo__tag .material-symbols-outlined {
   font-size: 0.85rem;
+}
+
+@media (min-width: 960px) {
+  .hero-photo img {
+    max-height: 14rem;
+  }
 }
 
 /* =========================================================

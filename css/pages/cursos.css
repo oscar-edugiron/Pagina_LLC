@@ -224,6 +224,10 @@
   font-size: 0.6rem;
 }
 
+.course-summary .hero-photo img {
+  object-position: 50% 50%;
+}
+
 .course-summary__years {
   flex: 0 0 auto;
   color: var(--color-muted);

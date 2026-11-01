@@ -159,6 +159,7 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
 - Usar solo imágenes optimizadas de `assets/fotos/`; no publicar archivos de `originales/`.
 - No publicar fotos con rostros identificables de menores sin autorización de sus padres o encargados.
 - Los recortes de `assets/fotos/hero/` son 4:3 y evitan rostros de estudiantes; no reemplazarlos por tomas con menores identificables.
+- En móvil las fotos del hero mantienen 4:3; en desktop se limitan a `14rem` de alto para no alargar las tarjetas. La etiqueta va arriba a la izquierda.
 
 ### Prohibido agregar o conservar de la referencia
 

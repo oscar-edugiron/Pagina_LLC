@@ -226,6 +226,10 @@
   object-fit: contain;
 }
 
+.identity-card .hero-photo img {
+  object-position: 50% 58%;
+}
+
 .identity-card__head .pill {
   padding: 0.3rem 0.55rem;
   font-size: 0.6rem;

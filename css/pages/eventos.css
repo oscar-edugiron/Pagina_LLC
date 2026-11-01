@@ -227,6 +227,10 @@
   object-fit: contain;
 }
 
+.event-card .hero-photo img {
+  object-position: 50% 65%;
+}
+
 .event-card__brand {
   min-width: 0;
   flex: 1;
