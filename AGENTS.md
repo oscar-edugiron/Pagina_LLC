@@ -58,7 +58,10 @@ C:\Pagina_LLC\
 │  ├─ faq.js                      → búsqueda, filtros y accesibilidad de Preguntas frecuentes
 │  └─ eventos.js                  → no creado; solo si se agrega un calendario con fechas confirmadas
 ├─ assets\
-│  └─ img\logo.png                → logo oficial
+│  ├─ img\logo.png                → logo oficial transparente
+│  └─ fotos\                      → fotos optimizadas para el sitio
+│     └─ hero\                    → recortes 4:3 de los hero
+├─ originales\                    → material original, no publicar
 ├─ referencia\                    → pantallas de Stitch (solo guía, no publicar)
 ├─ AGENTS.md
 └─ MEMORY.md
@@ -151,6 +154,12 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
   - TikTok y YouTube (sin URL oficial proporcionada).
 - Lema: **English for life**.
 
+### Fotos
+
+- Usar solo imágenes optimizadas de `assets/fotos/`; no publicar archivos de `originales/`.
+- No publicar fotos con rostros identificables de menores sin autorización de sus padres o encargados.
+- Los recortes de `assets/fotos/hero/` son 4:3 y evitan rostros de estudiantes; no reemplazarlos por tomas con menores identificables.
+
 ### Prohibido agregar o conservar de la referencia
 
 - Porcentajes, estadísticas, “94% de éxito”, “+350 egresados”, “4.9/5”, “+12 años”, “45 empresas”.
@@ -179,7 +188,7 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
   - Descripciones de los módulos.
   - Fechas y detalles de eventos/graduaciones.
   - Normas de asistencia, reposiciones y pagos.
-  - Fotos reales del centro, clases y graduaciones.
+  - Fotos de graduaciones y autorización para publicar tomas con rostros identificables.
   - Enlaces oficiales de Facebook, TikTok y YouTube.
   - Punto exacto y referencias para llegar al centro.
   - Horario de atención administrativa.
@@ -218,7 +227,7 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
 - Fondo claro, tarjetas blancas redondeadas, acentos rojo/azul, sombras suaves.
 - Tipografía: **Outfit**. Títulos grandes con `letter-spacing` negativo.
 - Iconos: **Material Symbols Outlined**.
-- Logo: `assets/img/logo.png` tiene fondo negro cuadrado; se muestra con `border-radius: 50%` para recortarlo. No cambiar a otro logo sin autorización.
+- Logo: `assets/img/logo.png` es un PNG transparente y triangular. Se muestra completo con `object-fit: contain`; no recortarlo en círculo ni aplicarle fondo. No cambiar a otro logo sin autorización.
 - El botón flotante de WhatsApp es verde para reconocimiento de marca; el resto del sitio usa rojo/azul.
 
 ## 8. Accesibilidad y responsive
@@ -269,21 +278,22 @@ Comprobaciones mínimas:
 - El menú móvil abre, cierra, bloquea el scroll y devuelve el foco.
 - WhatsApp abre el número correcto.
 - No hay errores en consola ni recursos 404.
+- El logo se muestra completo, sin recorte circular, y las fotos de hero cargan sin deformarse.
 - No hay scroll horizontal.
 - Los formularios validan y muestran el respaldo de WhatsApp.
 - Los `[PENDIENTE]` siguen visibles.
 
 ## 11. Estado actual
 
-- **Inicio:** completo.
-- **Nosotros:** completo, con historia, misión, visión, valores y equipo marcados `[PENDIENTE]`.
-- **Cursos:** completo, con contenidos de módulos, horarios exactos y diseño final del diploma marcados `[PENDIENTE]`.
-- **Empresas:** completo, con los detalles de la capacitación empresarial marcados `[PENDIENTE]`.
-- **Eventos:** completo, con agenda, fechas, lugar, detalles y fotos marcados `[PENDIENTE]`; sin calendario inventado.
+- **Inicio:** completo, con foto real en el hero.
+- **Nosotros:** completo, con foto de clase en el hero e historia, misión, visión, valores y equipo marcados `[PENDIENTE]`.
+- **Cursos:** completo, con foto de clase en el hero y contenidos de módulos, horarios exactos y diseño final del diploma marcados `[PENDIENTE]`.
+- **Empresas:** completo, con foto de capacitación en el hero y los detalles de la capacitación empresarial marcados `[PENDIENTE]`.
+- **Eventos:** completo, con foto real en el hero y agenda, fechas, lugar, detalles y galería marcados `[PENDIENTE]`; sin calendario inventado.
 - **Preguntas frecuentes:** completo, con buscador, filtros por categoría y 25 preguntas; 12 datos no confirmados siguen `[PENDIENTE]`.
 - **Pre-inscripción:** completa, con formulario real, validación y respaldo por WhatsApp; sin pagos en línea.
 - **Contacto:** completo, con canales directos, formulario, ubicación y datos útiles; punto exacto y horario administrativo siguen `[PENDIENTE]`.
-- **Base compartida:** completa (CSS, JS, header, footer, WhatsApp, menú).
+- **Base compartida:** completa (CSS, JS, header, footer, WhatsApp, menú, logo transparente y fotos de hero 4:3).
 - **Formularios:** `forms.js` activo en Pre-inscripción y Contacto; ambos usan validación y respaldo por WhatsApp.
 - **Eventos:** no requiere JS mientras no haya un calendario con fechas confirmadas.
 - **Blog:** no iniciado.

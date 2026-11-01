@@ -1,6 +1,6 @@
 # MEMORY.md — Estado y decisiones del proyecto LLC
 
-Última actualización: **27 de octubre de 2026**.
+Última actualización: **1 de noviembre de 2026**.
 
 ## 1. Resumen
 
@@ -25,7 +25,7 @@ Lema: **English for life**.
   - Rojo principal `#e6182f`, rojo oscuro `#b31224`, rojo profundo `#8d0a19`, rojo suave `#fde8eb`.
   - Azul principal `#273584`, azul oscuro `#1b2666`, azul medio `#1e5dae`, azul suave `#e8edff`.
 - Tipografía **Outfit** (Google Fonts) e iconos **Material Symbols Outlined**.
-- El logo es un PNG cuadrado con fondo negro. Se muestra con `border-radius: 50%` y `object-fit: cover`; esto deja un aro negro que funciona como marco.
+- El logo es un PNG transparente y triangular de `256x261`. Se muestra completo con `object-fit: contain`; no se recorta en círculo ni lleva fondo. Header `3.1rem` (`2.65rem` móvil), footer `3.5rem`; logos de tarjetas entre `3.1rem` y `4.8rem`.
 - El diseño es claro y luminoso, con tarjetas redondeadas, degradados suaves y acentos rojo/azul.
 - El botón flotante de WhatsApp usa el verde de marca; el resto del sitio se mantiene en rojo/azul.
 - No hay modo oscuro.
@@ -34,7 +34,8 @@ Lema: **English for life**.
 
 - Se eliminaron de la referencia todas las cifras, edades, horarios exactos, nombres, certificaciones, testimonios y fechas inventadas.
 - Los textos no confirmados se marcan con `[PENDIENTE]` visible.
-- No se muestran fotos falsas. Las secciones de imagen quedan como placeholders hasta recibir material real.
+- No se muestran fotos falsas. Se incorporaron 5 fotos reales optimizadas en `assets/fotos/hero/` para Inicio, Nosotros, Cursos, Empresas y Eventos.
+- Los recortes de hero son 4:3 y evitan rostros identificables de estudiantes. Las fotos restantes con personas no se publican hasta recibir autorización; `originales/` no se publica.
 - **Nosotros** no inventa trayectoria, misión, visión, valores ni equipo: esos bloques quedan marcados como pendientes.
 - **Cursos** muestra la ruta de 6 módulos y los costos confirmados. Los contenidos de cada módulo, los horarios exactos y el diseño final del diploma quedan marcados como pendientes.
 - **Empresas** se limita a la oferta confirmada de capacitación en inglés para empresas; no inventa modalidades, contenidos, horarios, métricas, sectores ni certificaciones corporativas.
@@ -62,6 +63,8 @@ Lema: **English for life**.
 ### Completos
 
 - `index.html`
+- `assets/img/logo.png`
+- `assets/fotos/hero/` (5 recortes 4:3)
 - `css/variables.css`
 - `css/base.css`
 - `css/components.css`
@@ -92,7 +95,7 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 
 ## 4. Qué incluye Inicio
 
-- Hero con propuesta “B2 en 2 años”, ruta de 6 módulos y tarjeta visual.
+- Hero con propuesta “B2 en 2 años”, ruta de 6 módulos y tarjeta visual con foto real del globo terráqueo.
 - CTA de pre-inscripción y WhatsApp.
 - Franja resumen de la ruta: cero → 6 módulos → 4 meses c/u → B2/C1.
 - Cuatro públicos: niños, jóvenes, adultos y empresas.
@@ -105,7 +108,7 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 
 ## 5. Qué incluye Nosotros
 
-- Hero con presentación institucional, datos confirmados y tarjeta de identidad con logo, lema y ubicación.
+- Hero con presentación institucional, datos confirmados y tarjeta de identidad con logo, foto de clase, lema y ubicación.
 - Introducción con la ruta de 6 módulos, públicos y lema del centro.
 - Seis elementos confirmados del programa.
 - Tarjetas de misión, visión y valores marcadas `[PENDIENTE]`.
@@ -116,7 +119,7 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 
 ## 6. Qué incluye Cursos
 
-- Hero con la ruta “De cero a B2, módulo a módulo”, datos del programa y tarjeta visual de 6 módulos.
+- Hero con la ruta “De cero a B2, módulo a módulo”, datos del programa y tarjeta visual de 6 módulos con foto de clase.
 - Ruta de aprendizaje con punto de partida, meta B2 y C1 como nivel extra.
 - Seis tarjetas de módulos de 4 meses, con los contenidos marcados `[PENDIENTE]`.
 - Horarios presenciales de sábado en mañana o tarde, con la hora exacta marcada `[PENDIENTE]`.
@@ -128,7 +131,7 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 
 ## 7. Qué incluye Empresas
 
-- Hero con la oferta de capacitación en inglés para empresas de Choluteca y la zona sur.
+- Hero con la oferta de capacitación en inglés para empresas de Choluteca y la zona sur, con foto de una clase.
 - Ficha de contacto con WhatsApp, correo, ubicación y estado de la información empresarial.
 - Checklist para orientar la consulta: empresa, objetivo, participantes, nivel y horario preferido.
 - Datos confirmados del centro: oferta para empresas, aulas con A/C, áreas verdes y plataforma en línea.
@@ -140,11 +143,11 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 
 ## 8. Qué incluye Eventos
 
-- Hero con la agenda en preparación, datos confirmados del cierre del programa y tarjeta visual sin fechas inventadas.
+- Hero con la agenda en preparación, datos confirmados del cierre del programa, tarjeta visual sin fechas inventadas y foto real del letrero TV Show.
 - Sección de calendario con estado `[PENDIENTE]` para fecha, lugar y detalles; no hay eventos ni horarios falsos.
 - Lista de lo que incluirá cada publicación: fecha y hora, lugar, detalles y fotos.
 - Bloque de graduaciones con la ruta de 6 módulos, examen final y diploma que certifica el nivel alcanzado.
-- Galería de placeholders sin fotos falsas; las imágenes reales quedan `[PENDIENTE]`.
+- Galería de placeholders; el hero ya usa una foto real y las imágenes adicionales quedan `[PENDIENTE]`.
 - Tres canales de actualización: WhatsApp, Instagram y página de contacto.
 - Cinco preguntas frecuentes con `<details>` nativo, sin JS adicional.
 - CTA final con WhatsApp y contacto.
@@ -188,6 +191,10 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 - Servidor local en `http://localhost:8765/` con `python -m http.server 8765`.
 - Todas las rutas principales y assets responden `200` (GET).
 - Inicio probado en viewport real de 390 px y 1440 px.
+- Logo transparente verificado en header, footer y tarjetas a 390 y 1440 px; se muestra completo, sin recorte circular, fondo ni sombra.
+- Fotos de hero integradas en Inicio, Nosotros, Cursos, Empresas y Eventos; probadas en 390, 768, 1024 y 1440 px con relación 4:3, sin deformación ni scroll horizontal.
+- Las 5 páginas con foto cargan todas sus imágenes; sin errores de consola, recursos 404 ni peticiones fallidas.
+- Logos de tarjetas: Inicio `4.8rem`; Nosotros `4.7rem` (`4.1rem` móvil); Empresas/Eventos/Pre-inscripción `4rem` (`3.4rem` móvil); diploma `3.1rem`.
 - **Nosotros** probado en 390, 768, 1024 y 1440 px.
 - **Cursos** probado en 390, 768, 1024 y 1440 px.
 - **Empresas** probado en 390, 768, 1024 y 1440 px.
@@ -241,7 +248,7 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 - Política de descuentos, becas y devoluciones.
 - Requisitos de inscripción, cambios de horario y reglas de nivelación.
 - Acreditación externa del diploma y fecha de la próxima graduación.
-- Fotos reales del centro, clases y graduaciones.
+- Fotos de graduaciones y autorización para publicar tomas con rostros identificables.
 - Punto exacto y referencias para llegar al centro.
 - Horario de atención administrativa.
 - URLs oficiales de Facebook, TikTok y YouTube.
@@ -258,6 +265,8 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 - No inventar contenido para “completar” una sección; usar `[PENDIENTE]`.
 - No agregar edades, horarios exactos, estadísticas, certificaciones ni nombres.
 - Mantener el orden CSS y de scripts.
+- No recortar el logo en círculo ni aplicarle fondo: es triangular y transparente; usar `object-fit: contain`.
+- Publicar solo fotos optimizadas de `assets/fotos/`; no usar `originales/` ni tomas con rostros identificables de menores sin autorización.
 - **Eventos** no usa JS: `<details>` nativo y estados `[PENDIENTE]`; no crear `eventos.js` sin fechas reales.
 - **Preguntas frecuentes** usa `js/faq.js` con atributos `data-faq-*`; no duplicar esa lógica en otras páginas.
 - **Pre-inscripción** y **Contacto** usan `js/forms.js`; mantener `data-form-status` cerca del botón de envío y probar el envío interceptando `fetch` para no mandar datos reales. `data-wa-intro` personaliza el respaldo por WhatsApp.
