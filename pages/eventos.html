@@ -46,7 +46,7 @@
           <h1>Eventos y <span class="accent">graduaciones</span></h1>
 
           <p class="page-hero__lead">
-            Este espacio reunirá las fechas, lugares y detalles de los eventos y graduaciones de LLC. La agenda todavía está <span class="pending">[PENDIENTE]</span>.
+            Nuestros eventos son exclusivos para estudiantes de LLC. Aquí reunimos las actividades y las fechas de las graduaciones.
           </p>
 
           <div class="page-hero__actions">
@@ -89,20 +89,19 @@
           </figure>
           <h2 class="page-hero__aside-title" id="event-dates-title">Próximas fechas</h2>
           <p class="page-hero__aside-text">
-            La agenda de eventos y graduaciones se actualizará cuando las fechas
-            estén confirmadas.
+            Actividades de diciembre y graduaciones al terminar el módulo 6.
           </p>
           <ol class="line-list">
             <li class="line-list__item">
               <span>
                 <span class="line-list__title">Eventos</span>
-                <span class="line-list__text">Fecha y lugar <span class="pending">[PENDIENTE]</span></span>
+                <span class="line-list__text">Diciembre</span>
               </span>
             </li>
             <li class="line-list__item">
               <span>
                 <span class="line-list__title">Graduaciones</span>
-                <span class="line-list__text">Fecha y lugar <span class="pending">[PENDIENTE]</span></span>
+                <span class="line-list__text">Al terminar el módulo 6</span>
               </span>
             </li>
           </ol>
@@ -124,17 +123,50 @@
             actividad.
           </p>
 
-          <div class="event-empty">
-            <span class="event-empty__icon material-symbols-outlined" aria-hidden="true">event_busy</span>
-            <span class="pill pill--blue">Calendario</span>
-            <h3>Agenda en preparación</h3>
-            <p>
-              Las fechas, lugares y detalles están
-              <span class="pending">[PENDIENTE]</span>. La agenda se actualizará
-              cuando la información esté confirmada.
-            </p>
+          <div class="event-schedule">
+            <div class="event-schedule__head">
+              <span class="pill pill--blue">Calendario</span>
+              <h3>Eventos de diciembre</h3>
+            </div>
+
+            <ol class="event-schedule__list">
+              <li class="event-schedule__item">
+                <span class="event-schedule__num">01</span>
+                <div class="event-schedule__body">
+                  <span class="event-schedule__month">Diciembre</span>
+                  <h4>Convivio navideño</h4>
+                  <p>
+                    Una tarde de comida, música y juegos en inglés para cerrar
+                    el año juntos.
+                  </p>
+                </div>
+              </li>
+              <li class="event-schedule__item">
+                <span class="event-schedule__num">02</span>
+                <div class="event-schedule__body">
+                  <span class="event-schedule__month">Diciembre</span>
+                  <h4>Christmas Show</h4>
+                  <p>
+                    Cada grupo presenta villancicos y pequeñas obras en inglés
+                    frente a sus compañeros.
+                  </p>
+                </div>
+              </li>
+              <li class="event-schedule__item">
+                <span class="event-schedule__num">03</span>
+                <div class="event-schedule__body">
+                  <span class="event-schedule__month">Diciembre</span>
+                  <h4>Secret Santa en inglés</h4>
+                  <p>
+                    Intercambio de regalos donde todo se dice en inglés: pistas,
+                    deseos y agradecimientos.
+                  </p>
+                </div>
+              </li>
+            </ol>
+
             <a
-              class="btn btn--primary"
+              class="btn btn--primary event-schedule__btn"
               href="https://wa.me/50487339114?text=Hola%2C%20quiero%20consultar%20por%20los%20pr%C3%B3ximos%20eventos%20y%20graduaciones%20de%20LLC."
               target="_blank"
               rel="noopener noreferrer"
@@ -222,8 +254,8 @@
             <div>
               <h3>Ceremonia por confirmar</h3>
               <p>
-                La fecha, el lugar y los detalles de las graduaciones están
-                <span class="pending">[PENDIENTE]</span>.
+                La fecha y el lugar se anuncian a los estudiantes que terminan
+                el módulo 6.
               </p>
             </div>
           </div>
@@ -273,8 +305,7 @@
 
             <p class="graduation-card__note">
               <span class="material-symbols-outlined" aria-hidden="true">calendar_month</span>
-              Fecha y lugar de la ceremonia:
-              <span class="pending">[PENDIENTE]</span>
+              Fecha y lugar: se anuncian a los estudiantes del módulo 6.
             </p>
 
             <div class="graduation-card__footer">
@@ -295,29 +326,95 @@
           <span class="eyebrow">Galería</span>
           <h2 class="section-head__title">Fotos de eventos y graduaciones</h2>
           <p class="section-head__text">
-            La galería se habilitará cuando el centro comparta fotos reales de
-            sus actividades.
+            Una mirada a las graduaciones y actividades de LLC.
           </p>
         </div>
 
-        <div class="event-gallery" data-reveal aria-hidden="true">
-          <div class="event-gallery__tile event-gallery__tile--events">
-            <span class="material-symbols-outlined">celebration</span>
-            <span>Eventos</span>
-          </div>
-          <div class="event-gallery__tile event-gallery__tile--graduation">
-            <span class="material-symbols-outlined">school</span>
-            <span>Graduaciones</span>
-          </div>
-          <div class="event-gallery__tile event-gallery__tile--center">
-            <span class="material-symbols-outlined">photo_library</span>
-            <span>Centro</span>
-          </div>
+        <div class="event-gallery" data-reveal>
+          <figure class="event-gallery__item">
+            <img
+              src="../assets/fotos/paginas/eventos-graduacion-01.jpg"
+              alt="Estudiantes de LLC con sus certificados en el escenario de la graduación."
+              width="1200"
+              height="628"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+          <figure class="event-gallery__item">
+            <img
+              src="../assets/fotos/paginas/eventos-graduacion-02.jpg"
+              alt="Estudiante de LLC posa con su certificado de graduación."
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+          <figure class="event-gallery__item">
+            <img
+              src="../assets/fotos/paginas/eventos-graduacion-03.jpg"
+              alt="Estudiante recibe su certificado de graduación junto a un docente de LLC."
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+          <figure class="event-gallery__item">
+            <img
+              src="../assets/fotos/paginas/eventos-graduacion-04.jpg"
+              alt="Entrega de certificados durante la ceremonia de graduación de LLC."
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+          <figure class="event-gallery__item">
+            <img
+              src="../assets/fotos/paginas/eventos-graduacion-05.jpg"
+              alt="Estudiante de LLC muestra su certificado junto a un docente."
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+          <figure class="event-gallery__item">
+            <img
+              src="../assets/fotos/paginas/eventos-graduacion-06.jpg"
+              alt="Grupo de graduados de LLC frente al banner del centro."
+              width="960"
+              height="640"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+          <figure class="event-gallery__item">
+            <img
+              src="../assets/fotos/paginas/eventos-graduacion-07.jpg"
+              alt="Estudiantes de LLC sentados durante la ceremonia de graduación."
+              width="960"
+              height="640"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+          <figure class="event-gallery__item">
+            <img
+              src="../assets/fotos/paginas/eventos-graduacion-08.jpg"
+              alt="Promoción 2024 de LLC reunida en el escenario con sus certificados."
+              width="960"
+              height="720"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
         </div>
 
         <p class="event-gallery__note">
-          <span class="pending">[PENDIENTE]</span>
-          Fotos reales de eventos, graduaciones y del centro.
+          Fotos de eventos y graduaciones de LLC.
         </p>
       </div>
     </section>
@@ -390,8 +487,7 @@
           <span class="eyebrow">Preguntas frecuentes</span>
           <h2>Dudas sobre eventos y graduaciones</h2>
           <p>
-            Respuestas sobre la agenda, la galería y el cierre del programa. Los
-            datos pendientes se indican en cada respuesta.
+            Respuestas sobre la agenda, la galería y el cierre del programa.
           </p>
           <a class="btn btn--soft" href="preguntas-frecuentes.html">
             Ver todas las preguntas
@@ -406,8 +502,8 @@
               <span class="material-symbols-outlined" aria-hidden="true">add</span>
             </summary>
             <p>
-              La fecha está <span class="pending">[PENDIENTE]</span>. Se publicará
-              cuando esté confirmada.
+              La fecha y el lugar se anuncian a los estudiantes que terminan el
+              módulo 6.
             </p>
           </details>
 
@@ -417,8 +513,7 @@
               <span class="material-symbols-outlined" aria-hidden="true">add</span>
             </summary>
             <p>
-              El lugar de cada evento está <span class="pending">[PENDIENTE]</span>.
-              Se publicará junto con la fecha.
+              El lugar y los detalles se avisan a cada grupo.
             </p>
           </details>
 
@@ -449,8 +544,7 @@
               <span class="material-symbols-outlined" aria-hidden="true">add</span>
             </summary>
             <p>
-              La galería se publicará cuando haya fotos reales disponibles.
-              <span class="pending">[PENDIENTE]</span>
+              Sí, puedes ver las fotos en la galería de esta página.
             </p>
           </details>
         </div>
@@ -470,8 +564,7 @@
               <h2>¿Quieres saber la próxima fecha?</h2>
               <p>
                 Escríbenos por WhatsApp o revisa la página de contacto. Las
-                fechas y detalles de los eventos y graduaciones están
-                <span class="pending">[PENDIENTE]</span>.
+                fechas y los detalles se avisan a cada grupo.
               </p>
             </div>
 

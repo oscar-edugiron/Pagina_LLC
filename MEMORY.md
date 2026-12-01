@@ -1,6 +1,6 @@
 # MEMORY.md — Estado y decisiones del proyecto LLC
 
-Última actualización: **30 de noviembre de 2026** (rediseño editorial).
+Última actualización: **30 de noviembre de 2026** (rediseño editorial y contenido de Empresas y Eventos actualizado).
 
 ## 1. Resumen
 
@@ -38,8 +38,8 @@ Lema: **English for life**.
 
 - Se eliminaron de la referencia todas las cifras, edades, horarios exactos, nombres, certificaciones, testimonios y fechas inventadas.
 - Los textos no confirmados se marcan con `[PENDIENTE]` visible.
-- No se muestran fotos falsas. Fotos reales optimizadas en `assets/fotos/hero/` (Inicio), `assets/fotos/home/` (secciones de Inicio) y `assets/fotos/paginas/` (heros interiores y banner de Eventos). Todas muestran a los estudiantes de espaldas; solo se ven de frente docentes adultos.
-- Las fotos restantes con rostros de estudiantes (grupo exterior, TV show completo, disfraces, estudiando) no se publican hasta recibir autorización; `originales/` no se publica. Los recortes 4:3 antiguos de `assets/fotos/hero/` (cursos, empresas, eventos, nosotros, inicio) ya no se usan, pero se conservan.
+- No se muestran fotos falsas. Fotos reales optimizadas en `assets/fotos/hero/` (Inicio), `assets/fotos/home/` (secciones de Inicio) y `assets/fotos/paginas/` (heros interiores, banner de Eventos y galería de graduaciones). Las fotos de inicio e interiores muestran a los estudiantes de espaldas; solo se ven de frente docentes adultos.
+- La galería de Eventos incluye 8 fotos de graduaciones con estudiantes identificables, publicadas con autorización del centro. Las demás tomas con rostros (grupo exterior, TV show completo, disfraces, estudiando) siguen sin publicarse; `originales/` no se publica. Los recortes 4:3 antiguos de `assets/fotos/hero/` (cursos, empresas, eventos, nosotros, inicio) ya no se usan, pero se conservan.
 - **Nosotros** no inventa trayectoria, misión, visión, valores ni equipo: esos bloques quedan marcados como pendientes.
 - **Cursos** muestra la ruta de 6 módulos y los costos confirmados. Los contenidos de cada módulo, los horarios exactos y el diseño final del diploma quedan marcados como pendientes.
 - **Empresas** se limita a la oferta confirmada de capacitación en inglés para empresas; no inventa modalidades, contenidos, horarios, métricas, sectores ni certificaciones corporativas.
@@ -135,27 +135,27 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 
 ## 7. Qué incluye Empresas
 
-- Hero con la oferta de capacitación en inglés para empresas de Choluteca y la zona sur, con foto de una clase.
-- Ficha de contacto con WhatsApp, correo, ubicación y estado de la información empresarial.
+- Hero con la oferta de capacitación en inglés para empresas de Choluteca y la zona sur, con foto de una clase; incluye libro InstaEnglish, vocabulario técnico del rubro, modalidad (LLC, empresa o en línea) y grupos desde 15 personas.
+- Ficha de contacto con WhatsApp, correo, ubicación e información para la cotización.
 - Checklist para orientar la consulta: empresa, objetivo, participantes, nivel y horario preferido.
 - Datos confirmados del centro: oferta para empresas, aulas con A/C, áreas verdes y plataforma en línea.
 - Tres pasos de contacto: escribir, compartir datos del equipo y recibir orientación.
-- Seis preguntas frecuentes con `<details>` nativo, sin JS adicional.
+- Seis preguntas frecuentes con `<details>` nativo, sin JS adicional; explican contenidos, modalidad, horarios, mínimo de participantes y certificado.
 - CTA final con WhatsApp y página de contacto.
-- No se agregaron modalidades, contenidos, horarios, estadísticas, sectores ni certificaciones no confirmadas.
+- No se publican formas de pago ni facturación; se acuerdan con la administración. No se agregaron estadísticas, sectores ni certificaciones no confirmadas.
 - No se usa formulario en esta página; el formulario real se implementará en Contacto y Pre-inscripción.
 
 ## 8. Qué incluye Eventos
 
-- Hero con la agenda en preparación, datos confirmados del cierre del programa, tarjeta visual sin fechas inventadas y foto real del letrero TV Show.
-- Sección de calendario con estado `[PENDIENTE]` para fecha, lugar y detalles; no hay eventos ni horarios falsos.
+- Hero con eventos exclusivos para estudiantes de LLC, próximas fechas de diciembre y graduaciones al terminar el módulo 6, además de la foto real del letrero TV Show.
+- Sección de calendario con los tres eventos de diciembre: Convivio navideño, Christmas Show y Secret Santa en inglés. Se muestra el mes; la fecha y hora exactas se avisan a cada grupo.
 - Lista de lo que incluirá cada publicación: fecha y hora, lugar, detalles y fotos.
-- Bloque de graduaciones con la ruta de 6 módulos, examen final y diploma que certifica el nivel alcanzado.
-- Galería de placeholders; el hero ya usa una foto real y las imágenes adicionales quedan `[PENDIENTE]`.
+- Bloque de graduaciones con la ruta de 6 módulos, examen final y diploma que certifica el nivel alcanzado; la fecha y el lugar se anuncian a los estudiantes del módulo 6.
+- Galería con 8 fotos reales de graduaciones, optimizadas en `assets/fotos/paginas/` y publicadas con autorización del centro.
 - Tres canales de actualización: WhatsApp, Instagram y página de contacto.
 - Cinco preguntas frecuentes con `<details>` nativo, sin JS adicional.
-- CTA final con WhatsApp y contacto.
-- No se creó `js/eventos.js`: no hay calendario interactivo hasta que existan fechas confirmadas.
+- CTA final con WhatsApp y contacto; las fechas y detalles se avisan a cada grupo.
+- No se creó `js/eventos.js`: no hay calendario interactivo.
 
 ## 9. Qué incluye Preguntas frecuentes
 
@@ -201,6 +201,14 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 - Buscador de Preguntas frecuentes y validación de Pre-inscripción (6 errores, foco en el nombre) siguen funcionando tras cambiar el hero.
 - Conteo de `[PENDIENTE]` igual al anterior en todas las páginas, salvo Inicio (10 → 6) por unir los tres testimonios de relleno en uno.
 
+### Actualización de contenido (30 nov 2026)
+
+- Se reemplazaron los `[PENDIENTE]` de Empresas y Eventos por el contenido definitivo entregado por el cliente; ambas páginas quedan con 0 pendientes.
+- Empresas: InstaEnglish + vocabulario técnico, modalidad en LLC, empresa o en línea, horarios y duración en cotización, grupos desde 15 personas y certificado.
+- Eventos: tres actividades de diciembre (Convivio navideño, Christmas Show y Secret Santa en inglés) y graduaciones anunciadas a los estudiantes del módulo 6.
+- Se optimizaron 8 fotos de graduaciones a 1200 px de ancho máximo (calidad 82) en `assets/fotos/paginas/eventos-graduacion-01.jpg` a `08.jpg`.
+- Se ajustaron los títulos "Información en revisión" (Empresas) y "Agenda en preparación" (Eventos) para que coincidan con el contenido confirmado.
+
 ### Pruebas anteriores
 
 - Servidor local en `http://localhost:8765/` con `python -m http.server 8765`.
@@ -231,10 +239,10 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 - Header y footer aparecen correctamente en `/` y en `/pages/...`.
 - Enlace activo correcto en Nosotros, Cursos, Empresas, Eventos, Preguntas frecuentes, Pre-inscripción y Contacto.
 - El botón de WhatsApp se oculta mientras el menú móvil está abierto.
-- Los 7 `[PENDIENTE]` de Nosotros, los 7 de Cursos, los 8 de Empresas, los 12 de Eventos y los 12 de Preguntas frecuentes son visibles.
+- Los 6 `[PENDIENTE]` de Nosotros, los 6 de Cursos, los 12 de Preguntas frecuentes y los 2 de Contacto son visibles; Empresas y Eventos ya no tienen.
 - Cursos: 8 secciones, 6 módulos, 4 públicos y 5 preguntas; el acordeón nativo abre y rota el icono.
-- Empresas: 6 secciones, 4 datos del centro, 3 pasos, 6 preguntas y 3 accesos de contacto; sin formulario ni restos de la página de construcción.
-- Eventos: 7 secciones, 5 preguntas, 3 tarjetas de galería y 3 canales de actualización; sin fechas, fotos ni calendario inventados.
+- Empresas: 6 secciones, 4 datos del centro, 3 pasos, 6 preguntas y 3 accesos de contacto; sin formulario ni restos de la página de construcción; 0 `[PENDIENTE]`.
+- Eventos: 7 secciones, 5 preguntas, 8 fotos de galería y 3 canales de actualización; tres eventos de diciembre sin fechas exactas inventadas; 0 `[PENDIENTE]`.
 - Preguntas frecuentes: 3 secciones, 6 grupos, 25 preguntas y 7 filtros; búsqueda, filtros, reset, estado vacío y autoapertura verificados.
 - Preguntas frecuentes: envío del buscador con foco en la pregunta resultante; el menú móvil abre, cierra con `Escape` y devuelve el foco.
 - Pre-inscripción: 3 secciones, 1 `<h1>`, 15 controles, 6 obligatorios, 7 radios, 1 select y 1 textarea; sin IDs duplicados ni controles sin etiqueta.
@@ -256,15 +264,14 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 - Testimonios reales y autorización de uso.
 - Descripciones de los 6 módulos.
 - Horarios exactos de las jornadas de mañana y tarde.
-- Detalles de la capacitación para empresas: contenidos, modalidad, horarios y condiciones.
+- Formas de pago y facturación de la capacitación empresarial (se acuerdan con la administración; no se publican en la web).
 - Diseño final del diploma; por ahora es una vista ilustrativa.
-- Fechas, horarios y detalles de eventos y graduaciones.
+- Fechas y horarios exactos de eventos y graduaciones (se avisan a cada grupo).
 - Normas de asistencia, reposiciones y pagos.
 - Rangos de edad por público y contenido exacto de la mensualidad.
 - Política de descuentos, becas y devoluciones.
 - Requisitos de inscripción, cambios de horario y reglas de nivelación.
 - Acreditación externa del diploma y fecha de la próxima graduación.
-- Fotos de graduaciones y autorización para publicar tomas con rostros identificables.
 - Punto exacto y referencias para llegar al centro.
 - Horario de atención administrativa.
 - URLs oficiales de Facebook, TikTok y YouTube.
@@ -272,7 +279,7 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 ## 14. Próximos pasos
 
 1. Revisión final de accesibilidad, responsive, enlaces y `[PENDIENTE]`.
-2. Agregar calendario a **Eventos** solo cuando existan fechas confirmadas.
+2. Agregar fechas y horas exactas a **Eventos** cuando el centro las comparta con cada grupo.
 3. Blog: no iniciar hasta que el cliente lo autorice.
 
 ## 15. Notas para futuras sesiones
@@ -282,8 +289,8 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 - No agregar edades, horarios exactos, estadísticas, certificaciones ni nombres.
 - Mantener el orden CSS y de scripts.
 - No recortar el logo en círculo ni aplicarle fondo: es triangular y transparente; usar `object-fit: contain`.
-- Publicar solo fotos optimizadas de `assets/fotos/`; no usar `originales/` ni tomas con rostros identificables de menores sin autorización.
-- **Eventos** no usa JS: `<details>` nativo y estados `[PENDIENTE]`; no crear `eventos.js` sin fechas reales.
+- Publicar solo fotos optimizadas de `assets/fotos/`; no usar `originales/`. La galería de Eventos tiene autorización para las fotos de graduaciones; no agregar otras tomas con menores identificables sin autorización.
+- **Eventos** no usa JS: listas estáticas y `<details>` nativos; no crear `eventos.js` sin fechas exactas.
 - **Preguntas frecuentes** usa `js/faq.js` con atributos `data-faq-*`; no duplicar esa lógica en otras páginas.
 - **Pre-inscripción** y **Contacto** usan `js/forms.js`; mantener `data-form-status` cerca del botón de envío y probar el envío interceptando `fetch` para no mandar datos reales. `data-wa-intro` personaliza el respaldo por WhatsApp.
 - Probar siempre en 390, 768, 1024 y 1440 px.

@@ -62,7 +62,7 @@ C:\Pagina_LLC\
 │  └─ fotos\                      → fotos optimizadas para el sitio
 │     ├─ hero\                    → foto principal de Inicio (4:5) y recortes 4:3 antiguos
 │     ├─ home\                    → fotos de las secciones de Inicio
-│     └─ paginas\                 → heros interiores (4:5) y banner de Eventos
+│     └─ paginas\                 → heros interiores (4:5), banner de Eventos y galería de graduaciones
 ├─ originales\                    → material original, no publicar
 ├─ referencia\                    → pantallas de Stitch (solo guía, no publicar)
 ├─ AGENTS.md
@@ -160,7 +160,7 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
 
 - Usar solo imágenes optimizadas de `assets/fotos/`; no publicar archivos de `originales/`.
 - No publicar fotos con rostros identificables de menores sin autorización de sus padres o encargados.
-- Las fotos publicadas muestran a los estudiantes de espaldas; solo se ven de frente docentes adultos. No reemplazarlas por tomas con menores identificables.
+- Las fotos de inicio y de las páginas interiores muestran a los estudiantes de espaldas; solo se ven de frente docentes adultos. La galería de Eventos incluye fotos de graduaciones con estudiantes identificables, publicadas con autorización del centro. No agregar otras tomas con menores identificables sin autorización.
 - La foto del hero es la protagonista: en Inicio va a sangre por la derecha a toda la altura del hero; en las páginas interiores es 4:5 en escritorio y 4:3 en móvil. No encerrarla en tarjetas ni repetir el logo dentro del hero.
 
 ### Prohibido agregar o conservar de la referencia
@@ -189,9 +189,8 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
   - Equipo docente y nombres.
   - Testimonios.
   - Descripciones de los módulos.
-  - Fechas y detalles de eventos/graduaciones.
+  - Fechas exactas de eventos y graduaciones (el centro las avisa a cada grupo).
   - Normas de asistencia, reposiciones y pagos.
-  - Fotos de graduaciones y autorización para publicar tomas con rostros identificables.
   - Enlaces oficiales de Facebook, TikTok y YouTube.
   - Punto exacto y referencias para llegar al centro.
   - Horario de atención administrativa.
@@ -289,12 +288,12 @@ Comprobaciones mínimas:
 - **Inicio:** completo, con hero a dos columnas y foto a sangre.
 - **Nosotros:** completo, con foto de clase en el hero e historia, misión, visión, valores y equipo marcados `[PENDIENTE]`.
 - **Cursos:** completo, con foto de clase en el hero y contenidos de módulos, horarios exactos y diseño final del diploma marcados `[PENDIENTE]`.
-- **Empresas:** completo, con foto de capacitación en el hero y los detalles de la capacitación empresarial marcados `[PENDIENTE]`.
-- **Eventos:** completo, con foto real en el hero y agenda, fechas, lugar, detalles y galería marcados `[PENDIENTE]`; sin calendario inventado.
+- **Empresas:** completo, con libro InstaEnglish, vocabulario técnico del rubro, modalidad (LLC, empresa o en línea), horarios en cotización, grupos desde 15 personas y certificado; sin `[PENDIENTE]`.
+- **Eventos:** completo, con eventos de diciembre, graduaciones y galería con fotos reales; sin `[PENDIENTE]`.
 - **Preguntas frecuentes:** completo, con buscador, filtros por categoría y 25 preguntas; 12 datos no confirmados siguen `[PENDIENTE]`.
 - **Pre-inscripción:** completa, con formulario real, validación y respaldo por WhatsApp; sin pagos en línea.
 - **Contacto:** completo, con canales directos, formulario, ubicación y datos útiles; punto exacto y horario administrativo siguen `[PENDIENTE]`.
 - **Base compartida:** completa (CSS, JS, header, footer, WhatsApp, menú, logo transparente y fotos de hero 4:3).
 - **Formularios:** `forms.js` activo en Pre-inscripción y Contacto; ambos usan validación y respaldo por WhatsApp.
-- **Eventos:** no requiere JS mientras no haya un calendario con fechas confirmadas.
+- **Eventos:** sin JS; usa listas estáticas y `<details>` nativos.
 - **Blog:** no iniciado.
