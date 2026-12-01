@@ -104,11 +104,11 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 - Hero editorial: "Aprende inglés. Transforma tu futuro.", descripción aprobada, botones "Pre-inscríbete ahora" y "Explora nuestros cursos", y tres datos discretos (6 módulos, sábados presenciales, hasta B2 con posibilidad de C1). Foto grande a sangre con tarjeta "B2 en 2 años".
 - Declaración editorial del programa con enlaces a Nosotros y a la ruta.
 - Ruta de aprendizaje en azul marino con la línea de progreso Cero → Módulos 1–6 → B2 → C1.
-- Programas: foto grande + lista numerada (Niños, Jóvenes, Adultos, Empresas), cada uno con su `[PENDIENTE]`.
+- Programas: foto grande + lista numerada (Niños, Jóvenes, Adultos, Empresas), sin `[PENDIENTE]` en las filas.
 - "Lo que incluye estudiar en LLC": seis elementos confirmados en rejilla con líneas, sin tarjetas.
 - Banda fotográfica a sangre con el lema "English for life." y parallax.
 - Inversión: tabla tipográfica con L. 1,000 (matrícula) y L. 1,500 (mensualidad), pagos en el centro.
-- Testimonios: un solo bloque de cita marcado `[PENDIENTE]` (antes eran tres tarjetas idénticas de relleno).
+- Testimonios: dos tarjetas con las experiencias de Denisse Peireira y Sofia Martinez.
 - Vista previa de preguntas frecuentes con `<details>` y CTA final.
 
 ## 5. Qué incluye Nosotros
@@ -261,7 +261,7 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 
 - Historia, misión, visión y valores.
 - Nombres y perfiles del equipo docente.
-- Testimonios reales y autorización de uso.
+- Confirmación de autorización de los dos testimonios publicados (Denisse Peireira y Sofia Martinez).
 - Descripciones de los 6 módulos.
 - Horarios exactos de las jornadas de mañana y tarde.
 - Formas de pago y facturación de la capacitación empresarial (se acuerdan con la administración; no se publican en la web).

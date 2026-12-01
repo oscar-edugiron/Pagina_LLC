@@ -320,10 +320,6 @@
   font-size: var(--text-sm);
 }
 
-.audience-row__pending {
-  font-size: var(--text-xs) !important;
-}
-
 .audience-row__icon {
   display: grid;
   width: 2.5rem;
@@ -561,9 +557,25 @@
   font-weight: var(--weight-black);
 }
 
+.voices__list {
+  display: grid;
+  gap: var(--space-5);
+}
+
 .voice {
   position: relative;
   margin: 0;
+}
+
+/* Tarjeta de testimonio: tarjeta sencilla con línea fina,
+   sin sombras, para mantener el estilo editorial. */
+.voice--card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-6);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  background: var(--color-white);
 }
 
 .voice__mark {
@@ -601,10 +613,28 @@
   color: var(--color-muted);
 }
 
-.voice__note {
-  margin-top: var(--space-6);
-  color: var(--color-muted);
-  font-size: var(--text-xs);
+/* Ajustes compactos para las tarjetas de testimonio */
+.voice--card .voice__mark {
+  height: auto;
+  margin-bottom: var(--space-2);
+  font-size: 3.25rem;
+}
+
+.voice--card .voice__quote {
+  margin-bottom: var(--space-6);
+}
+
+.voice--card .voice__quote p {
+  color: var(--color-ink-soft);
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  letter-spacing: 0;
+  line-height: var(--leading-normal);
+}
+
+.voice--card .voice__author {
+  margin-top: auto;
+  padding-top: var(--space-4);
 }
 
 /* =========================================================
@@ -791,6 +821,14 @@
 
   .programs__grid {
     grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  }
+}
+
+/* Dos tarjetas de testimonio lado a lado en pantallas amplias */
+@media (min-width: 1200px) {
+  .voices__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
   }
 }
 
