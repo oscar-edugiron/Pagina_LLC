@@ -42,6 +42,10 @@
     { id: "contacto", label: "Contacto", mobileLabel: "Contacto", file: "pages/contacto.html" }
   ];
 
+  // En escritorio estas secciones se agrupan en el menú "Más"
+  // para mantener la barra compacta. En móvil se listan todas.
+  const GROUPED_IDS = ["eventos", "preguntas-frecuentes"];
+
   const SOCIAL_ITEMS = [
     {
       key: "facebook",
@@ -94,7 +98,7 @@
      Header
      ------------------------------------------------------- */
   function renderHeader() {
-    const navLinks = NAV_ITEMS.map((item) => {
+    const navLink = (item) => {
       const active = isActive(item.id);
       return `
         <a
@@ -102,7 +106,48 @@
           href="${href(item.file)}"
           ${active ? 'aria-current="page"' : ""}
         >${item.label}</a>`;
-    }).join("");
+    };
+
+    const groupedItems = NAV_ITEMS.filter((item) => GROUPED_IDS.includes(item.id));
+    const groupActive = groupedItems.some((item) => isActive(item.id));
+
+    const dropdown = `
+      <div class="nav-dropdown" data-nav-dropdown>
+        <button
+          class="site-nav__link nav-dropdown__toggle${groupActive ? " is-active" : ""}"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-more"
+          data-nav-dropdown-toggle
+        >
+          Más ${icon("expand_more")}
+        </button>
+        <div class="nav-dropdown__menu" id="nav-more">
+          ${groupedItems
+            .map((item) => {
+              const active = isActive(item.id);
+              return `
+                <a
+                  class="nav-dropdown__link${active ? " is-active" : ""}"
+                  href="${href(item.file)}"
+                  ${active ? 'aria-current="page"' : ""}
+                >
+                  <span>${item.mobileLabel}</span>
+                  ${icon("arrow_forward")}
+                </a>`;
+            })
+            .join("")}
+        </div>
+      </div>`;
+
+    // Orden: enlaces principales, menú "Más" y Contacto al final.
+    const navLinks = NAV_ITEMS.filter(
+      (item) => !GROUPED_IDS.includes(item.id) && item.id !== "contacto"
+    )
+      .map(navLink)
+      .join("")
+      .concat(dropdown)
+      .concat(navLink(NAV_ITEMS.find((item) => item.id === "contacto")));
 
     const markup = `
       <header class="site-header" data-site-header>
@@ -118,7 +163,7 @@
             >
             <span class="brand__text">
               <span class="brand__name">${config.name || "Language Learning Center"}</span>
-              <span class="brand__meta">Choluteca, Honduras · ${tagline}</span>
+              <span class="brand__meta">${tagline} · Choluteca</span>
             </span>
           </a>
 
@@ -221,6 +266,14 @@
     const markup = `
       <footer class="site-footer">
         <div class="container">
+          <div class="footer-statement">
+            <p class="footer-statement__title">English<br>for life<span>.</span></p>
+            <p class="footer-statement__text">
+              Centro de idiomas en ${address}. Programa de inglés para niños,
+              jóvenes y adultos, y capacitación para empresas.
+            </p>
+          </div>
+
           <div class="footer-grid">
             <div class="footer-brand">
               <a class="brand" href="${href("index.html")}" aria-label="${config.name || "Language Learning Center"} — Inicio">
@@ -237,11 +290,6 @@
                   <span class="brand__meta">Choluteca, Honduras</span>
                 </span>
               </a>
-              <p class="footer__tagline">${tagline}</p>
-              <p class="footer__text">
-                Centro de idiomas en Choluteca, Honduras. Programa de inglés para
-                niños, jóvenes y adultos, y capacitación para empresas.
-              </p>
               <div class="social-list" aria-label="Redes sociales">
                 ${socialLinks}
               </div>
@@ -411,7 +459,7 @@
       }
     });
 
-    const desktopQuery = window.matchMedia("(min-width: 1200px)");
+    const desktopQuery = window.matchMedia("(min-width: 1100px)");
     const handleDesktop = (event) => {
       if (event.matches) closeMenu(false);
     };
@@ -424,10 +472,59 @@
   }
 
   /* -------------------------------------------------------
+     Menú desplegable "Más" (escritorio)
+     Se abre con clic, teclado o al pasar el cursor; se
+     cierra con Escape, al salir o al hacer clic fuera.
+     ------------------------------------------------------- */
+  function initDropdown() {
+    const dropdown = document.querySelector("[data-nav-dropdown]");
+    if (!dropdown) return;
+
+    const toggle = dropdown.querySelector("[data-nav-dropdown-toggle]");
+    const canHover = window.matchMedia("(hover: hover)").matches;
+    let closeTimer = null;
+
+    const setOpen = (open) => {
+      dropdown.classList.toggle("is-open", open);
+      toggle.setAttribute("aria-expanded", String(open));
+    };
+
+    toggle.addEventListener("click", () => {
+      setOpen(!dropdown.classList.contains("is-open"));
+    });
+
+    if (canHover) {
+      dropdown.addEventListener("mouseenter", () => {
+        window.clearTimeout(closeTimer);
+        setOpen(true);
+      });
+      dropdown.addEventListener("mouseleave", () => {
+        closeTimer = window.setTimeout(() => setOpen(false), 160);
+      });
+    }
+
+    dropdown.addEventListener("focusout", (event) => {
+      if (!dropdown.contains(event.relatedTarget)) setOpen(false);
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!dropdown.contains(event.target)) setOpen(false);
+    });
+
+    dropdown.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && dropdown.classList.contains("is-open")) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+  }
+
+  /* -------------------------------------------------------
      Inicialización
      ------------------------------------------------------- */
   renderHeader();
   renderFooter();
   renderWhatsApp();
   initMobileMenu();
+  initDropdown();
 })();

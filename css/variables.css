@@ -1,31 +1,36 @@
 /* =========================================================
    LLC — Tokens de diseño
-   Colores basados en el logo: rojo y azul institucionales.
-   Todos los valores reutilizables viven aquí.
+   Identidad editorial: azul marino y rojo institucionales
+   sobre blanco cálido. Todos los valores reutilizables viven
+   aquí; las hojas de página solo deben consumir tokens.
    ========================================================= */
 
 :root {
   /* --- Marca / colores base --- */
-  --color-red: #e6182f;
-  --color-red-dark: #b31224;
-  --color-red-deep: #8d0a19;
-  --color-red-soft: #fde8eb;
-  --color-red-wash: #fff5f6;
+  --color-red: #d51030;          /* Rojo institucional */
+  --color-red-dark: #b00c27;
+  --color-red-deep: #870a1e;
+  --color-red-soft: #fbe6e9;
+  --color-red-wash: #fdf4f5;
 
-  --color-blue: #273584;
-  --color-blue-dark: #1b2666;
-  --color-blue-mid: #1e5dae;
-  --color-blue-soft: #e8edff;
-  --color-blue-wash: #f3f6ff;
+  --color-blue: #0a2342;         /* Azul institucional (marino) */
+  --color-blue-dark: #061729;
+  --color-blue-mid: #1d4a7e;
+  --color-blue-soft: #e6ebf2;
+  --color-blue-wash: #f2f5f9;
 
-  --color-ink: #131b2e;
-  --color-ink-soft: #414b63;
-  --color-muted: #667085;
-  --color-line: #e2e6f0;
+  --color-ink: #181c24;          /* Texto principal */
+  --color-ink-soft: #3a404c;
+  --color-muted: #697586;        /* Texto secundario */
+  --color-line: #e4e1da;         /* Líneas finas, tono cálido */
+  --color-line-strong: #cfcbc2;
   --color-white: #ffffff;
-  --color-surface: #fbfaff;
-  --color-surface-alt: #f4f5fb;
-  --color-surface-strong: #eceffa;
+  --color-surface: #faf9f6;      /* Blanco cálido */
+  --color-surface-alt: #f3f1ec;
+  --color-surface-strong: #ebe8e1;
+  --color-on-dark: #f4f2ee;
+  --color-on-dark-muted: rgba(244, 242, 238, 0.68);
+  --color-line-dark: rgba(244, 242, 238, 0.16);
   --color-success: #157347;
   --color-success-soft: #e7f6ee;
   --color-warning: #8a5a00;
@@ -34,7 +39,7 @@
   --color-whatsapp-dark: #0d7a3e;
 
   /* --- Tipografía --- */
-  --font-sans: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 
   --text-xs: 0.75rem;      /* 12px */
   --text-sm: 0.875rem;     /* 14px */
@@ -42,18 +47,22 @@
   --text-md: 1.125rem;     /* 18px */
   --text-lg: 1.25rem;      /* 20px */
   --text-xl: 1.5rem;       /* 24px */
-  --text-2xl: clamp(1.75rem, 2.8vw, 2.25rem);
-  --text-3xl: clamp(2rem, 3.4vw, 2.75rem);
-  --text-hero: clamp(2.35rem, 5.4vw, 4rem);
+  --text-2xl: clamp(1.85rem, 3.2vw, 2.6rem);
+  --text-3xl: clamp(2.25rem, 4.4vw, 3.5rem);
+  --text-display: clamp(2.75rem, 6.6vw, 5.75rem);
+  --text-hero: var(--text-display);
 
-  --leading-tight: 1.12;
+  --leading-tight: 1.06;
   --leading-snug: 1.3;
   --leading-normal: 1.65;
+  --tracking-tight: -0.035em;
+  --tracking-caps: 0.16em;
 
   --weight-regular: 400;
   --weight-medium: 500;
   --weight-semibold: 600;
   --weight-bold: 700;
+  --weight-black: 800;
 
   /* --- Espaciado --- */
   --space-1: 0.25rem;
@@ -69,32 +78,35 @@
   --space-20: 5rem;
   --space-24: 6rem;
 
-  --section-y: clamp(3.5rem, 7vw, 6rem);
-  --container: 74rem;      /* 1184px */
-  --gutter: clamp(1rem, 4vw, 2rem);
+  --section-y: clamp(4.5rem, 9vw, 8rem);
+  --container: 78rem;      /* 1248px */
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
 
-  /* ---- Bordes y sombras ---- */
-  --radius-sm: 0.5rem;
-  --radius-md: 0.875rem;
-  --radius-lg: 1.25rem;
-  --radius-xl: 1.75rem;
-  --radius-2xl: 2.25rem;
+  /* --- Bordes y sombras ---
+     Radios contenidos y sombras casi imperceptibles:
+     el diseño se apoya en líneas finas y espacio. */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.625rem;
+  --radius-2xl: 0.75rem;
   --radius-pill: 999px;
 
-  --shadow-xs: 0 1px 2px rgba(19, 27, 46, 0.05);
-  --shadow-sm: 0 4px 16px rgba(19, 27, 46, 0.06);
-  --shadow-md: 0 12px 32px rgba(19, 27, 46, 0.09);
-  --shadow-lg: 0 24px 60px rgba(19, 27, 46, 0.14);
-  --shadow-red: 0 14px 34px rgba(230, 24, 47, 0.22);
-  --shadow-blue: 0 14px 34px rgba(39, 53, 132, 0.18);
+  --shadow-xs: none;
+  --shadow-sm: 0 1px 2px rgba(24, 28, 36, 0.04);
+  --shadow-md: 0 10px 30px rgba(24, 28, 36, 0.07);
+  --shadow-lg: 0 24px 48px rgba(24, 28, 36, 0.12);
+  --shadow-red: none;
+  --shadow-blue: none;
 
   /* --- Interfaz --- */
   --header-height: 5rem;
-  --header-height-mobile: 4.5rem;
-  --focus-ring: 0 0 0 3px rgba(39, 53, 132, 0.28);
-  --transition-fast: 160ms ease;
-  --transition-base: 240ms ease;
-  --transition-slow: 420ms ease;
+  --header-height-mobile: 4.25rem;
+  --focus-ring: 0 0 0 3px rgba(10, 35, 66, 0.22);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+  --transition-slow: 520ms var(--ease-out);
 
   --z-header: 60;
   --z-menu: 70;

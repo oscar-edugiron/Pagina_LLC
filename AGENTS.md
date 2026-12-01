@@ -17,7 +17,7 @@ Este archivo explica cómo trabajar en el sitio web de **Language Learning Cente
 - **Prohibido:** React, Vue, Angular, Bootstrap, Tailwind, jQuery, Sass/Less, PHP, generadores de sitios y cualquier framework de UI.
 - **No hay build, bundler ni `package.json`.** El sitio debe funcionar abriendo los archivos o desde un hosting estático.
 - No agregar dependencias externas sin autorización. Actualmente solo se usan Google Fonts:
-  - `Outfit` para texto y títulos.
+  - `Manrope` (400–800) para texto y títulos.
   - `Material Symbols Outlined` para iconos.
 - No usar estilos inline salvo casos excepcionales justificados.
 - No usar `innerHTML` con datos de usuario sin escapar. Los textos del sitio son estáticos.
@@ -60,7 +60,9 @@ C:\Pagina_LLC\
 ├─ assets\
 │  ├─ img\logo.png                → logo oficial transparente
 │  └─ fotos\                      → fotos optimizadas para el sitio
-│     └─ hero\                    → recortes 4:3 de los hero
+│     ├─ hero\                    → foto principal de Inicio (4:5) y recortes 4:3 antiguos
+│     ├─ home\                    → fotos de las secciones de Inicio
+│     └─ paginas\                 → heros interiores (4:5) y banner de Eventos
 ├─ originales\                    → material original, no publicar
 ├─ referencia\                    → pantallas de Stitch (solo guía, no publicar)
 ├─ AGENTS.md
@@ -83,7 +85,7 @@ C:\Pagina_LLC\
 
 - **No duplicar header ni footer en el HTML de cada página.**
 - `js/components.js` genera e inyecta:
-  - Header con navegación, teléfono, CTA de pre-inscripción y menú móvil.
+  - Header con navegación, menú desplegable "Más" (Eventos y Preguntas frecuentes, desde 1100 px), teléfono (desde 1360 px), CTA de pre-inscripción y menú móvil.
   - Footer con enlaces, contacto, redes y año dinámico.
   - Botón flotante de WhatsApp.
 - Cada página solo necesita:
@@ -104,7 +106,7 @@ C:\Pagina_LLC\
 
 - `config.js`: única fuente para teléfonos, WhatsApp, correo, dirección, redes, mensaje de WhatsApp y `formEndpoint`.
 - `components.js`: componentes globales. No meter aquí lógica exclusiva de una página.
-- `main.js`: comportamiento global. No duplicar observers o listeners por página.
+- `main.js`: comportamiento global: header compacto al hacer scroll, aparición con `[data-reveal]`, retraso escalonado con `[data-reveal-group]` y parallax sutil con `[data-parallax="0.05"]` (solo ≥768 px y sin `prefers-reduced-motion`). No duplicar observers o listeners por página.
 - `forms.js`: se activa en cualquier `<form data-llc-form="...">`.
   - Añadir `data-form-status` dentro del formulario para mensajes de éxito/error.
   - Añadir `<input type="text" name="_honey" ...>` como trampa antispam.
@@ -124,7 +126,7 @@ C:\Pagina_LLC\
   4. `css/pages/nombre-pagina.css`
 - `variables.css` contiene colores, tipografías, espaciados, radios, sombras, header y z-index. No hardcodear colores nuevos si ya existe un token.
 - `base.css` contiene reset, tipografía base, `.container`, `.section`, utilidades y estilos de `[PENDIENTE]`.
-- `components.css` contiene todo lo reutilizable.
+- `components.css` contiene todo lo reutilizable, incluido el hero interior compartido (`.page-hero`, `.page-hero__media`, `.page-hero__aside`), la lista numerada `.line-list` y la línea de progreso de 6 módulos (`.route-line`).
 - Cada página tiene su propio CSS en `css/pages/`. Evitar estilos de una página en `components.css`.
 - Nomenclatura tipo BEM: `.bloque`, `.bloque__elemento`, `.bloque--variante`.
 - Mobile-first. Breakpoints principales: 600, 760/900, 960, 1024, 1200 y 1280 px.
@@ -158,8 +160,8 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
 
 - Usar solo imágenes optimizadas de `assets/fotos/`; no publicar archivos de `originales/`.
 - No publicar fotos con rostros identificables de menores sin autorización de sus padres o encargados.
-- Los recortes de `assets/fotos/hero/` son 4:3 y evitan rostros de estudiantes; no reemplazarlos por tomas con menores identificables.
-- En móvil las fotos del hero mantienen 4:3; en desktop se limitan a `14rem` de alto para no alargar las tarjetas. La etiqueta va arriba a la izquierda.
+- Las fotos publicadas muestran a los estudiantes de espaldas; solo se ven de frente docentes adultos. No reemplazarlas por tomas con menores identificables.
+- La foto del hero es la protagonista: en Inicio va a sangre por la derecha a toda la altura del hero; en las páginas interiores es 4:5 en escritorio y 4:3 en móvil. No encerrarla en tarjetas ni repetir el logo dentro del hero.
 
 ### Prohibido agregar o conservar de la referencia
 
@@ -209,25 +211,22 @@ Usar **solo** la información aprobada. No inventar datos, cifras, fechas, nombr
 
 ## 7. Diseño
 
-### Paleta (extraída del logo)
+### Paleta (institucional)
 
 ```css
---color-red: #e6182f;
---color-red-dark: #b31224;
---color-red-deep: #8d0a19;
---color-red-soft: #fde8eb;
---color-blue: #273584;
---color-blue-dark: #1b2666;
---color-blue-mid: #1e5dae;
---color-blue-soft: #e8edff;
---color-ink: #131b2e;
---color-surface: #fbfaff;
---color-surface-alt: #f4f5fb;
+--color-blue: #0a2342;      /* azul institucional (marino) */
+--color-red: #d51030;       /* rojo institucional */
+--color-surface: #faf9f6;   /* blanco cálido */
+--color-ink: #181c24;       /* texto principal */
+--color-muted: #697586;     /* texto secundario */
+--color-line: #e4e1da;      /* líneas finas */
 ```
 
-- Fondo claro, tarjetas blancas redondeadas, acentos rojo/azul, sombras suaves.
-- Tipografía: **Outfit**. Títulos grandes con `letter-spacing` negativo.
-- Iconos: **Material Symbols Outlined**.
+- Estilo **editorial y minimalista**: fondos claros o blanco cálido, secciones de contraste en azul marino (`.section--dark`), líneas finas en lugar de tarjetas, radios contenidos y sombras casi nulas. Evitar degradados decorativos, "orbs", tarjetas repetidas y aspecto de dashboard.
+- Tipografía: **Manrope**. Títulos grandes y pesados (700–800) con `letter-spacing` negativo; palabra destacada con `.accent` (rojo).
+- Etiquetas de sección con `.kicker` (línea roja + mayúsculas espaciadas).
+- Iconos: **Material Symbols Outlined**, sin fondo de color. No usar emojis como iconos.
+- Animaciones sutiles: entrada del hero, aparición al hacer scroll, parallax leve y microinteracciones. Nada infinito ni llamativo; respetar `prefers-reduced-motion`.
 - Logo: `assets/img/logo.png` es un PNG transparente y triangular. Se muestra completo con `object-fit: contain`; no recortarlo en círculo ni aplicarle fondo. No cambiar a otro logo sin autorización.
 - El botón flotante de WhatsApp es verde para reconocimiento de marca; el resto del sitio usa rojo/azul.
 
@@ -286,7 +285,8 @@ Comprobaciones mínimas:
 
 ## 11. Estado actual
 
-- **Inicio:** completo, con foto real en el hero.
+- **Diseño:** rediseño editorial completo (30 nov 2026): nueva paleta, Manrope, navbar con menú "Más", footer azul marino, heros editoriales y línea de progreso de módulos.
+- **Inicio:** completo, con hero a dos columnas y foto a sangre.
 - **Nosotros:** completo, con foto de clase en el hero e historia, misión, visión, valores y equipo marcados `[PENDIENTE]`.
 - **Cursos:** completo, con foto de clase en el hero y contenidos de módulos, horarios exactos y diseño final del diploma marcados `[PENDIENTE]`.
 - **Empresas:** completo, con foto de capacitación en el hero y los detalles de la capacitación empresarial marcados `[PENDIENTE]`.

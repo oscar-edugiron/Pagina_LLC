@@ -1,6 +1,6 @@
 # MEMORY.md — Estado y decisiones del proyecto LLC
 
-Última actualización: **1 de noviembre de 2026**.
+Última actualización: **30 de noviembre de 2026** (rediseño editorial).
 
 ## 1. Resumen
 
@@ -19,23 +19,27 @@ Lema: **English for life**.
 - No se usan módulos ES; los scripts se cargan con `defer` en orden.
 - Cada página tendrá su propia hoja en `css/pages/`.
 
-### Diseño
+### Diseño (rediseño editorial, 30 nov 2026)
 
-- Paleta extraída directamente del logo:
-  - Rojo principal `#e6182f`, rojo oscuro `#b31224`, rojo profundo `#8d0a19`, rojo suave `#fde8eb`.
-  - Azul principal `#273584`, azul oscuro `#1b2666`, azul medio `#1e5dae`, azul suave `#e8edff`.
-- Tipografía **Outfit** (Google Fonts) e iconos **Material Symbols Outlined**.
-- El logo es un PNG transparente y triangular de `256x261`. Se muestra completo con `object-fit: contain`; no se recorta en círculo ni lleva fondo. Header `3.1rem` (`2.65rem` móvil), footer `3.5rem`; logos de tarjetas entre `3.1rem` y `4.8rem`.
-- El diseño es claro y luminoso, con tarjetas redondeadas, degradados suaves y acentos rojo/azul.
-- El botón flotante de WhatsApp usa el verde de marca; el resto del sitio se mantiene en rojo/azul.
+- Se abandonó el estilo de "tarjetas + degradados + sombras" porque se veía como plantilla genérica. Ahora es editorial y minimalista: líneas finas, radios contenidos (`0.25–0.75rem`), sombras casi nulas, espacios amplios y secciones de contraste en azul marino.
+- Paleta (propuesta del cliente, cercana al logo): azul institucional `#0a2342`, rojo institucional `#d51030`, blanco cálido `#faf9f6`, texto principal `#181c24`, texto secundario `#697586`. Líneas cálidas `#e4e1da` / `#cfcbc2`. Todo vive en `css/variables.css`.
+- Tipografía **Manrope** (400–800). Se probó Plus Jakarta Sans pero dejaba un hueco visible antes del punto en pesos gruesos; Outfit quedó descartada. Iconos: Material Symbols Outlined.
+- Etiquetas `.kicker` / `.eyebrow`: línea roja corta + mayúsculas espaciadas. `.accent` para la palabra destacada en rojo. `.link-arrow` para enlaces de texto con subrayado animado.
+- **Navbar** compacta (5rem → 4.25rem al hacer scroll), logo + nombre a la izquierda, CTA roja a la derecha. Desde 1100 px muestra Inicio, Nosotros, Cursos, Empresas, menú **"Más"** (Eventos y graduaciones, Preguntas frecuentes) y Contacto. En móvil el panel lista las 7 secciones numeradas.
+- **Footer** azul marino con el lema grande "English for life." y columnas de enlaces, contacto y atención.
+- **Hero de Inicio**: dos columnas, ~92svh; foto protagonista a sangre por la derecha (`assets/fotos/hero/inicio-principal.jpg`, docente + estudiante de espaldas), una sola tarjeta flotante "B2 en 2 años" y el lema en vertical (solo escritorio). Título revelado por líneas al cargar.
+- **Hero interior compartido** (`.page-hero` en `components.css`): texto a la izquierda con datos discretos separados por líneas; a la derecha foto 4:5 (Nosotros, Cursos, Empresas) o panel con lista numerada `.line-list` (Eventos, Pre-inscripción, Contacto, Preguntas frecuentes). Ya no hay tarjetas con logo dentro del hero.
+- **Línea de progreso** de 6 módulos (`.route-line` en `components.css`): horizontal desde 900 px y vertical en móvil, sobre `.section--dark`. Se usa en Inicio y en Cursos (`#ruta`). B2 es la meta; C1 aparece punteado como meta abierta.
+- Animaciones: entrada del hero por CSS (sin depender de JS), aparición al hacer scroll con `[data-reveal]` y grupos escalonados `[data-reveal-group]`, parallax sutil con `[data-parallax]` (solo ≥768 px; usa la propiedad `translate` para no chocar con `transform`). Todo se desactiva con `prefers-reduced-motion`. Se quitaron las animaciones infinitas (pulso de WhatsApp y del pin del mapa).
+- El botón flotante de WhatsApp sigue en verde de marca.
 - No hay modo oscuro.
 
 ### Contenido
 
 - Se eliminaron de la referencia todas las cifras, edades, horarios exactos, nombres, certificaciones, testimonios y fechas inventadas.
 - Los textos no confirmados se marcan con `[PENDIENTE]` visible.
-- No se muestran fotos falsas. Se incorporaron 5 fotos reales optimizadas en `assets/fotos/hero/` para Inicio, Nosotros, Cursos, Empresas y Eventos.
-- Los recortes de hero son 4:3 y evitan rostros identificables de estudiantes. En desktop se limitan a `14rem` de alto y usan `object-position` por página; la etiqueta va arriba a la izquierda. Las fotos restantes con personas no se publican hasta recibir autorización; `originales/` no se publica.
+- No se muestran fotos falsas. Fotos reales optimizadas en `assets/fotos/hero/` (Inicio), `assets/fotos/home/` (secciones de Inicio) y `assets/fotos/paginas/` (heros interiores y banner de Eventos). Todas muestran a los estudiantes de espaldas; solo se ven de frente docentes adultos.
+- Las fotos restantes con rostros de estudiantes (grupo exterior, TV show completo, disfraces, estudiando) no se publican hasta recibir autorización; `originales/` no se publica. Los recortes 4:3 antiguos de `assets/fotos/hero/` (cursos, empresas, eventos, nosotros, inicio) ya no se usan, pero se conservan.
 - **Nosotros** no inventa trayectoria, misión, visión, valores ni equipo: esos bloques quedan marcados como pendientes.
 - **Cursos** muestra la ruta de 6 módulos y los costos confirmados. Los contenidos de cada módulo, los horarios exactos y el diseño final del diploma quedan marcados como pendientes.
 - **Empresas** se limita a la oferta confirmada de capacitación en inglés para empresas; no inventa modalidades, contenidos, horarios, métricas, sectores ni certificaciones corporativas.
@@ -64,7 +68,9 @@ Lema: **English for life**.
 
 - `index.html`
 - `assets/img/logo.png`
-- `assets/fotos/hero/` (5 recortes 4:3)
+- `assets/fotos/hero/` (`inicio-principal.jpg` y versión `-sm`; recortes 4:3 antiguos sin uso)
+- `assets/fotos/home/` (aula panorámica y docente en la pizarra)
+- `assets/fotos/paginas/` (heros 4:5 de Nosotros, Cursos y Empresas; banner de Eventos)
 - `css/variables.css`
 - `css/base.css`
 - `css/components.css`
@@ -95,16 +101,15 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 
 ## 4. Qué incluye Inicio
 
-- Hero con propuesta “B2 en 2 años”, ruta de 6 módulos y tarjeta visual con foto real del globo terráqueo.
-- CTA de pre-inscripción y WhatsApp.
-- Franja resumen de la ruta: cero → 6 módulos → 4 meses c/u → B2/C1.
-- Cuatro públicos: niños, jóvenes, adultos y empresas.
-- Seis beneficios confirmados del programa.
-- Resumen del programa y tarjeta de precios (L. 1,000 / L. 1,500).
-- Tres testimonios marcados `[PENDIENTE]`.
-- Vista previa de preguntas frecuentes con respuestas confirmadas.
-- CTA final y footer completo.
-- Enlace activo del header, menú móvil, WhatsApp flotante y animaciones con `prefers-reduced-motion`.
+- Hero editorial: "Aprende inglés. Transforma tu futuro.", descripción aprobada, botones "Pre-inscríbete ahora" y "Explora nuestros cursos", y tres datos discretos (6 módulos, sábados presenciales, hasta B2 con posibilidad de C1). Foto grande a sangre con tarjeta "B2 en 2 años".
+- Declaración editorial del programa con enlaces a Nosotros y a la ruta.
+- Ruta de aprendizaje en azul marino con la línea de progreso Cero → Módulos 1–6 → B2 → C1.
+- Programas: foto grande + lista numerada (Niños, Jóvenes, Adultos, Empresas), cada uno con su `[PENDIENTE]`.
+- "Lo que incluye estudiar en LLC": seis elementos confirmados en rejilla con líneas, sin tarjetas.
+- Banda fotográfica a sangre con el lema "English for life." y parallax.
+- Inversión: tabla tipográfica con L. 1,000 (matrícula) y L. 1,500 (mensualidad), pagos en el centro.
+- Testimonios: un solo bloque de cita marcado `[PENDIENTE]` (antes eran tres tarjetas idénticas de relleno).
+- Vista previa de preguntas frecuentes con `<details>` y CTA final.
 
 ## 5. Qué incluye Nosotros
 
@@ -120,9 +125,8 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 ## 6. Qué incluye Cursos
 
 - Hero con la ruta “De cero a B2, módulo a módulo”, datos del programa y tarjeta visual de 6 módulos con foto de clase.
-- Ruta de aprendizaje con punto de partida, meta B2 y C1 como nivel extra.
-- Seis tarjetas de módulos de 4 meses, con los contenidos marcados `[PENDIENTE]`.
-- Horarios presenciales de sábado en mañana o tarde, con la hora exacta marcada `[PENDIENTE]`.
+- Ruta en azul marino con la línea de progreso compartida (Cero → 6 módulos de 4 meses → B2 → C1); contenidos de los módulos marcados `[PENDIENTE]`.
+- Bloque de horario editorial: sábados en mañana o tarde, con la hora exacta marcada `[PENDIENTE]`.
 - Cuatro públicos: niños, jóvenes, adultos y empresas; los detalles de la capacitación empresarial quedan pendientes.
 - Costos confirmados: matrícula única de L. 1,000 y mensualidad de L. 1,500, pagaderos en el centro.
 - Examen final y diploma, con una vista ilustrativa marcada `[PENDIENTE]` de diseño final.
@@ -187,6 +191,17 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 - No se inventaron horarios administrativos, punto exacto, políticas ni respuestas.
 
 ## 12. Pruebas realizadas
+
+### Rediseño editorial (30 nov 2026)
+
+- Las 8 páginas probadas en iframes de 360, 390, 768, 1024, 1280 y 1440 px: sin scroll horizontal ni imágenes rotas.
+- Sin errores de consola. Todas las rutas locales de CSS, JS e imágenes existen; el único 404 es `/favicon.ico`, que el navegador pide por su cuenta (las páginas declaran `logo.png`).
+- Menú móvil: abre, bloquea el scroll, `aria-expanded` correcto, `Escape` cierra y devuelve el foco.
+- Menú "Más": abre con clic o hover, marca la página activa y cierra con `Escape`.
+- Buscador de Preguntas frecuentes y validación de Pre-inscripción (6 errores, foco en el nombre) siguen funcionando tras cambiar el hero.
+- Conteo de `[PENDIENTE]` igual al anterior en todas las páginas, salvo Inicio (10 → 6) por unir los tres testimonios de relleno en uno.
+
+### Pruebas anteriores
 
 - Servidor local en `http://localhost:8765/` con `python -m http.server 8765`.
 - Todas las rutas principales y assets responden `200` (GET).
@@ -272,5 +287,6 @@ El stub `css/pages/construccion.css` se eliminó al completar Contacto.
 - **Preguntas frecuentes** usa `js/faq.js` con atributos `data-faq-*`; no duplicar esa lógica en otras páginas.
 - **Pre-inscripción** y **Contacto** usan `js/forms.js`; mantener `data-form-status` cerca del botón de envío y probar el envío interceptando `fetch` para no mandar datos reales. `data-wa-intro` personaliza el respaldo por WhatsApp.
 - Probar siempre en 390, 768, 1024 y 1440 px.
+- Para secciones nuevas usar los patrones editoriales (`.kicker`, `.line-list`, `.route-line`, `.page-hero`, rejillas con líneas superiores) en lugar de tarjetas con sombra o degradados.
 - Actualizar este archivo al terminar cada página.
 - No hacer commit ni push sin autorización.

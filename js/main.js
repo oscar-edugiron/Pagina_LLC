@@ -1,6 +1,7 @@
 /* =========================================================
    LLC — Comportamiento global
-   Año del copyright, sombra del header y animaciones suaves.
+   Año del copyright, header compacto al desplazarse,
+   aparición escalonada al hacer scroll y parallax sutil.
    ========================================================= */
 
 (function () {
@@ -22,13 +23,13 @@
   });
 
   /* -------------------------------------------------------
-     Sombra del header al hacer scroll
+     Header compacto al hacer scroll
      ------------------------------------------------------- */
   if (header) {
     let ticking = false;
 
     const updateHeader = () => {
-      header.classList.toggle("is-scrolled", window.scrollY > 8);
+      header.classList.toggle("is-scrolled", window.scrollY > 24);
       ticking = false;
     };
 
@@ -47,29 +48,82 @@
 
   /* -------------------------------------------------------
      Entrada progresiva de bloques
+     Los hijos directos de [data-reveal-group] reciben un
+     retraso escalonado mediante la variable --reveal-delay.
      ------------------------------------------------------- */
+  document.querySelectorAll("[data-reveal-group]").forEach((group) => {
+    const step = Number(group.dataset.revealGroup) || 90;
+    Array.from(group.children).forEach((child, index) => {
+      child.setAttribute("data-reveal", "");
+      child.style.setProperty("--reveal-delay", `${index * step}ms`);
+    });
+  });
+
   const revealElements = document.querySelectorAll("[data-reveal]");
 
-  if (!revealElements.length) return;
+  if (revealElements.length) {
+    if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+      revealElements.forEach((element) => element.classList.add("is-visible"));
+    } else {
+      const observer = new IntersectionObserver(
+        (entries, currentObserver) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("is-visible");
+            currentObserver.unobserve(entry.target);
+          });
+        },
+        {
+          threshold: 0.12,
+          rootMargin: "0px 0px -48px 0px"
+        }
+      );
 
-  if (prefersReducedMotion || !("IntersectionObserver" in window)) {
-    revealElements.forEach((element) => element.classList.add("is-visible"));
-    return;
+      revealElements.forEach((element) => observer.observe(element));
+    }
   }
 
-  const observer = new IntersectionObserver(
-    (entries, currentObserver) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add("is-visible");
-        currentObserver.unobserve(entry.target);
-      });
-    },
-    {
-      threshold: 0.12,
-      rootMargin: "0px 0px -40px 0px"
-    }
-  );
+  /* -------------------------------------------------------
+     Parallax muy sutil en fotografías
+     Uso: <img data-parallax="0.08"> dentro de un contenedor
+     con overflow oculto. Solo en pantallas medianas o más
+     grandes y si el usuario no pidió reducir el movimiento.
+     ------------------------------------------------------- */
+  const parallaxElements = Array.from(document.querySelectorAll("[data-parallax]"));
+  const wideQuery = window.matchMedia("(min-width: 768px)");
 
-  revealElements.forEach((element) => observer.observe(element));
+  if (!parallaxElements.length || prefersReducedMotion) return;
+
+  let parallaxTicking = false;
+
+  const updateParallax = () => {
+    const viewportHeight = window.innerHeight;
+
+    parallaxElements.forEach((element) => {
+      if (!wideQuery.matches) {
+        element.style.removeProperty("--parallax-y");
+        return;
+      }
+
+      const rect = element.parentElement.getBoundingClientRect();
+      if (rect.bottom < 0 || rect.top > viewportHeight) return;
+
+      const speed = Number(element.dataset.parallax) || 0.08;
+      // Distancia del centro del bloque al centro de la ventana.
+      const offset = rect.top + rect.height / 2 - viewportHeight / 2;
+      element.style.setProperty("--parallax-y", `${(-offset * speed).toFixed(1)}px`);
+    });
+
+    parallaxTicking = false;
+  };
+
+  const requestParallax = () => {
+    if (parallaxTicking) return;
+    parallaxTicking = true;
+    window.requestAnimationFrame(updateParallax);
+  };
+
+  updateParallax();
+  window.addEventListener("scroll", requestParallax, { passive: true });
+  window.addEventListener("resize", requestParallax);
 })();
