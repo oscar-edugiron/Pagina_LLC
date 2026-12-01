@@ -50,34 +50,41 @@
     {
       key: "facebook",
       label: "Facebook",
-      icon: "public",
+      icon: "facebook",
       url: social.facebook || "https://www.facebook.com/"
     },
     {
-      key: "instagram",
+       key: "instagram",
       label: "Instagram",
-      icon: "photo_camera",
+      icon: "instagram",
       url: social.instagram || "https://www.instagram.com/"
     },
     {
       key: "tiktok",
       label: "TikTok",
-      icon: "video_library",
+      icon: "tiktok",
       url: social.tiktok || "https://www.tiktok.com/"
     },
-    {
-      key: "youtube",
-      label: "YouTube",
-      icon: "smart_display",
-      url: social.youtube || "https://www.youtube.com/"
-    }
+ 
   ];
 
-  const icon = (name, extraClass) => {
+  
+  const icon = (name, extraClass = "") => {
+    const brandIcons = {
+      facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.5V10H7v3h2.9v8z"/></svg>',
+      instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>',
+      tiktok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.3 2.2 1.5 3.5 3.4 3.7v3.1a8 8 0 0 1-3.4-.9v6.5a5.8 5.8 0 1 1-5.8-5.8c.4 0 .8 0 1.2.1v3.3a2.6 2.6 0 1 0 1.4 2.3V3z"/></svg>'
+    };
+
+    if (brandIcons[name]) {
+      return `<span class="social-brand-icon ${extraClass}">${brandIcons[name]}</span>`;
+    }
+
     const classes = ["material-symbols-outlined"];
     if (extraClass) classes.push(extraClass);
     return `<span class="${classes.join(" ")}" aria-hidden="true">${name}</span>`;
   };
+
 
   const href = (file) => `${root}${file}`;
   const phoneHref = (number) => `tel:+504${String(number).replace(/\D/g, "")}`;
@@ -88,9 +95,10 @@
     );
     return `https://wa.me/${number}?text=${message}`;
   };
-  const mapHref =
-    "https://www.google.com/maps/search/?api=1&query=" +
-    encodeURIComponent(address);
+
+ 
+ const mapHref = "https://maps.app.goo.gl/55MQj4br9WqRGNqA9";
+
 
   const isActive = (id) => id === currentPage;
 
@@ -330,13 +338,16 @@
 
             <div>
               <h2 class="footer__heading">Atención</h2>
+
               <p class="footer__text">
                 Clases presenciales los sábados, en la mañana o en la tarde.
               </p>
+
               <p class="footer__text">
-                <span class="pending">[PENDIENTE]</span>
-                Horario de atención administrativa.
+                  Atención administrativa: lunes a jueves y sábado,
+                  de 8:00 a. m. a 5:00 p. m.
               </p>
+
               <a class="btn btn--outline btn--sm" href="${mapHref}" target="_blank" rel="noopener noreferrer">
                 ${icon("map")} Ver ubicación
               </a>

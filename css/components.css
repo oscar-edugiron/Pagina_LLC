@@ -1753,6 +1753,21 @@ a.line-list__item:hover .line-list__icon {
   font-size: 1.15rem;
 }
 
+/*Para agregar iconos correctos*/
+.social-brand-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.3rem;
+  height: 1.3rem;
+}
+
+.social-brand-icon svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
 .footer-bottom {
   display: flex;
   flex-direction: column;

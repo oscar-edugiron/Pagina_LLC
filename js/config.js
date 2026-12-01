@@ -33,10 +33,8 @@ window.LLC = {
   social: {
     // [PENDIENTE] Reemplazar por las URLs oficiales cuando estén disponibles.
     facebook:
-      "https://www.facebook.com/search/top?q=Centro%20de%20Idiomas%20Language%20Learning%20Center%20-%20LLC",
+      "https://www.facebook.com/share/18kkJQbgBZ/?mibextid=wwXIfr",
     instagram: "https://www.instagram.com/centrodeidiomas.choluteca/",
-    tiktok: "https://www.tiktok.com/search?q=centrodeidiomas.choluteca",
-    youtube:
-      "https://www.youtube.com/results?search_query=Language+Learning+Center+Choluteca"
+    tiktok: "https://www.tiktok.com/@centrodeidiomasllc.hn?_r=1&_t=ZS-9Br9mr587zl"
   }
 };
